@@ -3,38 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="VERBOTEN MEDIA - a cultural imprint working across literature, media, and contemporary digital life.">
+  <meta name="description" content="Literature, publishing machinery, public experiments, and serious entertainment without turning the work into content, startup theatre, or a second brain.">
   <title>VERBOTEN MEDIA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/house.css">
 </head>
-<body>
+<body class="house" data-section="utgivningen">
 
   <!-- Navigation -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-wordmark">
-      <a href="index.html">VERBOTEN MEDIA</a>
-    </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+  <nav class="site-nav" aria-label="Huvudnavigation">
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Meny" aria-expanded="false">
+      <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links" role="list">
-      <li><a href="index.html">Start</a></li>
-      <li><a href="verboten-media.html">Verboten Media</a></li>
-      <li><a href="xprmnt-zn.html">XPRMNT-ZN</a></li>
-      <li><a href="underhallningsmode.html">Underhållningsmode</a></li>
-      <li><a href="banketter.html">Banketter</a></li>
-      <li class="nav-meta-group">
-        <a class="nav-group-label" href="about.html">About</a>
-        <ul class="nav-meta-links" role="list">
-          <li><a href="martin.html">Martin</a></li>
-          <li><a href="contact.html">Contact / Contribute</a></li>
-        </ul>
-      </li>
+    <ul class="nav-links">
+      <li><a data-nav="utgivningen" href="index.html">Utgivningen</a></li>
+      <li><a data-nav="tidningen" href="tidningen.html">Tidningen</a></li>
+      <li><a data-nav="maskinrummet" href="xprmnt-zn.html">Maskinrummet</a></li>
+      <li><a data-nav="banketter" href="banketter.html">Banketter</a></li>
+      <li><a data-nav="underhallningsmode" href="underhallningsmode.html">Underhållningsmode</a></li>
+      <li><a data-nav="kolofon" href="martin.html">Kolofon</a></li>
     </ul>
   </nav>
 
@@ -78,13 +68,12 @@
     </div>
 
     <div class="landing-footer-bar" role="contentinfo">
-      <span class="label">Independent cultural platform</span>
+      <p class="kolofon-line">Kolofon · Ansvarig utgivare Per Martin Nygren</p>
       <nav aria-label="Footer navigation">
-        <a href="verboten-media.html">Verboten Media</a>
-        <span aria-hidden="true" style="margin:0 0.75rem;color:var(--fg-dim)">·</span>
-        <a href="writings.html">Writings</a>
-        <span aria-hidden="true" style="margin:0 0.75rem;color:var(--fg-dim)">·</span>
-        <a href="contact.html">Contact / Contribute</a>
+        <a data-nav="utgivningen" href="index.html">Utgivningen</a>
+        <a data-nav="tidningen" href="tidningen.html">Tidningen</a>
+        <a data-nav="maskinrummet" href="xprmnt-zn.html">Maskinrummet</a>
+        <a data-nav="kolofon" href="martin.html">Kolofon</a>
       </nav>
     </div>
   </main>
