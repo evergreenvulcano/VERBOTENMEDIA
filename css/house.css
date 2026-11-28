@@ -4044,7 +4044,7 @@ body.is-reader .site-nav { display: none; }
 .reader-drawer ol { list-style: none; columns: 2; }
 .reader-drawer a { font-family: var(--read); }
 .reader-threshold { display: grid; grid-template-columns: 1.2fr 0.8fr; min-height: 70vh; background: #0d0d0d; color: #e2ddd6; }
-.reader-threshold img { width: 100%; height: 70vh; object-fit: cover; display: block; background: #1a1a1a; }
+body.house .reader-threshold img { width: 100%; height: 70vh; max-width: none; object-fit: cover; display: block; background: #1a1a1a; }
 .reader-threshold .meta,
 .reader-threshold h2,
 .reader-threshold p { color: #e2ddd6; }
@@ -4119,6 +4119,44 @@ body.reader-type-xl .article-body { font-size: 1.35rem; }
   .reader-margin { padding-top: 0; }
   .reader-bar { flex-wrap: wrap; }
   .reader-drawer ol { columns: 1; }
+}
+
+/* Knäckt av Spräck landing: black and a restrained gold. */
+.sprack-landing { background: #0c0c0c; color: #ece8dd; }
+.sprack-landing .meta { color: #c6a15b; }
+.sprack-hero, .baksidan, .part-grid, .sprack-press, .series { padding: 2.5rem 48px; }
+.sprack-hero, .baksidan { display: grid; grid-template-columns: minmax(180px, 280px) 1fr; gap: 2rem; align-items: end; }
+.sprack-hero h1 { font-size: clamp(3rem, 6vw, 5.2rem); line-height: 0.92; }
+.sprack-hero .lede, .baksidan p { font-family: var(--read); max-width: 38rem; color: #c8c2b8; }
+.facts { display: flex; flex-wrap: wrap; gap: 1.4rem; list-style: none; margin: 1.4rem 0; }
+.facts strong { display: block; font-family: var(--display); font-weight: 400; font-size: 1.5rem; }
+.facts span, .openers a { font-family: var(--meta); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
+.openers { display: flex; gap: 1.2rem; }
+.openers a { color: #ece8dd; border-bottom: 1px solid #c6a15b; }
+body.house .baksidan img,
+body.house .sprack-hero > img,
+body.house .part-col img,
+body.house .sprack-press-row img,
+body.house .series-card img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  min-width: 0;
+}
+.sprack-hero > img, .baksidan > img, .part-col, .series-card { min-width: 0; }
+.part-grid, .sprack-press-row, .series-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.part-col h3 { font-family: var(--display); font-weight: 400; font-size: 1.45rem; margin: 0.3rem 0; }
+.part-col .kicker, .part-col ol { font-family: var(--read); font-size: 0.92rem; }
+.part-col ol { list-style: none; margin-top: 0.6rem; }
+.part-col a { color: inherit; }
+.part-col li { border-top: 1px solid #2a2a2a; padding: 0.28rem 0; }
+.part-col li span { font-family: var(--meta); font-size: 10px; color: #c6a15b; margin-right: 0.4rem; }
+.series-card--empty .shelf-empty { aspect-ratio: 3/4; border-color: #3a3a3a; color: #7a746e; }
+.sprack-landing .shelf-head { border-top-color: #3a3a3a; }
+@media (max-width: 980px) {
+  .sprack-hero, .baksidan, .part-grid, .sprack-press, .series { padding-left: 1.1rem; padding-right: 1.1rem; }
+  .sprack-hero, .baksidan, .part-grid, .sprack-press-row, .series-row { grid-template-columns: 1fr; }
 }
 
 /* Newsprint meta must stay darker than the sheet. */
