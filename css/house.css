@@ -3983,6 +3983,15 @@ body.house:not(.night) .article-body blockquote {
 .descent .meta { color: #d4cdc3; }
 .descent a { color: #e2ddd6; }
 .room-list { list-style: none; margin-top: 1.5rem; }
+body.night .room-list li { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; border-top: 1px solid #2a2a2a; padding: 0.7rem 0; }
+body.night .status, .status { font-family: var(--meta); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid currentColor; padding: 2px 6px; display: inline-block; }
+.deck-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; padding: 0 48px 3rem; }
+body.house .deck-row img { width: 100%; height: 280px; object-fit: cover; object-position: top; }
+.krets-occurs { margin: 2rem 0; }
+.krets-occurs ul { list-style: none; }
+.krets-occurs li { border-top: 1px solid #2a2a2a; padding: 0.7rem 0; }
+.krets-occurs a { margin-right: 0.8rem; }
+@media (max-width: 980px) { .deck-row { grid-template-columns: 1fr 1fr; padding: 0 1.1rem 2rem; } }
 .room-list li {
   display: flex;
   justify-content: space-between;
