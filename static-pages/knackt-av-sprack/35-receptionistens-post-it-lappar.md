@@ -7,7 +7,7 @@ chapter: 35
 location: "Spräck Industries kontor · Göteborg · mars–juni"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

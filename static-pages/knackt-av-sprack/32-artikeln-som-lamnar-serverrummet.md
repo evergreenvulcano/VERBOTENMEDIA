@@ -7,7 +7,7 @@ chapter: 32
 location: "DATAHALL 07 · konvojen · åtta månader in i bolagsspurten"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

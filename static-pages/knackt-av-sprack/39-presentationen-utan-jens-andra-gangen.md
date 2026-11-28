@@ -7,7 +7,7 @@ chapter: 39
 location: "Uppsala · kommunalt seminarium · en onsdag"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

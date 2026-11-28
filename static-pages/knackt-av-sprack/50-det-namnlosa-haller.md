@@ -7,7 +7,7 @@ chapter: 50
 location: ""
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

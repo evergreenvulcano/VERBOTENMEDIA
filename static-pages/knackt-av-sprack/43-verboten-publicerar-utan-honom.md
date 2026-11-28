@@ -7,7 +7,7 @@ chapter: 43
 location: "Verbotens kontor · Stockholm · en tisdag 09:00"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

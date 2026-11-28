@@ -7,7 +7,7 @@ chapter: 27
 location: "Göteborg · Hotell Eggers · Konferensrum 3B"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

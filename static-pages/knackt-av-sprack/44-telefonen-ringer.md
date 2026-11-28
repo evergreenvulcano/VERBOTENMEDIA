@@ -7,7 +7,7 @@ chapter: 44
 location: "Spräck Industries kontor · Göteborg · en torsdag"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

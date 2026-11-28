@@ -7,7 +7,7 @@ chapter: 41
 location: "DATAHALL 07 · konvojen · natten"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

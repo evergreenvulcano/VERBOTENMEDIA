@@ -7,7 +7,7 @@ chapter: 11
 location: "Seminarium · Göteborg · en eftermiddag"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

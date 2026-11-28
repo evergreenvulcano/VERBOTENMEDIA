@@ -7,7 +7,7 @@ chapter: 26
 location: "Tåget mot Göteborg · morgonen"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

@@ -7,7 +7,7 @@ chapter: 21
 location: "Malmö · Kommunhuset · mars 2024"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

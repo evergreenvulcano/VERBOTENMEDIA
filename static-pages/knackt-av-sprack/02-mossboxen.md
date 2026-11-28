@@ -7,7 +7,7 @@ chapter: 2
 location: "Kommunfullmäktigesalen · Sundsvall"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

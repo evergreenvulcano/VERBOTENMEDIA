@@ -7,7 +7,7 @@ chapter: 36
 location: "Hyrt konferensrum · Stockholm · hösten"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

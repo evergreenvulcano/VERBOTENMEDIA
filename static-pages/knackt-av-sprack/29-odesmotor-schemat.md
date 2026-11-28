@@ -7,7 +7,7 @@ chapter: 29
 location: "DATAHALL 07 · konvojen · en vecka senare"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

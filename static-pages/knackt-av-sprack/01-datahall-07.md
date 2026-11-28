@@ -6,7 +6,7 @@ chapter: 1
 location: "Okänd stad · klockan 01:47 · dag 13 av 21"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

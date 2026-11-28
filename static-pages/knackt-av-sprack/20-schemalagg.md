@@ -7,7 +7,7 @@ chapter: 20
 location: "Stockholm · Verboten Medias kontor · oktober 2023"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

@@ -7,7 +7,7 @@ chapter: 5
 location: "Verbotens kontor · Stockholm · en lördag"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

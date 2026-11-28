@@ -7,7 +7,7 @@ chapter: 34
 location: "Stockholm · ett möte · tre veckor och ett pitchdeck"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

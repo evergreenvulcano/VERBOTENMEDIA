@@ -7,7 +7,7 @@ chapter: 12
 location: "Sundsvall · kommunhuset · en vecka efter lanseringen"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

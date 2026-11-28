@@ -7,7 +7,7 @@ chapter: 14
 location: "Stockholm · Verboten Medias kontor · 2019–2023"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

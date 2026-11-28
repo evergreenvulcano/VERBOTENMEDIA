@@ -7,7 +7,7 @@ chapter: 30
 location: "Hyrt konferensrum · Göteborg · tre veckor senare"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

@@ -7,7 +7,7 @@ chapter: 45
 location: "Hotellrum · Sundsvall · sent"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

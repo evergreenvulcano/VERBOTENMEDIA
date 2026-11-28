@@ -7,7 +7,7 @@ chapter: 17
 location: "DATAHALL 07 · konvojen · november 2023"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

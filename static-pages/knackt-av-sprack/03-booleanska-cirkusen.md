@@ -7,7 +7,7 @@ chapter: 3
 location: "Cirkusfältet · konvojen"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

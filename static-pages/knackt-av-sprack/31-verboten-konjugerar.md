@@ -7,7 +7,7 @@ chapter: 31
 location: "DATAHALL 07 · konvojen · klockan 02:30"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

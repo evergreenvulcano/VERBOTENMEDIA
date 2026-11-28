@@ -2,7 +2,6 @@
 title: "Marknadsnoir - K1: Fältet mellan två städer"
 book: "Marknadsnoir"
 series: "Spräck, bok 2"
-summary: "Läsprov. Första kapitlet."
 type: "literary"
 status: "published"
 mode: "shortstory"

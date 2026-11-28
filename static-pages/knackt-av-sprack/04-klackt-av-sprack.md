@@ -7,7 +7,7 @@ chapter: 4
 location: "Hotellrum · Sundsvall · klockan 04:00"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

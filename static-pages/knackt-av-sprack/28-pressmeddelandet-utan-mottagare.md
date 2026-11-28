@@ -7,7 +7,7 @@ chapter: 28
 location: "DATAHALL 07 · konvojen · dagen efter banketten"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

@@ -7,7 +7,7 @@ chapter: 7
 location: "DATAHALL 07 · konvojen · dag 13 av 21"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

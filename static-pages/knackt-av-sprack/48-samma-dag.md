@@ -7,7 +7,7 @@ chapter: 48
 location: "DATAHALL 07 + Verbotens kontor · en tisdag"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---

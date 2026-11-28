@@ -7,7 +7,7 @@ chapter: 42
 location: "Verbotens kontor · Stockholm · en sen eftermiddag"
 type: "literary"
 status: "published"
-author: "Jens Spräck Legacy Universum"
+author: ""
 mode: "shortstory"
 layout: "article"
 ---
