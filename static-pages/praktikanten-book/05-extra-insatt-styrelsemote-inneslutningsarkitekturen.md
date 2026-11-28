@@ -1,10 +1,10 @@
 ---
-title: "Extra insatt styrelsemöte angående Inneslutningsarkitekturen"
-date: "Våren 2026"
-summary: "Ur den fortlöpande dokumentationen kring Verboten Medias interna processer. Protokoll saknas. Protokoll har aldrig saknats så tydligt."
+title: "Extra insatt styrelsemöte"
+book: "Praktikanten"
+chapter: 3
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
@@ -39,7 +39,7 @@ Han tog exemplar 2. Bläddrade. Stannade vid en sida. Log.
 
 Förläggaren svarade inte. Han var upptagen med att arrangera en vattenkanna och sex glas som om deras positioner hade strukturell betydelse.
 
-Lillfrugan anlände utan ljud. Inte tyst - utan ljud. Det är en distinktion som bara är tillgänglig för den som har befunnit sig i samma rum som henne. Hon satte sig på stolen närmast fönstret, den som hade en ojämn fot som gjorde att den gungade en halv millimeter åt höger om man andades för djupt. Hon tog inte ett exemplar av dossiern.
+Lillfrugan anlände utan ljud. Det är en distinktion som bara är tillgänglig för den som har befunnit sig i samma rum som henne. Hon satte sig på stolen närmast fönstret, den som hade en ojämn fot som gjorde att den gungade en halv millimeter åt höger om man andades för djupt. Hon tog inte ett exemplar av dossiern.
 
 Dossiern låg framför henne. Hon lät den ligga.
 
@@ -147,7 +147,7 @@ Förläggaren tittade på honom. Det var en blick som innehöll minst tre parall
 
 "Jag har aldrig blivit kallad en variabel förut," sa Spräck. "Jag gillar det. Det har juridisk obestämdhet."
 
-"Kan inneslutning överleva när en tredje part har kontraktuell äganderätt över infrastrukturen?" frågade Bacon. Det var inte en retorisk fråga. Det var en fråga med ett dollartecken framför sig. "Det är ju i princip en split-ownership-struktur. Inneslutningen ägs av Verboten. Infrastrukturen - kanske - av _DUJAG.
+"Kan inneslutning överleva när en tredje part har kontraktuell äganderätt över infrastrukturen?" frågade Bacon. Det var en fråga med ett dollartecken framför sig. "Det är ju i princip en split-ownership-struktur. Inneslutningen ägs av Verboten. Infrastrukturen - kanske - av _DUJAG.
 
 Det liknar en situation där man har en hedgefond vars compliance-arkitektur tillhör ett annat bolag."
 
@@ -161,7 +161,7 @@ Det liknar en situation där man har en hedgefond vars compliance-arkitektur til
 
 ### IV. Attackyteanalys - eller: Kollaboratörsvektorn
 
-De hade nått sidan tjugo. Förläggaren hade bett alla slå upp den och sedan vänta. Han lät tjugo sekunder passera. Det var inte dramatik. Det var ventilation - han lät luften i rummet byta skepnad innan nästa fas inleddes.
+De hade nått sidan tjugo. Förläggaren hade bett alla slå upp den och sedan vänta. Han lät tjugo sekunder passera. Det var ventilation - han lät luften i rummet byta skepnad innan nästa fas inleddes.
 
 "Punkt c," sa han. "Attackyteanalysen. Vi går igenom de materiella inneslutningsnivåerna - tier ett till fyra - och de identifierade riskerna ett till åtta. Jag vill att vi stannar vid risk sju."
 
@@ -239,13 +239,13 @@ Ingen sa emot.
 
 "Arkitektur är en typ av data."
 
-De befann sig i en loop. Förläggaren kände det - loopen var bekant, den hade samma topologi som hans redigeringsprocess: en cirkelrörelse som varje varv passerade en punkt som liknade ett beslut men aldrig landade i det. Det var här hålet i hans redaktionella logik öppnade sig, den blinda fläcken som inte var en brist utan en funktion.
+De befann sig i en loop. Förläggaren kände det - loopen var bekant, den hade samma topologi som hans redigeringsprocess: en cirkelrörelse som varje varv passerade en punkt som liknade ett beslut men aldrig landade i det. Det var här hålet i hans redaktionella logik öppnade sig, den blinda fläcken som var en funktion.
 
 Han hade öppnat det här mötet. Han hade skrivit dossiern. Men någonstans i kärnan av dessa handlingar fanns en medvetenhet - halvt formulerad, skickligt undviken - om att mötet och dossiern och de numrerade exemplaren var exakt det som dossiern varnade för.
 
 Det var i den tystnaden som Lillfrugan talade.
 
-Hon hade inte rört sin dossier. Den låg framför henne, oöppnad, med exemplarnumret uppåt - 3, skrivet i blått bläck. Under hela mötet hade hon suttit med en stillhet som inte var passivitet utan topografi: hennes tystnad hade en form, och den formen definierades av det som hon inte sa.
+Hon hade inte rört sin dossier. Den låg framför henne, oöppnad, med exemplarnumret uppåt - 3, skrivet i blått bläck. Under hela mötet hade hon suttit med en stillhet som var topografi: hennes tystnad hade en form, och den formen definierades av det som hon inte sa.
 
 Spräck hade vid ett tillfälle - tjugo minuter tidigare, under diskussionen om zon fem - tittat på henne och sedan på Förläggaren och sedan tillbaka på henne med en blick som antydde att han ville klassificera hennes icke-bidrag som en läckagezon i sig, ett sjätte område som dossiern inte hade kartlagt: den informerade tystnaden som vet vad den tiger om.
 
@@ -253,7 +253,7 @@ Nu sa hon:
 
 "Det handlar inte om dikterna."
 
-Rummet förändrades. Inte atmosfäriskt - strukturellt. Som om någon hade dragit ut en bärande vägg och huset inte hade rasat men plötsligt stod på ett annat sätt.
+Rummet förändrades. Som om någon hade dragit ut en bärande vägg och huset inte hade rasat men plötsligt stod på ett annat sätt.
 
 "Det har aldrig handlat om dikterna," fortsatte hon. Hennes röst var jämn, utan betoning, med den specifika bristen på dramatik som gör att varje ord bär exakt sin egen vikt. "Det handlar om att ni behöver något att innesluta. Arkitekturen behöver ett innehåll för att motivera sig själv. Om dikterna inte fanns skulle ni behöva uppfinna dem."
 
@@ -319,13 +319,13 @@ Det var en av de blickar som i en roman skulle beskrivas som "laddad" men som i 
 
 "Ska jag protokollföra det här?"
 
-Praktikantens röst var neutral. Frågan var inte neutral. Frågan var en sprängmedelsarkeologisk utgrävning förklädd till administrativ rutin.
+Praktikantens röst var neutral. Frågan var en sprängmedelsarkeologisk utgrävning förklädd till administrativ rutin.
 
 Rummet frös.
 
-Inte metaforiskt - eller, rättare sagt: metaforiskt, men med en fysisk komponent. Alla slutade röra sig. Bacons penna stannade mitt i en anteckning. Spräckss hand, som hade varit på väg mot kontraktet, avbröt sin bana. Flempos korta penna vilade mot tennisplanens baslinje. Lillfrugan var redan stilla.
+Alla slutade röra sig. Bacons penna stannade mitt i en anteckning. Spräckss hand, som hade varit på väg mot kontraktet, avbröt sin bana. Flempos korta penna vilade mot tennisplanens baslinje. Lillfrugan var redan stilla.
 
-Erik lutade sig framåt - men hans framåtlutning stelnade, som om rörelsen hade fryst till is mitt i sin kurva.
+Erik lutade sig framåt - men hans framåtlutning stelnade.
 
 "Ska jag protokollföra det här?" upprepade Praktikanten, och den här gången var det inte en fråga utan en demonstration. De visste. De hade förstått, kanske från början, kanske nyss - men de förstod: att det protokoll de satt och förde var i sig en Tier 1-artefakt.
 
@@ -383,7 +383,7 @@ Flempo hade redan gått. Hans tennisplan låg kvar på bordet, med alla zoner ma
 
 Den låg bredvid tennisplanen, stängd, med exemplarnummer 6 uppåt.
 
-Lillfrugan reste sig. Hennes oöppnade dossier förblev på bordet, exemplar 3, ostörd i sin helhet. Hon rörde vid Förläggaren - inte vid hans axel eller hand utan vid utrymmet bredvid hans armbåge, en beröring som var bredvid snarare än på, som om hon vidrörde luften han befann sig i.
+Lillfrugan reste sig. Hennes oöppnade dossier förblev på bordet, exemplar 3, ostörd i sin helhet. Hon rörde vid Förläggaren - inte vid hans axel eller hand utan vid utrymmet bredvid hans armbåge, en beröring som var bredvid snarare än på.
 
 Sedan gick hon uppför trappan till den del av Logistikcentralen som var deras bostad, och hennes steg lät inte.
 
@@ -429,7 +429,7 @@ Kvar på bordet: Spräcks kontrakt, öppet vid 4.3.
 
 Förläggaren tittade på det. Kontraktet tittade tillbaka. Det var den sortens dokument som inte behöver läsas för att verka - dess närvaro var performativ, dess paragrafnummer var gravitationsfält. Han lät det ligga.
 
-Han släckte lysröret. Inte det flimrande - det gick inte att släcka, det hade sin egen vilja - utan de andra, de stabila, de som hade gett rummet dess funktionella belysning.
+Han släckte lysröret.
 
 I det återstående skenet, det enstaka rör som flimrade med sin subliminala frekvens, såg Logistikcentralens konferensyta - packbordet, stolarna, whiteboarden, den grå dokumentboxen - ut som en installation. Som om någon hade arrangerat den som ett konstverk om inneslutning, och sedan gått hem och lämnat den åt rummet och ljuset och tiden.
 

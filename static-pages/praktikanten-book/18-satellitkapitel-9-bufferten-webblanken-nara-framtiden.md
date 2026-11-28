@@ -1,17 +1,17 @@
 ---
-title: "Satellitkapitel 9 - Bufferten, webblänken och den ogranskningsbara nära framtiden"
-date: "Våren 2026"
-summary: "En extrascen om buffert, webblänk och nära framtid."
+title: "Bufferten"
+book: "Praktikanten"
+chapter: 14
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
 
-Förläggarens kontor var inte ett kontor i egentlig mening, eftersom ett kontor kräver en skillnad mellan rummet där beslut fattas och rummet där besluten får konsekvenser, och i detta hus hade den skillnaden sedan länge upphört att vara arkitektonisk och blivit ett slags moralisk inredningsillusion, men dörren bar ändå en liten skylt med ordet KONTOR skrivet i versaler, inte för att någon trodde på skylten utan för att alla förstod att Förläggarens behövde åtminstone en yta där hans ansvar kunde låtsas ha väggar.
+Förläggarens kontor var inte ett kontor i egentlig mening, eftersom ett kontor kräver en skillnad mellan rummet där beslut fattas och rummet där besluten får konsekvenser, och i detta hus hade den skillnaden sedan länge upphört att vara arkitektonisk och blivit ett slags moralisk inredningsillusion, men dörren bar ändå en liten skylt med ordet KONTOR skrivet i versaler, för att alla förstod att Förläggarens behövde åtminstone en yta där hans ansvar kunde låtsas ha väggar.
 
-Han hade stängt dörren efter sig och ställt tidningarna i en hög på stolen mitt emot, inte för att han ville ge dem plats utan för att stolen inte skulle se ut som om den väntade på Praktikanten.
+Han hade stängt dörren efter sig och ställt tidningarna i en hög på stolen mitt emot, för att stolen inte skulle se ut som om den väntade på Praktikanten.
 
 Webblänken hade skickats av Förhandlingsmunnen, men Förläggarens hade redigerat rubriken innan han tryckte på skicka, eftersom han inte stod ut med det första förslaget, "Statuskorrigerande samtal efter felaktig exkluderingsåtgärd", och inte heller det andra, "Återkoppling kring observationsrollens fortsatta villkor", och därför hade han till slut skrivit "Samtal", vilket omedelbart framstod som fegt, privat och otillräckligt, men han lät det stå eftersom varje bättre formulering började uppföra sig som ett försvar.
 
@@ -73,7 +73,7 @@ Förläggarens korrigerade sig utan att protestera.
 
 "Jag begär inte in den, jag gör inte anspråk på dess innehåll, och jag accepterar att den fungerar som din egen häromstkropp snarare än som projektets material."
 
-"Bra", sade hon, och Buffert flyttade ena tassen från mellanslagstangenten, "sedan öppnade jag ett separat arbetsarkiv som heter Buffertmappen, inte för att det handlar om katten även om katten naturligtvis är dess visuella patron, utan för att mappen har som funktion att hålla en tidsfördrjöning mellan extern händelse och intern respons, vilket innebär att inget därifrån får användas i samma affektcykel som skapade det."
+"Bra", sade hon, och Buffert flyttade ena tassen från mellanslagstangenten, "sedan öppnade jag ett separat arbetsarkiv som heter Buffertmappen, för att mappen har som funktion att hålla en tidsfördrjöning mellan extern händelse och intern respons, vilket innebär att inget därifrån får användas i samma affektcykel som skapade det."
 
 Förläggarens skrev ned Buffertmappen, men stannade pennan mitt i ordet.
 
@@ -99,7 +99,7 @@ Förläggarens tog emot detta med den del av ansiktet som brukade bära invändn
 
 Praktikanten tog upp en lapp från bordet, och det syntes att den var handskriven, vilket gjorde Förläggarens nervös eftersom handskrift i projektet ofta innebar att något hade passerat förbi den maskinella sorteringen och därför redan var närmare verkligheten.
 
-"Den kräver fem saker, och jag kommer säga dem i en ordning som inte är förhandlingsordning utan livsordning, vilket betyder att du inte får börja med den punkt som är lättast att bevilja och sedan låta de andra vänta tills rummet har skapat nya frågor om dem."
+"Den kräver fem saker, och jag kommer säga dem i en ordning som är livsordning, vilket betyder att du inte får börja med den punkt som är lättast att bevilja och sedan låta de andra vänta tills rummet har skapat nya frågor om dem."
 
 Förläggarens lutade sig tillbaka.
 
@@ -167,7 +167,7 @@ Praktikanten tittade på honom.
 
 "Formulera den."
 
-Förläggarens slöt ögonen, inte för att tänka djupare utan för att slippa se Buffert medan han försökte göra rätt.
+Förläggarens slöt ögonen, för att slippa se Buffert medan han försökte göra rätt.
 
 "Beslutet att upphäva din felaktiga statusbegränsning och erbjuda återinträde under nya villkor grundar sig i styrelsemötets läsning av tidningsmaterialet, Lillfrugans intervention, Flempo Guyenjaures kritik och din egen pågående självproveniens, med kvarvarande osäkerhet kring hur din observationsroll skyddas från både repressalie och exploatering; fortsatt review krävs innan någon av dina nya arbetsytor får göras till projektresurs."
 
