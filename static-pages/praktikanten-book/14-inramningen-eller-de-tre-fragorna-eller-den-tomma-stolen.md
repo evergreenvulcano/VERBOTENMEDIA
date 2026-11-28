@@ -1,10 +1,10 @@
 ---
-title: "Inramningen, eller de tre frågorna, eller den tomma stolen mittemot"
-date: "Våren 2026"
-summary: "Tre frågor, ett samtal och en stol som ändrar rummets mandat."
+title: "Inramningen"
+book: "Praktikanten"
+chapter: 11
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
@@ -19,7 +19,7 @@ Samtal i logistikcentret sker stående, i korridorer, vid det långa bordet, gen
 
 Dess sits har damm - den tunna, jämna sorten som betyder att ingen har rört den på månader, inte den tjocka som betyder år.
 
-Praktikanten får en lapp. Inte en post-it - en riven papperssida, Förläggarens handstil, placerad på hennes tangentbord: Kom. Ett ord. Ingen tid angiven. Inget ämne. “Kom” är inte en inbjudan. Det är den minimalt bärkraftiga yttringen av en person som har bestämt att nästa samtal kräver fysisk närhet.
+Praktikanten får en lapp. Ett ord. Ingen tid angiven. Inget ämne. “Kom” är inte en inbjudan. Det är den minimalt bärkraftiga yttringen av en person som har bestämt att nästa samtal kräver fysisk närhet.
 
 Hon går till hans kontor. Dörren är öppen - alltid öppen. Hon stiger in. Skrivbordet: Motorola, askfat (rent - vilket betyder att ett samtal redan har ägt rum här idag, tillräckligt långt för att fylla det, och någon har tömt det), en kaffekopp med den temperatur som dokumenterar tid snarare än erbjuder förfriskning.
 
@@ -43,7 +43,7 @@ KOMMUNALA INLAGOR
 
 Frågan anländer i rummet som en möbel från fel byggnad. Praktikantens kropp reagerar inte. Hennes ansikte förändras inte. Hon har tillbringat sex kapitel med att lära sig läsa tryck innan hon läser innehåll.
 
-“Registrera dem som kommunala inlagor,” fortsätter han. Hans röst har den specifika platthet som tillhör någon som utför ett tankeexperiment som också är en provokation som också - möjligen - är allvarligt menat. “Inte ge ut. Inte publicera. Diarieföra. Göra dem till ärenden. Kommunala handlingar. Offentliga.
+“Registrera dem som kommunala inlagor,” fortsätter han. Hans röst har den specifika platthet som tillhör någon som utför ett tankeexperiment som också är en provokation som också - möjligen - är allvarligt menat. “Inte ge ut. Diarieföra. Göra dem till ärenden. Kommunala handlingar. Offentliga.
 
 Sökbara i registret bredvid bygglovsansökningar och överklaganden av parkeringsböter.”
 
@@ -61,7 +61,7 @@ Hon gör inget av detta. Hon säger:
 
 Två ord. Frågan accepterar inte premissen. Den avvisar den inte. Den operationaliserar den - tar det absurda förslaget och ställer den procedurfråga som skulle behöva besvaras om förslaget var verkligt. Genom att fråga “vilken nämnd?” demonstrerar hon att hon kan bebo provokationen utan att tro på den, kan operera inuti den utan att fångas av den.
 
-Förläggarens ansikte förändras. Inte synligt - inte på något sätt som ett fotografi skulle fånga. Förändringen ligger i luften mellan hans uttryck och hennes fråga. Det specifika atmosfäriska skiftet av någon som har blivit förstådd av någon som inte hade någon skyldighet att förstå.
+Förläggarens ansikte förändras. Förändringen ligger i luften mellan hans uttryck och hennes fråga. Det specifika atmosfäriska skiftet av någon som har blivit förstådd av någon som inte hade någon skyldighet att förstå.
 
 “Byggnadsnämnden,” säger han. “Förlagsdeckaren som en bygglovsansökan. Verboten Media Valkyrie som infrastrukturplan.”
 
@@ -75,7 +75,7 @@ Humor. Det första registret. Gör det till ett kommunalt ärende, så behöver 
 
 HUMOR, HOPPLÖSHET, KÄRNA
 
-Han släpper provokationen. Inte gradvis - rent, på det sätt han släpper manus som inte fungerar. “Glöm kommunen. Det var min metod att testa om du kan läsa mig.”
+Han släpper provokationen. “Glöm kommunen. Det var min metod att testa om du kan läsa mig.”
 
 Direkt. Ingen ursäkt. Ingen övergång. Han rör sig från spel till mark.
 
@@ -97,7 +97,7 @@ Han tittar på Motorolan. Den är tyst. Den har varit tyst sedan de sjutton sign
 
 “Det är rimligt,” säger han. “Men det är inte samma sak som att materialet inte angår någon.”
 
-Praktikanten säger ingenting. Hon läser honom. Inte hans ord - hans arkitektur. Glappet mellan vad han säger och vad han menar är inte bedrägeri. Det är karaktären själv. Glappet ÄR arkitekturen. Hon lärde sig detta från luntorna, från beskrivningen hon aldrig borde ha sett: Glappet mellan vad han säger och vad han menar är inte bedrägeri. Det är arkitektur.
+Praktikanten säger ingenting. Hon läser honom. Glappet mellan vad han säger och vad han menar är inte bedrägeri. Det är karaktären själv. Glappet ÄR arkitekturen. Hon lärde sig detta från luntorna, från beskrivningen hon aldrig borde ha sett: Glappet mellan vad han säger och vad han menar är inte bedrägeri. Det är arkitektur.
 
 Hon är inuti arkitekturen nu. Hon möblerar den inte. Hon bebor den.
 
@@ -199,7 +199,7 @@ Distinktionen spelar roll. Material är passivt - något som används, formas, i
 
 “Förlagsdeckaren är boken,” säger han. Meningen har tyngden av något som har formulerats på annat håll, förfinats, prövats mot motstånd. “Verboten Media Valkyrie är maskinen som boken råkade uppfinna.”
 
-Boken kom först. Inte systemet, inte metodologin, inte arkivet, inte den agentiska fiktionsapparaten. Boken. Allt annat är bokens oavsiktliga konsekvens - maskinen som boken råkade uppfinna.
+Boken kom först. Boken. Allt annat är bokens oavsiktliga konsekvens - maskinen som boken råkade uppfinna.
 
 Det här är den strukturella uppenbarelsen: boken är ankaret. Produkten är inte boken förklädd till något annat. Produkten är beviset för att boken hade rätt att existera.
 
@@ -239,13 +239,13 @@ Han säger ingenting. Vilket, i hans vokabulär, betyder ja.
 
 INRAMNINGEN
 
-Han lutar sig framåt. Hans händer ligger fortfarande på bordet men hållningen har förändrats - inte längre platta, nu lätt krökta, som om de förbereder sig för att hålla något eller släppa taget om något.
+Han lutar sig framåt. Hans händer ligger fortfarande på bordet men hållningen har förändrats - inte längre platta, nu lätt krökta.
 
 “Jag behöver att du ramar in det som ska ramas in.”
 
 Meningen är en order formulerad som en förfrågan formulerad som en bekännelse formulerad som en order. Fyra lager. Kompressionen är karakteristisk men innehållet är nytt: han ber någon annan utföra arbete som hittills uteslutande har varit hans.
 
-“Ramen är inte en sammanfattning,” fortsätter han. “Den är inte en executive summary. Den är inte en pitch. Den är DET SOM GÖR ATT NÅGON SOM INTE ÄR JAG KAN FÖRSTÅ VARFÖR DET HÄR MÅSTE EXISTERA.”
+“Ramen är inte en sammanfattning,” fortsätter han. “Den är inte en executive summary. Den är DET SOM GÖR ATT NÅGON SOM INTE ÄR JAG KAN FÖRSTÅ VARFÖR DET HÄR MÅSTE EXISTERA.”
 
 Hans röst stiger vid “måste existera.” Inte ett skrik - en framåtlutning. Det sätt en byggnad lutar sig in i vind. Betoningen är strukturell, inte emotionell. Han vädjar inte. Han identifierar det bärande kravet.
 
@@ -259,7 +259,7 @@ Han stirrar på henne. Blicken är inte förvåning - den är det specifika igen
 
 “För att jag redan har skrivit det.”
 
-Meningen förändrar rummet. Inte temperaturen - KOSTNADEN. Kostnaden för att ignorera det hon har gjort har just ökat. Kostnaden fanns alltid. Men nu har den blivit namngiven. Och namngivande är det som gör kostnad synlig. Det är SSM.
+Meningen förändrar rummet. Kostnaden för att ignorera det hon har gjort har just ökat. Kostnaden fanns alltid. Men nu har den blivit namngiven. Och namngivande är det som gör kostnad synlig. Det är SSM.
 
 Han tar upp Motorolan. Lägger ned den. Tar upp pennan. Lägger ned den. Hans händer letar efter rätt föremål för det här ögonblicket och kan inte hitta det eftersom rätt föremål ännu inte har uppfunnits.
 
@@ -303,9 +303,9 @@ Hon tar post-it-lappen. Med texten nedåt. Hon läser den inte. Hon stoppar den 
 
 DEN TOMMA STOLEN EFTERÅT
 
-Han reser sig. Samtalet är över. Inte avslutat - över på det sätt väder är över: fronten har passerat, trycket har förändrats, men himlen har inte klarnat.
+Han reser sig. Samtalet är över.
 
-“Tack,” säger han. Ordet är ovanligt från honom. Inte sällsynt - ovanligt. Det bär den specifika tyngden av någon som aldrig har funnit ordet adekvat men som inte har något bättre instrument.
+“Tack,” säger han. Ordet är ovanligt från honom. Det bär den specifika tyngden av någon som aldrig har funnit ordet adekvat men som inte har något bättre instrument.
 
 Det är en felarkivering av tacksamhet: ordet “tack” är för litet för det som det ombeds bära, men det är det ord som existerar, och Förläggaren arbetar med de ord som existerar.
 

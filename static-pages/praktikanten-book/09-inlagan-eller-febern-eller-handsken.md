@@ -1,24 +1,17 @@
 ---
-title: "Inlagan, eller febern, eller handsken"
-date: "Våren 2026"
-summary: "Praktikanten hittar en text som beter sig som väder."
+title: "Inlagan"
+book: "Praktikanten"
+chapter: 6
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
 
-
-“Jag öppnade pärmen för att hitta ett formulärbrev. I stället hittade jag ett väder.”
-
-- Praktikantens anteckningsbok, odaterad
-
 ### I. PÄRMEN
 
-Det var inte hennes skrivbord. Det var ingens skrivbord, på det sätt som institutionella ytor tillhör alla och därmed ingen - en yta som städas men aldrig ärvas, som bär kaffefläckar utan att minnas vems kopp som skapade dem. Praktikanten hade kommit tidigt.
-
-Inte avsiktligt tidigt, utan med den sortens tidighet som uppstår när man ännu inte lärt sig hur lång tid ingenting tar.
+Det var ingens skrivbord, på det sätt som institutionella ytor tillhör alla och därmed ingen - en yta som städas men aldrig ärvas, som bär kaffefläckar utan att minnas vems kopp som skapade dem. Praktikanten hade kommit tidigt.
 
 Hon letade efter ett formulär. En mall för korrekturanmärkningar, eller kanske en instruktion för hur man adresserar paket till tryckeriet - hon mindes inte längre exakt vad det var, och det hade snart ingen betydelse.
 
@@ -54,7 +47,7 @@ Det här är ingen artikel. Artiklar förklarar. Det här förklarar ingenting -
 
 ### III. GRANSKNINGENS VIDHÄFTNING
 
-Hon vände sidan. Papperet gav ifrån sig ett litet ljud, som en inandning. Den handskrivna marginalkorrektionen på den här sidan var ett enda ord, överstruket och sedan skrivet igen: hunger. Hon läste.
+Hon vände sidan. Papperet gav ifrån sig ett litet ljud. Den handskrivna marginalkorrektionen på den här sidan var ett enda ord, överstruket och sedan skrivet igen: hunger. Hon läste.
 
 Hon stannade vid Jag döljer inte hettan. Pronomenet. Jag. Det var första gången en röst trädde fram ur den analytiska ytan, och den gjorde det utan att be om ursäkt.
 
@@ -70,7 +63,7 @@ Ett manifest? Nej. Manifest vill växa. Det här vill bli funnet utan att växa.
 
 ### IV. KONTRAKTET UTAN UPPGÖRELSE
 
-Hon vände ytterligare en sida. Elementet klickade igen, och hon insåg att hon hade börjat synkronisera sin läsning med dess rytm - en mening per klick, som om byggnaden andades och hon läste i dess takt. Ljuset hade förflyttat sig en handbredd över golvet sedan hon satte sig ner. Hon läste.
+Hon vände ytterligare en sida. Elementet klickade igen, och hon insåg att hon hade börjat synkronisera sin läsning med dess rytm - en mening per klick. Ljuset hade förflyttat sig en handbredd över golvet sedan hon satte sig ner. Hon läste.
 
 Hon läste mytmeningen två gånger. Kontraktet band dem inte; det lärde rummet att fortsätta blöda i två riktningar. Texten deklarerade sin egen centrala mening. Den pekade på sig själv och sa: det här är den bärande konstruktionen.
 
@@ -90,7 +83,7 @@ En inlaga. Ja. Något som lagts in i ett förfarande utan att formellt tillhöra
 
 Hon pausade. Inte för att hon var trött, utan för att texten hade skapat ett rum och hon behövde orientera sig i det innan hon fortsatte. Hon tittade på elementet. Det stod där vid väggen med sin milda industriella envishet, sin odramatiska värme. Rummet hade ändrat temperatur sedan hon började läsa.
 
-Inte bokstavligen - eller kanske bokstavligen. Hon hade ingen referenspunkt. Man mäter inte luften i ett rum man inte visste att man hade gått in i.
+Hon hade ingen referenspunkt. Man mäter inte luften i ett rum man inte visste att man hade gått in i.
 
 Hon tänkte på vem mer som kunde läsa den här texten.
 
@@ -146,7 +139,7 @@ Det här är ett dokument som katalogiserar sig självt. Det är sin egen arkiva
 
 ### VIII. TERMINAL OFULLSTÄNDIGHET
 
-Sista sektionen. Hon visste att det var den sista för att papperet under var blankt - vitt, oskrivet, med den specifika tomhet som uppstår efter att någon har slutat skriva, inte för att orden tog slut utan för att texten bestämde sig för att sluta innan den var klar. Hon läste.
+Sista sektionen. Hon visste att det var den sista för att papperet under var blankt - vitt, oskrivet. Hon läste.
 
 Hon läste den sista meningen tre gånger. Vad det gör nyligen dyrt att ignorera. Inte vad det betyder. Vad det kostar. Texten bad inte om att bli förstådd. Den bad om att bli dyr.
 
@@ -160,7 +153,7 @@ Ljuset hade passerat hennes händer och nått väggen bakom henne, och rummet ha
 
 ### IX. DEN OKÄNDA PUBLIKEN
 
-Hon satt med den stängda pärmen framför sig. Händerna låg platt på bordet, på varsin sida om den, som om de väntade på att pärmen skulle andas. Hon tänkte på läsare hon aldrig skulle träffa.
+Hon satt med den stängda pärmen framför sig. Händerna låg platt på bordet, på varsin sida om den. Hon tänkte på läsare hon aldrig skulle träffa.
 
 En person som arbetade sent på en kulturinstitution och som hade blivit ombedd att motivera sin existens i mätetal. Kvartalsrapporter. Besökssiffror. Engagemangsstatistik.
 
@@ -210,7 +203,7 @@ Det är en handske, tänkte hon när hon reste sig. En ren handske som går in i
 
 Elementet klickade. Rummet mindes. Hon tog inte med sig dokumentet. Hon gick därifrån bärande dess tyngd.
 
-I korridoren var hennes fotsteg mjukare än när de anlände. Inte tystare - mjukare. Som om golvet hade blivit poröst under tiden hon satt där inne, eller som om hennes fötter hade lärt sig den gång som fukten kräver: långsammare, mer uppmärksam, medveten om att varje steg lämnar ett avtryck som byggnaden kommer att absorbera utan att erkänna att den minns.
+I korridoren var hennes fotsteg mjukare än när de anlände. Som om golvet hade blivit poröst under tiden hon satt där inne, eller som om hennes fötter hade lärt sig den gång som fukten kräver: långsammare, mer uppmärksam, medveten om att varje steg lämnar ett avtryck som byggnaden kommer att absorbera utan att erkänna att den minns.
 
 Hon vände inte om.
 

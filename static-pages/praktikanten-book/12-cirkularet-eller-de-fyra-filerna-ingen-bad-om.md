@@ -1,24 +1,19 @@
 ---
-title: "Cirkuläret, eller de fyra filerna ingen bad om"
-date: "Våren 2026"
-summary: "Fyra filer cirkulerar genom byggnaden och ändrar rummets betydelse."
+title: "Cirkuläret"
+book: "Praktikanten"
+chapter: 9
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
-
-
-“Det fanns fyra filer på bordet. Ingen hade skrivit ut dem. Ingen hade bett om dem. Förläggaren såg på dem som om de var röntgenbilder av något han redan visste men ännu inte erkänt.”
-
-- Praktikantens anteckningsbok, 5 maj
 
 ### I
 
 BORDET VID FÖNSTRET
 
-Morgonen kommer in genom fönstret som den alltid gör - inte som ljus utan som temperatur, som en förändring i det tryck som skiljer natten från det som följer. Klockan är strax efter åtta.
+Morgonen kommer in genom fönstret som den alltid gör - inte som ljus utan som temperatur. Klockan är strax efter åtta.
 
 Logistikcentrets luft har fortfarande den specifika stillhet som uppstår innan den första kroppen rör sig genom den, innan den första dörren öppnas och stängs och skapar det oansenliga luftdrag som Lillfrugan kan mäta på tre graders noggrannhet utan instrument.
 
@@ -26,7 +21,7 @@ Bordet vid fönstret är det längsta bordet i byggnaden. Det sträcker sig län
 
 Provtryck. Halvätna mackor i aluminiumfolie. Lillfrugans temperaturloggar. Faxmeddelanden som ingen hämtat.
 
-Den här morgonen ligger det fyra pappersark på bordet. Utskrivna. Lagda i en rad, med jämna mellanrum, som om den som placerade dem förstod att sekvens bär betydelse även när innehållet inte annonserar någon sekvens. Inget följebrev. Ingen avsändare. Inget “FYI” i marginalen. Inga häftklamrar.
+Den här morgonen ligger det fyra pappersark på bordet. Utskrivna. Lagda i en rad, med jämna mellanrum. Inget följebrev. Ingen avsändare. Inget “FYI” i marginalen. Inga häftklamrar.
 
 Praktikanten hittar dem när hon anländer. Hon kommer genom lastkajen - alla kommer genom lastkajen, det är byggnadens enda verkliga ingång, dörren på framsidan har inte öppnats sedan 1997 och det är möjligt att den inte längre kan öppnas - och hon ser arken på bordet innan hon hänger av sig jackan. Fyra vita rektanglar i morgonljuset.
 
@@ -86,7 +81,7 @@ Du kan öva undergång i ett rum intill det rum där verksamheten pågår, och v
 
 Hon tänker: det här är så organisationer lär sig vad de är rädda för - genom att repetera angreppet i ett rum där ingenting verkligt kan gå sönder. Men repetitionen förändrar rummet. Ett rum där ett angrepp har repeterats är aldrig samma rum efteråt, även om ingenting gick sönder. Även om produktionen aldrig berördes.
 
-Simulakret lämnar ett avtryck. Väggen mellan övningen och verkligheten blir tunnare för varje gång, inte för att den fysiskt eroderar utan för att de som var i rummet under övningen bär med sig kunskapen om att väggen kan penetreras. Kunskapen om brottet är inte brottet. Men den förbereder kroppen.
+Simulakret lämnar ett avtryck. Väggen mellan övningen och verkligheten blir tunnare för varje gång, för att de som var i rummet under övningen bär med sig kunskapen om att väggen kan penetreras. Kunskapen om brottet är inte brottet. Men den förbereder kroppen.
 
 Fem punkter. Fem sätt att skada sig själv kontrollerat. Fem kliniska beskrivningar av institutionell självundersökning.
 
@@ -102,7 +97,7 @@ Hon tar med sig de fyra arken till Förläggarens skrivbord. Lägger dem framfö
 
 Den har bara perioder av användning och perioder av väntan, och vänteperioderna lämnar den i exakt det tillstånd den hade när den senast användes, ner till askans exakta fördelning.
 
-Han tittar på arken. Hans ansikte förändras inte. Men något förändras - så som luften förändras när en barometer faller. Inte uttrycket. Trycket bakom uttrycket.
+Han tittar på arken. Hans ansikte förändras inte. Men något förändras - så som luften förändras när en barometer faller. Trycket bakom uttrycket.
 
 Något i rummet omkring honom drar sig samman, eller snarare: något i honom drar sig samman och rummet registrerar det genom den förändring i atmosfär som Lillfrugan skulle ha kunnat mäta om hon hade haft instrument för mänskligt tryck istället för termisk värme.
 
@@ -204,9 +199,9 @@ Hennes ögon rör sig över raden som fingrar över en yta, och det de registrer
 
 Det fjärde arket har ingen titel. Inte i den formella meningen - ingen filnamnsstämpel, inget dokumenthuvud. Det börjar utan inledning, utan kontext, utan den institutionella artighetens ramverk. Det börjar med en dator som genomgår en drastisk slutsats:
 
-Lillfrugan ser upp från arket. Hennes uttryck är ett som Praktikanten inte kan klassificera. Inte förvirring. Inte förståelse.
+Lillfrugan ser upp från arket. Hennes uttryck är ett som Praktikanten inte kan klassificera.
 
-Något mittemellan igenkänning och svindel - det specifika uttrycket hos någon som har mött en text hon inte kan bearbeta med sina vanliga instrument (temperatur, tryck, materiellt faktum) men som hon känner i kroppen på det sätt hon känner ett rum som är tre grader fel. Inte feldimensionerat. Feltempererat.
+Något mittemellan igenkänning och svindel - det specifika uttrycket hos någon som har mött en text hon inte kan bearbeta med sina vanliga instrument (temperatur, tryck, materiellt faktum) men som hon känner i kroppen på det sätt hon känner ett rum som är tre grader fel. Feltempererat.
 
 Texten har en temperatur, och den temperaturen är feber.
 
@@ -280,7 +275,7 @@ Ark två - adversary.txt - är MOTSTÅNDAREN. Hotet omvandlat till procedur. Det
 
 Ark tre - hackerstory_sample - är INCIDENTEN. När angreppet inte är repetition utan verklighet. När någon faktiskt matar in sina inloggningsuppgifter i något som heter insyder.app och namnet var varningen och varningen räckte inte. Övergången från procedur till händelse. Från kontrollrum till brandhärd.
 
-Ark fyra - febertexten - är PRODUKTIONEN. Det systemet producerar när det inte längre kan skilja mellan hot och själv. Inte trasigt. Febrigt. Språk under tryck det inte kan namnge. “orchestratifications.” “dead vulcanos stringed orchestra.” Syntaxen som eget motstånd. Systemet som skriver genom sitt eget sammanbrott.
+Ark fyra - febertexten - är PRODUKTIONEN. Det systemet producerar när det inte längre kan skilja mellan hot och själv. Febrigt. Språk under tryck det inte kan namnge. “orchestratifications.” “dead vulcanos stringed orchestra.” Syntaxen som eget motstånd. Systemet som skriver genom sitt eget sammanbrott.
 
 Schema. Motståndare. Incident. Produktion-under-feber.
 
@@ -314,13 +309,13 @@ Filerna lämnar inte byggnaden. De arkiveras inte. De kasseras inte. De cirkuler
 
 Någon - ingen tar på sig ansvaret - nålar fast adversary.txt på anslagstavlan vid skrivaren. Inom en vecka har någon strukit under “without touching production” med den sorts penntryck som antyder att understrykningen var ett argument, inte en anteckning. Bläcket har tryckt igenom papperet.
 
-På baksidan av arket syns en spegelbild av frasen, svagt, omvänt, som om argumentet hade penetrerat dokumentet och kommit ut på andra sidan som sin egen reflektion.
+På baksidan av arket syns en spegelbild av frasen, svagt, omvänt.
 
 hackerstory_sample dyker upp i arkivrummet, placerad inuti en bok på en hylla där placering är författarskap. Den sitter mellan en manual för industriell kylning och en smal diktsamling. Den förändrar innebörden av båda. Kylmanualen handlar nu delvis om komprometterade system.
 
 Diktsamlingen handlar nu delvis om att mata in sina uppgifter i något man borde ha vetat var farligt. Kontexten smittar. Det är Lillfrugans princip, tillämpad på text: varje objekt förändrar temperaturen i det utrymme det upptar, och utrymmet förändrar objektet tillbaka.
 
-Den fjärde filen - febertexten - migrerar. Den hittas på lastkajen, sedan på Lillfrugans element, sedan inuti faxmaskinens pappersfack, med texten nedåt, som om den hade försökt skicka sig själv någonstans och misslyckats. Varje placering förändrar vad texten betyder. På lastkajen läses den som ankomst. På elementet läses den som feber.
+Den fjärde filen - febertexten - migrerar. Den hittas på lastkajen, sedan på Lillfrugans element, sedan inuti faxmaskinens pappersfack, med texten nedåt. Varje placering förändrar vad texten betyder. På lastkajen läses den som ankomst. På elementet läses den som feber.
 
 I faxmaskinen läses den som ett meddelande som saknar mottagare men insisterar på transmission.
 
@@ -330,11 +325,11 @@ Faxmaskinen och febertexten förstår varandra. De är båda kvarlevor av system
 
 unfocus.txt - schemat, de tre datumen, det tomma ramverket - är det enda arket som stannar. Det förblir på Förläggarens skrivbord, på limbosidan, varken godkänt eller avvisat. De tre datumen vetter mot taket som frågor som har ställts till byggnaden själv. 6/21/2010. 3/25/2014. 2/15/2017. Ingen har besvarat dem.
 
-Ingen kommer att besvara dem. De är inte frågor som väntar på svar. De är frågor som har blivit permanenta - det specifika tillståndet hos en fråga som har ställts så länge att den har slutat vara en fråga och blivit en del av rummets arkitektur, som en bärande vägg man inte kan riva utan att förändra hela strukturen.
+Ingen kommer att besvara dem. De är inte frågor som väntar på svar. De är frågor som har blivit permanenta - det specifika tillståndet hos en fråga som har ställts så länge att den har slutat vara en fråga och blivit en del av rummets arkitektur.
 
 Förläggaren har inte talat om filerna igen. Han har inte använt ordet “irrelevant” igen heller. Hans tystnad har två lager nu: det första lagret är den tystnad han alltid burit, institutionell, behärskad, tystnaden hos någon som talar genom redaktionella beslut och utgivningsscheman och mellanrummen mellan stycken.
 
-Det andra lagret är nytt. Det är tystnaden hos någon som blivit diagnostiserad och har bestämt att diagnosen inte ska diskuteras, inte för att den är fel, utan för att att diskutera den skulle kräva att man erkänner att filerna inte är filer. De är speglar.
+Det andra lagret är nytt. Det är tystnaden hos någon som blivit diagnostiserad och har bestämt att diagnosen inte ska diskuteras, för att att diskutera den skulle kräva att man erkänner att filerna inte är filer. De är speglar.
 
 Och speglar, i en byggnad som aldrig låst sina dörrar, är de farligaste föremålen - inte för att de visar vad som finns, utan för att de visar att byggnaden har iakttagit dig på samma sätt som du har iakttagit byggnaden.
 
