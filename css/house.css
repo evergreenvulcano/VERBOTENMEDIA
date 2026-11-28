@@ -4163,3 +4163,36 @@ body.house .series-card img {
 body.news .meta,
 .news-band .meta,
 .news-band a.meta { color: #3a3632; }
+
+/* Praktikanten: fifteen issues, paper, one green note. */
+.prakt-hero { display:grid; grid-template-columns: minmax(180px, 320px) 1fr; gap: 2rem; padding: 2.5rem 48px 1rem; align-items: end; }
+.prakt-hero img { width: 100%; height: auto; }
+.prakt-hero h1 { font-size: clamp(3rem, 7vw, 5.5rem); line-height: 0.9; }
+.prakt-credits { list-style: none; font-family: var(--meta); font-size: 12px; letter-spacing: 0.04em; margin: 1rem 0; }
+.postit {
+  display: inline-block;
+  background: #d6e38a;
+  color: #243018;
+  padding: 0.9rem 1rem;
+  max-width: 14rem;
+  font-family: var(--cap);
+  font-size: 0.95rem;
+  line-height: 1.35;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 1px 3px rgba(0,0,0,.18);
+}
+.issue-filters { display:flex; gap: 0.4rem; flex-wrap: wrap; padding: 1rem 48px; border-top: 1px solid var(--ink); }
+.issue-filters button { font-family: var(--meta); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; border: 1px solid var(--ink); padding: 0.45rem 0.7rem; cursor: pointer; background: transparent; }
+.issue-filters button.is-on { background: var(--ink); color: var(--paper); }
+.issue-grid { display:grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 1rem; padding: 0 48px 2rem; }
+.issue-card { min-width: 0; border-top: 6px solid var(--card, var(--ink)); }
+.issue-card a { color: inherit; display: block; }
+body.house .issue-card img { width: 100%; height: 140px; object-fit: cover; display: block; margin-bottom: 0.45rem; }
+.issue-card h3 { font-family: var(--display); font-weight: 400; font-size: 1.25rem; }
+.issue-count { font-family: var(--meta); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mute); }
+.prakt-note { padding-bottom: 3rem; color: var(--ink-2); }
+@media (max-width: 980px) {
+  .prakt-hero, .issue-filters, .issue-grid { padding-left: 1.1rem; padding-right: 1.1rem; }
+  .prakt-hero, .issue-grid { grid-template-columns: 1fr; }
+  body.house .issue-card img { height: 200px; }
+}

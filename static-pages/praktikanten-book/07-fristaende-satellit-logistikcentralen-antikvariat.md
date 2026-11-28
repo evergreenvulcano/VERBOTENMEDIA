@@ -9,6 +9,8 @@ mode: "shortstory"
 layout: "article"
 ---
 
+om logistikcentralen var ett antikvariat utan uppkoppling
+
 ### I. Ankomsten
 
 Värmeelementet klickade. Inte regelbundet, inte som ett ur, utan med den typ av oregelbundenhet som uppstår när metall expanderar mot metall i ett rum som ingen har bett att bli varmt. Det var det första hon hörde. Inte sina egna steg, inte dörren, inte gatan utanför - klickandet.

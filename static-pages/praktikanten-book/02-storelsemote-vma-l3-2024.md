@@ -9,6 +9,14 @@ mode: "shortstory"
 layout: "article"
 ---
 
+- med tilläggsärende: administrativ status för registrerade frånvaror -
+
+Verboten Media, Logistikcentralen, onsdag, kl. 21:17
+
+Protokoll version 0.9b - ej distribuerat, ej godkänt, ej signerat
+
+Aktiva frånvaror: se Bilaga F (bifogad, tom)
+
 ### § I. ANKOMST OCH RUMMETS ONTOLOGISKA STATUS
 
 Lysröret flimrade med elva sekunders intervall. Det hade gått från tolv till elva sedan förra mötet, en förändring ingen hade dokumenterat men alla upplevde som ett tryck.

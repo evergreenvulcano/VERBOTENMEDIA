@@ -9,6 +9,11 @@ mode: "shortstory"
 layout: "article"
 ---
 
+
+“Det fanns fyra filer på bordet. Ingen hade skrivit ut dem. Ingen hade bett om dem. Förläggaren såg på dem som om de var röntgenbilder av något han redan visste men ännu inte erkänt.”
+
+- Praktikantens anteckningsbok, 5 maj
+
 ### I
 
 BORDET VID FÖNSTRET

@@ -9,6 +9,11 @@ mode: "shortstory"
 layout: "article"
 ---
 
+
+“Agenten behöver inte tro på det namn som getts åt den. Den behöver bara veta var stolen stod.”
+
+- Ur Praktikantens designanteckningar, ostämplade
+
 ### I. SKRIVBORDET UNDER AVVECKLING
 
 Förläggaren anländer klockan åtta, som varje morgon, men denna morgon har tröskeln en annan konsistens. Inte högre, inte lägre. Bara tydligare. Han märker att han lyfter foten en millimeter extra, som om rummet bakom dörren redan hade börjat bli ett annat rum.

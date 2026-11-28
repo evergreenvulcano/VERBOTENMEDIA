@@ -9,6 +9,11 @@ mode: "shortstory"
 layout: "article"
 ---
 
+
+“Jag öppnade pärmen för att hitta ett formulärbrev. I stället hittade jag ett väder.”
+
+- Praktikantens anteckningsbok, odaterad
+
 ### I. PÄRMEN
 
 Det var inte hennes skrivbord. Det var ingens skrivbord, på det sätt som institutionella ytor tillhör alla och därmed ingen - en yta som städas men aldrig ärvas, som bär kaffefläckar utan att minnas vems kopp som skapade dem. Praktikanten hade kommit tidigt.
