@@ -4120,3 +4120,8 @@ body.reader-type-xl .article-body { font-size: 1.35rem; }
   .reader-bar { flex-wrap: wrap; }
   .reader-drawer ol { columns: 1; }
 }
+
+/* Newsprint meta must stay darker than the sheet. */
+body.news .meta,
+.news-band .meta,
+.news-band a.meta { color: #3a3632; }
