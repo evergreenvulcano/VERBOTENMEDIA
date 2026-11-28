@@ -47,7 +47,7 @@ Förläggaren stirrar upp i ögonbrynen, suckar och övergår till manuell; tryc
 
 Jag måste nog kolla om den här själv, slår det mig. Säger jag något bra?
 
-![I Sverige bastar man tillsammans i en bastu med eller utan kläder, det är en grundläggande princip att man får bestämma själv nu för tiden, vad man tycker och tänker om det.](../../assets/verboten-origins-strunt.png)
+![I Sverige bastar man tillsammans i en bastu med eller utan kläder, det är en grundläggande princip att man får bestämma själv nu för tiden, vad man tycker och tänker om det.](../../assets/verboten-origins-strunt.webp)
 
 *
 
@@ -67,7 +67,7 @@ Din far är ett känslosamt ämne för mig, jag vill varken tvinga ned dig på m
 
 Ingen kan spela dubbeltennis som Flempo Guyenjaure. Håkan Bacon kan knappt röra på skinkorna. Flempo tycker itne att det spelar någon roll. Alla relationer är inte tennisadepter. Flempo är en nationell ikon, sinnebilden för en fadersgestalt som håller samman lokala regioner per pur automatik, körkort och munläder.
 
-![Flempo Guyenjaure har många spjärn i elden sedan Vinterpratet 2019.](../../assets/kinectic-labs.png)
+![Flempo Guyenjaure har många spjärn i elden sedan Vinterpratet 2019.](../../assets/kinectic-labs.webp)
 
 Men påminn mig ånyo herr förläggare, vad gör vi här nu igen? Varför är du inte ute och viftar med kuken så att säga? Varför har inte du en liten integrationsmiddag i familjens samklang, varför låter du inte så att säga europas gränser strömma genom dammen när det är så hejdlöst vackert i skyn?
 
@@ -89,7 +89,7 @@ Oj ok. Jo men, oj, ja. Jag hör gärna om dina erfarenheter eller vad det kan t�
 
 Man kan tänka lite som att motsvarigheten i modern tid vore att inte logga ut, sitta uppe hela nätterna och yra med kommunikationsteknologierna, låta nätverken glida in i varandra. Det är meningsfullt att referera till andra personers empiri om de kan illustrera tidens skiftningar, vi lyder som bekant under tidens nycker, tidevarvet eller zeitgeisten gör lite vad den vill med oss i den grad vi är omedvetna om den, så jag är glad att ha kläckt någon slags idé hos dig, eller åtminstone närt grogrunden för en uppfattning om något annat än dina egna små löjliga subjektiviteter.
 
-![Tillhörighet och arbetsinsats. Praktikanten checkar alla boxar men fastnar ändå vid ett kontorsmatsalslunchbord på ett sjukande skepp.](../../assets/praktikanten-genz-fl-dx-w1.png)
+![Tillhörighet och arbetsinsats. Praktikanten checkar alla boxar men fastnar ändå vid ett kontorsmatsalslunchbord på ett sjukande skepp.](../../assets/praktikanten-genz-fl-dx-w1.webp)
 
 Jag är *generation Z*, tro inte att jag tar lätt på det här, och så är jag enfp. Du sa i föreläsningen att du tillhör *millenials*?
 
@@ -107,7 +107,7 @@ Gärna, herr förläggare. Jag vill gärna arbeta med dig. Jag har hört att det
 
 Kalla det vad du vill, nu kör vi!
 
-![Mårten Lättman, pålastningskoordinatör och avhämtningsleverantör på Pump & Dunk AB. Han jobbade med AI innan du ens chattat med ett semantiskt gränssnitt i dina vildaste drömmar. Nu är han hemlös i sviterna av sitt tunga amfetaminberoende, som stängde ned hjärnfunktion vars frånfälle påverkade jorden lika mycket som när satellitkapslar slocknar, sönderskjutna av orbitalskrot, kvarvarande i omloppsbana.](../../assets/lattman.png)
+![Mårten Lättman, pålastningskoordinatör och avhämtningsleverantör på Pump & Dunk AB. Han jobbade med AI innan du ens chattat med ett semantiskt gränssnitt i dina vildaste drömmar. Nu är han hemlös i sviterna av sitt tunga amfetaminberoende, som stängde ned hjärnfunktion vars frånfälle påverkade jorden lika mycket som när satellitkapslar slocknar, sönderskjutna av orbitalskrot, kvarvarande i omloppsbana.](../../assets/lattman.webp)
 
 *
 
@@ -129,7 +129,7 @@ Sådan dubbelhet har vi djup förståelse och respekt för inom det skuggsamiska
 
 *
 
-![Du är ensam här.](../../assets/digital-underklass.png)
+![Du är ensam här.](../../assets/digital-underklass.webp)
 
 
 Förläggaren försöker att förstå ett telefonsamtal. Vanligtvis brukar han få mail vilket spelar in i tiden det tar att krama huvudet runt det elektroniska meddelandets innehåll. I ren panik hade han slängt in mailet i AI:ns omtolkningsalgoritm, men vis av erfarenheten att språkmodeller enbart hanterar enstaka vektorer för att ge sken av helheten hos mängdernas syntesmultitud, läste han inte bara mellan raderna, han läste rakt av sin sylvassa intuitiva tolkning samtidigt som den genererades blott mikrosekunder efter ögonens kontakt med krumelurerna. *Semantik, det låter som en honhund.* Han hade blivit såpass van att hantera språkmassor på detta sinnesalkemiska hypermaner att det numera skedde automatiskt också vid röstkommunikation, dock enbart sådan som saknade ansiktsigenkänning, då dylik rumsnärvaro förflyttade sorteringsenhetens omfång från binär till rent triangulär terräng. Telefonsamtal däremot är som skyltar: envägskommunikation i symbios. Rösten en avatar för kroppen, orden en skylt för det där man nu försöker ge uttryck för när man *talas vid*.
@@ -150,7 +150,7 @@ Roligt! Ja, var? Och när?!
 
 100 års sikt och etik på plats. Jag anser att jag är där! Jag vill vara, och det måste resonera med ditt värv!, min högt ärade förläggare. Trots att man gjort sig själv onödig genom att sortera in sina vänskaper under bärsfliken och försvunnit ur de flesta sammanhang ... Personliga relationer kan utmynna i kritik, javisst, feedback som går in igenom dövörat och ut ur det andra, tillhörande örat. Men nu kan memen dras "AFK" in och upp i litterär utopi, och då säger jag utopi inte teknoutopi - vi är inget annat än kroppsmaskiner, detta fattar de förmögna, de själsligt beskäftiga, de uppåtsträvande, rimligtvis de resursrika som kan leda mig vidare på resan mot miljardärens häcksmidda trädgårdsodling!
 
-![En ventilationstrumma i logistikcentralen. Här färdas ljud som obfuskerar signal och spär ut den i brus](../../assets/ventilationstrumma.png) 
+![En ventilationstrumma i logistikcentralen. Här färdas ljud som obfuskerar signal och spär ut den i brus](../../assets/ventilationstrumma.webp) 
 
 Förläggaren vrider nacken i ett cp-ryck så luren skvalpar mot axelns stenhamn, mikrofondelen hovrar över vänster bröstvårta som han låter citationsfingrarna smattra i tangentbordet. Han ropar: BRA! BRA! FORTSÄTT! Och Författaren, en ärad och erfaren kombatant i Glaspärlespelet, märker inget av detta, han fortsätter, han ångar på:
 
@@ -180,7 +180,7 @@ GE MIG ETT T, R, A, N, S, G, R, E, S, S, E, R, A! T-R-A-N-S-G-R-E-S-S-E-R-A! Ett
 
 Yoo killen är whicked.
 
-![Förläggaren vaknar under din säng, skräckslagen, tänk om något skrämmande väntar på honom där ute i rummet?](../../assets/sleepwalker-origins-gloriaphic-sidewindpng.png)
+![Förläggaren vaknar under din säng, skräckslagen, tänk om något skrämmande väntar på honom där ute i rummet?](../../assets/sleepwalker-origins-gloriaphic-sidewindpng.webp)
 
 
 Ni vet inte om det men det finns en överhängande risk att alla här just nu är betraktade på avstånd av ett ofantligt monster. Ett monster som sjunger locktoner om själslig utveckling - vad är det ens för ett jävla hittepå! - och psykologiska hjältedåd, som försöker lura i folk att de kan göra annorlunda om de vill, att de kan vida överskrida sina tröskelkomplex och förändra sig själva i positiv riktning! Och att detta skulle göra grund för ett bättre lokalsamhälle, ett bättre regionalt företagande och en förändrad upplevelse av kollektivet såsom land betraktat! Monstret är en utopiernas hycklande lönnmördare, som frikostigt och utan skrupler stjäl människors uppmärksamhet för sina egna obehärskade företag - och om man är kapabel att stjäla det som gör en människa till själ - tänk er då vad mer monstret inte är benäget att begå för brott! Han tittar på er just nu!

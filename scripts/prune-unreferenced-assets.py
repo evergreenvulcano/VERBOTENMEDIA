@@ -39,6 +39,11 @@ def main() -> int:
         name = path.name
         if rel in blob or name in blob:
             continue
+        # The reader asks for the 800 px sibling of a referenced WebP.
+        if name.endswith("-800.webp"):
+            full = name[: -len("-800.webp")] + ".webp"
+            if full in blob or full.replace(".webp", ".png") in blob:
+                continue
         removed.append(rel)
         path.unlink()
 

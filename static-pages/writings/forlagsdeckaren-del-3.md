@@ -28,7 +28,7 @@ När människan får höra personen tala så blir människan varse att personen 
 
 - Jamen vad härligt att höra. Det var roligt att prata om det här med dig. 
 
-![-](../../assets/sleepwalker-origins.png)
+![-](../../assets/sleepwalker-origins.webp)
 
 Förläggaren tittar på det lilla hundlivet och slås av hur ögonen förlorat kopplingen med artfränderna, där det vanligtvis figurerar hot om våld finns bara en blank tvärkärlek, en sodomitisk vilja att ge upp hela sitt väsen för att smälta samman med sin förövare. Eunucker brukar vara slugare än så, drar han sig till minnes; sju långa säsonger av Spel om Troner, flintskalliga konspiratörer som flyter mellan dvärgskap och hovmän lika enkelt som tungan smörjer arabiska esteter av smärtsam innebörd, på knä framför kyssta ringar. Det faktum att hundens matte kastrerat honom efter en viss tid har gett ekon på vattnet, ringar in bristen på syftersenlig evolution – han hotar ingen, den lille krabaten.  
 
@@ -95,7 +95,7 @@ Förläggaren pekar mot hundkojan.
 
 – Givet att det är människans självmedvetande som lyft henne ur naturen, och att denna primärt reflekteras i skillnader gentemot andra snarlika organismers existensformer här i cyanobakteriens Kali Yuga… Att detta uppbrottsliga självmedvetande saknas hos exempelvis hunden här, givet detta är det mycket mer troligt att vi existerar inuti honom snarare än att han är här hemma hos oss. Där har du naturen. Som förryckt.
 
-![-](../../assets/sleepwalker-origins-tilt.png)
+![-](../../assets/sleepwalker-origins-tilt.webp)
 
 Han leker med idén att en annan aktiv arketyp inom, geniets!, surrat fast det eviga barnet vid en slags mikroindustriell utsugningsrigg; barnets bröstvårtor mjölkas av två tilltagna mekaniska sugkoppar. Förläggaren skriver ett litet mail till någon typ: Vi kan redan nu ta höjd för en verksamhet utan slagsmål som underhållning. Han slås av att han inte har en aning om vad York betyder och tvivlar kring vilket etymologiskt lexikon han bör riva ned ur bokhyllan. Samtidigt har han utvecklat ett nytt perspektiv på sin psykiska ohälsa, som nu kan komma till uttryck, efter att ha fördjupat sin förståelse om perspektiven som präglade händelseförloppen kring hans olyckliga period mellan tio och tjugosju års ålder. Sedan begick han ultracentral relation och kunde inte fly från sig själv längre heller på det sättet som tidigare relation hade bäddat för. Sexet sublimare än aldrig förr. Det är en mycket ädel konst att tillägna njutningen ur evenemang med en början och ett slut, och bygger på en form av sjuklig frihetsversion, en som inte fastnar, som inte fäster sig vid annat än förgänglighet och immanens. 
 
@@ -137,7 +137,7 @@ raklång under molnbädden och beakta
 
 monstruositeten. 
 
-![-](../../assets/sleepwalker-origins-tilt-rebuild.png)
+![-](../../assets/sleepwalker-origins-tilt-rebuild.webp)
 
 Strukturen på nätverket betyder mer för hur *saker slår.* Kom ihåg att de besvikna bara försvarar sig när de vissnar; det är du som förkroppsligar mikroaggressionen i att vad som ska bli ännu inte riktigt är hitom kommet här, kliar och river och i värsta fall, riffar dissonanta ackord så att man stänger av stereon. Mono mono mono! Vem skulle börja läsa in först? Tävlingen i antigenerativitet var drabbande hjärtlig. Det var kort och gott en sorglig och lång tid. Processerna som behövde etableras kunde inte införlivas, delvis på grund av bristfälligt ledarskap, vilket accentuerades av än värre följarskap. Följarna kände sig träffade av trendgift, mycket flög ovanför ledarnas tongivande huvud. Materialet fanns där, men beskeden och visionen. Nä, väldigt luddigt allting. Ingen fick något svar och ingen visade intresse för att lösa de tekniska omständligheterna. Inuti felmarginalen syns små anteckningar som förlänger läshäftet ut i informationsdistributionens fotosynteser, varierade pråpåer som spirar och förlegas, sprudlar och revideras. 
 
@@ -191,7 +191,7 @@ att själva intressera sig för
 
 långsiktig syretillförsel. 
 
-![-](../../assets/sleepwalker-origins-gloriaphic.png)
+![-](../../assets/sleepwalker-origins-gloriaphic.webp)
 
 Det står klart och tydligt bland avtalsrättens trätotröskade paragrafer till vilken grad en arbetstagare kan förväntas behöva forceras att hålla tyst kring exempelvis ett kundföretags egenheter. Trots detta kunde förlaget inte låta bli att ta in en praktikant. Men att kalla praktikanten för självmordsbenägen, var det inte att kasta ut barnet med badvattnet eller gjuta olja på brandröksvågor? 
 
@@ -237,7 +237,7 @@ Sedan så var det bara över på ett ögonblick. Kometen hade passerat med som m
 
 All tajming inackorderas slutligen i arkiv. Nya drömmar tar vid, inte sällan smakar de beskt. 
 
-![-](../../assets/sleepwalker-origins-gloriaphic-gone.png)
+![-](../../assets/sleepwalker-origins-gloriaphic-gone.webp)
 
 Han inbillar sig att han har skrivit sig fri. Men inte att han gjort det själv. Han är väldigt tacksam och glad för alla som sluter upp, även om de är upptagna med sitt, på sina håll, för det mesta.
 
@@ -259,7 +259,7 @@ Varje bok förändrar världen. Men de flesta böcker inom kommersen är för l�
 
 Det är nämligen så att vi lever i en skenvärld. Nya nyanser uppenbarar sig eller hur man vill uttrycka det.
 
-![-](../../assets/sleepwalker-origins-andemening.png)
+![-](../../assets/sleepwalker-origins-andemening.webp)
 
 Exempelvis: Den synnerligen starka staten är till för att var och en ska beredas frihet att slippa undan andras bördor. Priset vi betalar är ett gåtfullt närmast labyrintiskt skyltsystematiserat kodspråk. Huruvida det *sanna Sverige* misstolkas eller förvrängs – eller båda delarna, det spelar ingen roll eftersom kulturen går nedifrån och upp och inte tvärtom, konceptet Sverige är summan av alla delar och inte en självförsörjande entitet, och därför kan vi tolka vår tid som kommunikatörernas. Så istället för att gå på djupanalys är det enkelt att bara skylla på dem, alla snicksnackare som förgyller allas våra funktionsmedicinerade vardagar med speciellt omistlig information och allmän extroversionstyranni, de står på gatan och skriker, nu har de sällskap av virtuella galningar också.
 
@@ -342,7 +342,7 @@ krampa 	blunda
 låt frånvaron speglas
 i intet inom
 
-![-](../../assets/sleepwalker-origins-andemening2.png)
+![-](../../assets/sleepwalker-origins-andemening2.webp)
 
 Det är svårt men hedersamt, spåren lever allt annat lika företrädesvis i och med framgång, följer dem djupare in i historien, det är enkelt eftersom förläggaren behöver fatta så få beslut, bara binärt frånvarande konstatera höger eller vänster då och då, benen rör på sig bortom rangel. Först rädsla, sedan lätt skam, sedan dialog och så nu en förvirrad nyfikenhet, kanske var det enligt spelreglerna aldrig möjligt att undvika förlustandet på sig själv; *riggen riktad rakt ut i ringen, ristad i retur, ringlar vid ropens rep*. Ångest över att berätta någon annans historia antyds stå i relation till politiken, åtminstone gör språket politik av oron åsamkad av detta faktum, att utsätta någon för det som diktjaget upplever, att historien inte är *hans* och vetskapen om detta föranleder fortsättningsinledningen enligt detta neurotiska, parasympatiska manér – som såklart röner skepsis, men tillvänd sådan, på *arenan*. Under förvanskningen samt kommandoförfarandet döljs nästa lager: rädslan!, ja just det!, den så kallade allmänmänskligheten!
 
@@ -370,7 +370,7 @@ Författaren brister ut i en domderande tirad spridda betraktelser med kroppen s
 
 Det grundläggande nu är att tänka strategiskt. Kring ditt och datt men inte exklusivt, snarare inklusivt. Med det sagt uppmanar jag dig att tänka strategiskt om dig själv, ty jag har så det räcker och blir över på mitt bord, raljerar förläggaren som inte kan förmå sitt tonfall att dölja hur han *börjat ruttna* på de odugligare bråkdelarna av sin högt ärade medmänniskas totalförehavanden, som också råkar vara av gruvlig art. 
 
-![-](../../assets/sleepwalker-origins-andemening3.png)
+![-](../../assets/sleepwalker-origins-andemening3.webp)
 
 
 Författaren lägger på, förnärmad men likväl stimulerad –  det är vad det innebär att socialisera, att bry sig om och rapportera, det vill säga färglägga någon annans värld, man får räkna med att pilar sänds emot en och att huden är tjock nog också för denna skur. Han gör ju inget annat än att tänka strategiskt, även om det nu för honom till den återkommande punkten där språket bryter samman och djuret svassar fritt bland andra, i rovtagen på perfektionspanorerad pangplatå: här och nu när vi aldrig har kommit längre än där vi nu kan tänkas vara givet var vi har varit såsom vi förstår det numera. Såpass, såpass, anslutningen har avbrutits och författaren, viss om sin viktiga roll i den historiska handlingen, försvinner ur berättelsen som förläggaren knyter sista sidenbandet runt ännu ett prydligt paket, vars papper präglar synfältet med en fokuserat entusiasmerande, kittlande lustfylld estetik. Artefakten ska sändas till en adress och det lär ta dagar för försändelsen att nå sin destination, kanske månader, det är inga konstigheter,  landet är långt, man kan förstå att saker tar tid, medan Författaren antagligen vistas utomlands, vad finns det att skriva om här?

@@ -88,13 +88,17 @@
 
   /* --- Active nav link ------------------------------------ */
   function initActiveNav() {
+    var section = document.body.getAttribute('data-section') || '';
     var path = window.location.pathname;
     var filename = path.split('/').pop() || 'index.html';
-    document.querySelectorAll('.nav-links a').forEach(function (a) {
+    document.querySelectorAll('.nav-links a, .footer-links a').forEach(function (a) {
+      var key = a.getAttribute('data-nav') || '';
       var href = a.getAttribute('href') || '';
       var hname = href.split('/').pop() || 'index.html';
-      if (hname === filename || (filename === '' && hname === 'index.html')) {
+      var on = (section && key === section) || (!section && (hname === filename || (filename === '' && hname === 'index.html')));
+      if (on) {
         a.classList.add('active');
+        if (a.closest('.nav-links')) a.setAttribute('aria-current', 'page');
       }
     });
   }

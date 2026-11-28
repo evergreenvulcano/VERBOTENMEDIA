@@ -43,7 +43,7 @@
   --transition-slow: 600ms ease;
   --brand-mark: url('../assets/v_precise.svg');
   --brand-divider: url('../assets/divider-single.svg');
-  --brand-aura: url('../assets/v_clean.png');
+  --brand-aura: url('../assets/v_clean.webp');
 }
 
 /* --- Reset ------------------------------------------------ */
