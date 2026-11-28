@@ -1,175 +1,588 @@
 {
-  "book": "Knäckt av Spräck",
-  "parts": [
-    {
-      "id": "boken",
-      "label": "Boken",
-      "title": null,
-      "kicker": null,
-      "chapters": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
-      ],
-      "threshold_image": "assets/knackt-av-sprack/01_datahall-0147.webp"
-    }
-  ],
-  "chapters": [
-    {
-      "n": 1,
-      "title": "Prolog - Datahall 07",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/00-prolog-datahall-07.md",
-      "location": "",
-      "words": 597
-    },
-    {
-      "n": 2,
-      "title": "Mossboxen",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/01-mossboxen.md",
-      "location": "",
-      "words": 549
-    },
-    {
-      "n": 3,
-      "title": "Booleanska Cirkusen",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/02-booleanska-cirkusen.md",
-      "location": "",
-      "words": 521
-    },
-    {
-      "n": 4,
-      "title": "Kläckt av Spräck",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/03-klackt-av-sprack.md",
-      "location": "",
-      "words": 371
-    },
-    {
-      "n": 5,
-      "title": "Trafikrapportens fyra format",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/04-trafikrapportens-fyra-format.md",
-      "location": "",
-      "words": 401
-    },
-    {
-      "n": 6,
-      "title": "Sista Turnén",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/05-sista-turnen.md",
-      "location": "",
-      "words": 395
-    },
-    {
-      "n": 7,
-      "title": "Kat Persson och 7.0-målvakten",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/06-kat-persson-och-7-0-malvakten.md",
-      "location": "",
-      "words": 215
-    },
-    {
-      "n": 8,
-      "title": "Lillfrugan och pipelinen",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/07-lillfrugan-och-pipelinen.md",
-      "location": "",
-      "words": 102
-    },
-    {
-      "n": 9,
-      "title": "Del I:s cliffhanger",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/08-del-i-cliffhanger.md",
-      "location": "",
-      "words": 119
-    },
-    {
-      "n": 10,
-      "title": "Succession genom grammatik",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/09-succession-genom-grammatik.md",
-      "location": "",
-      "words": 267
-    },
-    {
-      "n": 11,
-      "title": "ÖDESMOTOR byggs",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/10-odesmotor-byggs.md",
-      "location": "",
-      "words": 228
-    },
-    {
-      "n": 12,
-      "title": "Artikelmotorn",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/11-artikelmotorn.md",
-      "location": "",
-      "words": 233
-    },
-    {
-      "n": 13,
-      "title": "Del II:s cliffhanger",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/12-del-ii-cliffhanger.md",
-      "location": "",
-      "words": 108
-    },
-    {
-      "n": 14,
-      "title": "Banketten",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/13-banketten.md",
-      "location": "",
-      "words": 336
-    },
-    {
-      "n": 15,
-      "title": "Ghost Era",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/14-ghost-era.md",
-      "location": "",
-      "words": 286
-    },
-    {
-      "n": 16,
-      "title": "Jaktsonden",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/15-jaktsonden.md",
-      "location": "",
-      "words": 212
-    },
-    {
-      "n": 17,
-      "title": "BANKETT 013",
-      "part": "boken",
-      "file": "static-pages/knackt-av-sprack/16-bankett-013.md",
-      "location": "",
-      "words": 468
-    }
-  ],
-  "press": {
-    "boken": [
-      "rattegang-falls-nota",
-      "rattegang-falls-media"
-    ]
+ "book": "Knäckt av Spräck",
+ "subtitle": "Hur en offentlighetsmaskin byggde en man, tappade honom och försökte fortsätta brinna utan namn.",
+ "source": {
+  "file": "Helmanus V05_WORKING.docx",
+  "box_file_id": "2389225438966",
+  "box_path": "05_STORYWORLD_INFRA/KNÄCKT_AV_SPRÄCK/00_ACTIVE",
+  "source_header_not_published": "Helmanus v0.2 · Jens Spräck Legacy Universum"
+ },
+ "treatment": "mechanical only: split at Kapitel headings, italics from docx runs kept as *...*, U+2014 replaced with ASCII hyphen per repo rule; no wording changed",
+ "parts": [
+  {
+   "id": "prolog",
+   "label": "Prolog",
+   "title": null,
+   "kicker": null,
+   "chapters": [
+    1
+   ],
+   "threshold_image": "assets/knackt-av-sprack/01_datahall-0147.webp"
+  },
+  {
+   "id": "del-1",
+   "label": "Del I",
+   "title": "Mannen som blev format",
+   "kicker": "Kap 2–13 · Beviskedjan",
+   "chapters": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "threshold_image": "assets/sprack/cirkus-diplom-podium.webp"
+  },
+  {
+   "id": "del-2",
+   "label": "Del II",
+   "title": "Verboten ärver Spräck",
+   "kicker": "Kap 14–26 · Arvsstriden",
+   "chapters": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "threshold_image": "assets/sprack/klackt-av-sprack-bok.webp"
+  },
+  {
+   "id": "del-3",
+   "label": "Del III",
+   "title": "Bolagsspurten",
+   "kicker": "Kap 27–38 · Från bankettens obesvarade fråga till Ghost Era-ingången",
+   "chapters": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "threshold_image": "assets/knackt-av-sprack/08_banketten-servernyckeln.webp"
+  },
+  {
+   "id": "del-4",
+   "label": "Del IV",
+   "title": "Ghost Era",
+   "kicker": "Kap 39–49 · Frånvarons kropp",
+   "chapters": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "threshold_image": "assets/knackt-av-sprack/10_soker-sig-sjalv.webp"
+  },
+  {
+   "id": "epilog",
+   "label": "Epilog",
+   "title": "Det namnlösa håller",
+   "kicker": null,
+   "chapters": [
+    50
+   ],
+   "threshold_image": "assets/sprack/ref-01-author-civic-square-landscape.webp"
   }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Datahall 07",
+   "part": "prolog",
+   "file": "static-pages/knackt-av-sprack/01-datahall-07.md",
+   "location": "Okänd stad · klockan 01:47 · dag 13 av 21",
+   "words": 588,
+   "inline_image": "assets/knackt-av-sprack/01_datahall-0147.webp"
+  },
+  {
+   "n": 2,
+   "title": "Mossboxen",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/02-mossboxen.md",
+   "location": "Kommunfullmäktigesalen · Sundsvall",
+   "words": 660,
+   "inline_image": "assets/knackt-av-sprack/02_mossbox-kabelreparation.webp"
+  },
+  {
+   "n": 3,
+   "title": "Booleanska Cirkusen",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/03-booleanska-cirkusen.md",
+   "location": "Cirkusfältet · konvojen",
+   "words": 661,
+   "inline_image": "assets/knackt-av-sprack/03_cirkusfalt-aggregat.webp"
+  },
+  {
+   "n": 4,
+   "title": "Kläckt av Spräck",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/04-klackt-av-sprack.md",
+   "location": "Hotellrum · Sundsvall · klockan 04:00",
+   "words": 289,
+   "inline_image": "assets/knackt-av-sprack/04_hotell-0400.webp"
+  },
+  {
+   "n": 5,
+   "title": "Verboten ser manuset",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/05-verboten-ser-manuset.md",
+   "location": "Verbotens kontor · Stockholm · en lördag",
+   "words": 400
+  },
+  {
+   "n": 6,
+   "title": "Trafikrapportens fyra format",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/06-trafikrapportens-fyra-format.md",
+   "location": "DATAHALL 07 · konvojen · klockan 03:00",
+   "words": 612
+  },
+  {
+   "n": 7,
+   "title": "Sista Turnén: Pipelinen",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/07-sista-turnen-pipelinen.md",
+   "location": "DATAHALL 07 · konvojen · dag 13 av 21",
+   "words": 236
+  },
+  {
+   "n": 8,
+   "title": "Flempo och tomrummet",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/08-flempo-och-tomrummet.md",
+   "location": "DATAHALL 07 · konvojen · klockan 02:00",
+   "words": 473
+  },
+  {
+   "n": 9,
+   "title": "Håkan Bacon och 30 procent",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/09-hakan-bacon-och-30-procent.md",
+   "location": "DATAHALL 07 · konvojen · klockan 02:45",
+   "words": 468
+  },
+  {
+   "n": 10,
+   "title": "Kat Persson och 7.0-målvakten",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/10-kat-persson-och-7-0-malvakten.md",
+   "location": "Konferensrum · Göteborg · en eftermiddag",
+   "words": 528,
+   "inline_image": "assets/knackt-av-sprack/05_kat-persson-stillhet.webp"
+  },
+  {
+   "n": 11,
+   "title": "Lillfrugan och pipelinen",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/11-lillfrugan-och-pipelinen.md",
+   "location": "Seminarium · Göteborg · en eftermiddag",
+   "words": 356
+  },
+  {
+   "n": 12,
+   "title": "Mossbox-incidenten",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/12-mossbox-incidenten.md",
+   "location": "Sundsvall · kommunhuset · en vecka efter lanseringen",
+   "words": 521,
+   "inline_image": "assets/knackt-av-sprack/06_mossbox-incident-missade-samtal.webp"
+  },
+  {
+   "n": 13,
+   "title": "Del I:s cliffhanger",
+   "part": "del-1",
+   "file": "static-pages/knackt-av-sprack/13-del-i-s-cliffhanger.md",
+   "location": "DATAHALL 07 · konvojen",
+   "words": 123
+  },
+  {
+   "n": 14,
+   "title": "Tre rader i en kommuntidning",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/14-tre-rader-i-en-kommuntidning.md",
+   "location": "Stockholm · Verboten Medias kontor · 2019–2023",
+   "words": 726
+  },
+  {
+   "n": 15,
+   "title": "Verbotens kontor",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/15-verbotens-kontor.md",
+   "location": "Stockholm · Verboten Medias kontor · februari 2023",
+   "words": 143
+  },
+  {
+   "n": 16,
+   "title": "Kläckt av Verboten",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/16-klackt-av-verboten.md",
+   "location": "Stockholm · Verboten Medias kontor · april 2023",
+   "words": 281
+  },
+  {
+   "n": 17,
+   "title": "Spräck läser Verboten",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/17-sprack-laser-verboten.md",
+   "location": "DATAHALL 07 · konvojen · november 2023",
+   "words": 325
+  },
+  {
+   "n": 18,
+   "title": "Presens till preteritum",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/18-presens-till-preteritum.md",
+   "location": "Stockholm · Verboten Medias kontor · september 2023",
+   "words": 351
+  },
+  {
+   "n": 19,
+   "title": "Spräck-modellen",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/19-sprack-modellen.md",
+   "location": "Stockholm · Verboten Medias kontor · september 2023",
+   "words": 301
+  },
+  {
+   "n": 20,
+   "title": "Schemalägg",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/20-schemalagg.md",
+   "location": "Stockholm · Verboten Medias kontor · oktober 2023",
+   "words": 390
+  },
+  {
+   "n": 21,
+   "title": "Malmö-presentationen",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/21-malmo-presentationen.md",
+   "location": "Malmö · Kommunhuset · mars 2024",
+   "words": 498,
+   "inline_image": "assets/knackt-av-sprack/07_malmo-backstage.webp"
+  },
+  {
+   "n": 22,
+   "title": "Den obehagliga arbetsinsikten",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/22-den-obehagliga-arbetsinsikten.md",
+   "location": "Stockholm · Verboten Medias kontor · april 2024",
+   "words": 564
+  },
+  {
+   "n": 23,
+   "title": "Rapporten skickas",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/23-rapporten-skickas.md",
+   "location": "Stockholm · Verboten Medias kontor · april 2024",
+   "words": 259
+  },
+  {
+   "n": 24,
+   "title": "Jaktsonden",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/24-jaktsonden.md",
+   "location": "DATAHALL 07 · konvojen · klockan 03:15",
+   "words": 171
+  },
+  {
+   "n": 25,
+   "title": "Artikelmotorn",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/25-artikelmotorn.md",
+   "location": "DATAHALL 07 · konvojen · åtta månader",
+   "words": 466
+  },
+  {
+   "n": 26,
+   "title": "Moa på tåget",
+   "part": "del-2",
+   "file": "static-pages/knackt-av-sprack/26-moa-pa-taget.md",
+   "location": "Tåget mot Göteborg · morgonen",
+   "words": 435
+  },
+  {
+   "n": 27,
+   "title": "Banketten",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/27-banketten.md",
+   "location": "Göteborg · Hotell Eggers · Konferensrum 3B",
+   "words": 2235,
+   "inline_image": "assets/knackt-av-sprack/08_banketten-servernyckeln.webp"
+  },
+  {
+   "n": 28,
+   "title": "Pressmeddelandet utan mottagare",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/28-pressmeddelandet-utan-mottagare.md",
+   "location": "DATAHALL 07 · konvojen · dagen efter banketten",
+   "words": 550
+  },
+  {
+   "n": 29,
+   "title": "ÖDESMOTOR-schemat",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/29-odesmotor-schemat.md",
+   "location": "DATAHALL 07 · konvojen · en vecka senare",
+   "words": 581,
+   "inline_image": "assets/knackt-av-sprack/09_odesmotor-whiteboard.webp"
+  },
+  {
+   "n": 30,
+   "title": "Bankett 2",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/30-bankett-2.md",
+   "location": "Hyrt konferensrum · Göteborg · tre veckor senare",
+   "words": 736
+  },
+  {
+   "n": 31,
+   "title": "Verboten konjugerar",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/31-verboten-konjugerar.md",
+   "location": "DATAHALL 07 · konvojen · klockan 02:30",
+   "words": 376
+  },
+  {
+   "n": 32,
+   "title": "Artikeln som lämnar serverrummet",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/32-artikeln-som-lamnar-serverrummet.md",
+   "location": "DATAHALL 07 · konvojen · åtta månader in i bolagsspurten",
+   "words": 530
+  },
+  {
+   "n": 33,
+   "title": "Sponsorloggan dras tillbaka",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/33-sponsorloggan-dras-tillbaka.md",
+   "location": "Stockholm · ett kontor · en fredag eftermiddag",
+   "words": 679
+  },
+  {
+   "n": 34,
+   "title": "Carrier Inversion",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/34-carrier-inversion.md",
+   "location": "Stockholm · ett möte · tre veckor och ett pitchdeck",
+   "words": 501
+  },
+  {
+   "n": 35,
+   "title": "Receptionistens post-it-lappar",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/35-receptionistens-post-it-lappar.md",
+   "location": "Spräck Industries kontor · Göteborg · mars–juni",
+   "words": 688
+  },
+  {
+   "n": 36,
+   "title": "BANKETT 013",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/36-bankett-013.md",
+   "location": "Hyrt konferensrum · Stockholm · hösten",
+   "words": 559
+  },
+  {
+   "n": 37,
+   "title": "Jaktsond: Verboten fruktar",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/37-jaktsond-verboten-fruktar.md",
+   "location": "DATAHALL 07 · konvojen · klockan 03:15",
+   "words": 510
+  },
+  {
+   "n": 38,
+   "title": "Linjen utan etikett",
+   "part": "del-3",
+   "file": "static-pages/knackt-av-sprack/38-linjen-utan-etikett.md",
+   "location": "DATAHALL 07 · konvojen · sent",
+   "words": 552
+  },
+  {
+   "n": 39,
+   "title": "Presentationen utan Jens, andra gången",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/39-presentationen-utan-jens-andra-gangen.md",
+   "location": "Uppsala · kommunalt seminarium · en onsdag",
+   "words": 445
+  },
+  {
+   "n": 40,
+   "title": "Kontoret utan Jens",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/40-kontoret-utan-jens.md",
+   "location": "Spräck Industries kontor · Göteborg · en måndag",
+   "words": 575
+  },
+  {
+   "n": 41,
+   "title": "Dokumentet klockan 03:47",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/41-dokumentet-klockan-03-47.md",
+   "location": "DATAHALL 07 · konvojen · natten",
+   "words": 507
+  },
+  {
+   "n": 42,
+   "title": "Moa läser arkivet",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/42-moa-laser-arkivet.md",
+   "location": "Verbotens kontor · Stockholm · en sen eftermiddag",
+   "words": 661
+  },
+  {
+   "n": 43,
+   "title": "Verboten publicerar utan honom",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/43-verboten-publicerar-utan-honom.md",
+   "location": "Verbotens kontor · Stockholm · en tisdag 09:00",
+   "words": 425
+  },
+  {
+   "n": 44,
+   "title": "Telefonen ringer",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/44-telefonen-ringer.md",
+   "location": "Spräck Industries kontor · Göteborg · en torsdag",
+   "words": 415
+  },
+  {
+   "n": 45,
+   "title": "Spräck söker sig själv",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/45-sprack-soker-sig-sjalv.md",
+   "location": "Hotellrum · Sundsvall · sent",
+   "words": 469,
+   "inline_image": "assets/knackt-av-sprack/10_soker-sig-sjalv.webp"
+  },
+  {
+   "n": 46,
+   "title": "Flempo svarar inte",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/46-flempo-svarar-inte.md",
+   "location": "Hotellrum · Sundsvall · samma kväll",
+   "words": 387
+  },
+  {
+   "n": 47,
+   "title": "Ghost-bromsen",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/47-ghost-bromsen.md",
+   "location": "DATAHALL 07 · konvojen · en vecka senare",
+   "words": 374
+  },
+  {
+   "n": 48,
+   "title": "Samma dag",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/48-samma-dag.md",
+   "location": "DATAHALL 07 + Verbotens kontor · en tisdag",
+   "words": 368
+  },
+  {
+   "n": 49,
+   "title": "Linjen står kvar",
+   "part": "del-4",
+   "file": "static-pages/knackt-av-sprack/49-linjen-star-kvar.md",
+   "location": "DATAHALL 07 · konvojen · sent",
+   "words": 516
+  },
+  {
+   "n": 50,
+   "title": "Det namnlösa håller",
+   "part": "epilog",
+   "file": "static-pages/knackt-av-sprack/50-det-namnlosa-haller.md",
+   "location": null,
+   "words": 1233
+  }
+ ],
+ "total_words": 25697,
+ "cover": "assets/sprack/knackt-jacket-front.webp",
+ "back": "assets/sprack/knackt-jacket-back.webp",
+ "press": {
+  "prolog": [
+   "dataekonomi-cirkusvagn-artikel"
+  ],
+  "del-1": [
+   "mojang-mossa-trad",
+   "skogsmaskin-investering-artikel",
+   "klackt-hemligt-dossier",
+   "kungen-medalj-ceremoni",
+   "klackt-medalj-mottagare",
+   "zlatan-rymdtennis-final"
+  ],
+  "del-2": [
+   "lore-vm-fejd-escalation1",
+   "servercirkus-portalservice-dossier",
+   "lerum-kampanj-editorial-reportage"
+  ],
+  "del-3": [
+   "rattegang-falls-nota",
+   "rattegang-falls-media",
+   "lore-vm-fejd-trial01",
+   "aktieaffar-forbryllar-tabloid"
+  ],
+  "del-4": [
+   "melodifestivalen-odds-artikel",
+   "dramaten-smurfarna-artikel"
+  ],
+  "posters": [
+   "posthuman-cannonball-poster",
+   "terminal-detective-poster"
+  ]
+ },
+ "press_note": "Editorial grouping for Tidningen plates and the \"Samma natt i pressen\" margin links. Paths: assets/sprack/<name>.webp (+ -800.webp). Regroup freely if a plate reads better elsewhere.",
+ "series": [
+  {
+   "n": 1,
+   "title": "Knäckt av Spräck",
+   "state": "this book"
+  },
+  {
+   "n": 2,
+   "title": "Marknadsnoir",
+   "state": "cover + sample (K1 Fältet mellan två städer) only, full text later",
+   "cover": "assets/marknadsnoir/marknadsnoir-page-01.webp"
+  },
+  {
+   "n": 3,
+   "title": null,
+   "state": "reserved: empty slot, no fake title or cover"
+  },
+  {
+   "n": 4,
+   "title": null,
+   "state": "possible position: empty slot"
+  }
+ ]
 }
