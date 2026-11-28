@@ -33,9 +33,9 @@ Not allowed here by default:
 3. [`praktikanten.md`](praktikanten.md)
 4. [`wise-consultant.md`](wise-consultant.md)
 5. [`banketter.md`](banketter.md)
-6. [`Playable utilities`](../../utility_prompts/xprmnt_zn/README.md)
+6. Playable utilities (repository text, not served on the domain)
 7. [`SLUICE_REGISTER_TEMPLATE.md`](SLUICE_REGISTER_TEMPLATE.md)
-8. [`XPRMNT-ZN membrane doctrine`](../../docs/doctrine/xprmnt-zn-membrane.md)
+8. XPRMNT-ZN membrane doctrine (repository note, not served on the domain)
 
 ## Material Bodies
 

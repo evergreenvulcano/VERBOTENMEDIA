@@ -56,8 +56,7 @@ The novel's own three-thread structure - Mary, Dawkin, Arthur - provides a struc
 
 1. [Lex: funkonaturalism](lex-funkonaturalism.md)
 2. [The Wound, the Attractor, and the Controlled Abandonment](the-wound-the-attractor-and-the-controlled-abandonment.md)
-3. [Declaration of Intent](declaration-of-intent.md)
-4. [Klangbotten Snippets](klangbotten-snippets.md)
+3. [Klangbotten Snippets](klangbotten-snippets.md)
 
 #### Publik testyta
 
