@@ -145,7 +145,7 @@
     plates.forEach(function (name) {
       var src = 'assets/sprack/' + name + '.webp';
       var small = 'assets/sprack/' + name + '-800.webp';
-      html += '<li><a href="tidningen.html#' + esc(name) + '"><img src="' + src + '" srcset="' + small + ' 800w, ' + src + ' 1536w" alt="Ur pressarkivet" width="1536" height="1024" loading="eager" decoding="async"><span>Öppnas i Tidningen</span></a></li>';
+      html += '<li><a href="tidningen.html#' + esc(name) + '"><img src="' + src + '" srcset="' + small + ' 800w, ' + src + ' 1536w" alt="Tidningsuppslag" width="1536" height="1024" loading="eager" decoding="async"><span>Tidningen</span></a></li>';
     });
     html += '</ul>';
     margin.innerHTML = html;
