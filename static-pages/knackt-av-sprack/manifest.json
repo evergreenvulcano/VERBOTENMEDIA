@@ -1,0 +1,175 @@
+{
+  "book": "Knäckt av Spräck",
+  "parts": [
+    {
+      "id": "boken",
+      "label": "Boken",
+      "title": null,
+      "kicker": null,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "threshold_image": "assets/knackt-av-sprack/01_datahall-0147.webp"
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Prolog - Datahall 07",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/00-prolog-datahall-07.md",
+      "location": "",
+      "words": 597
+    },
+    {
+      "n": 2,
+      "title": "Mossboxen",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/01-mossboxen.md",
+      "location": "",
+      "words": 549
+    },
+    {
+      "n": 3,
+      "title": "Booleanska Cirkusen",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/02-booleanska-cirkusen.md",
+      "location": "",
+      "words": 521
+    },
+    {
+      "n": 4,
+      "title": "Kläckt av Spräck",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/03-klackt-av-sprack.md",
+      "location": "",
+      "words": 371
+    },
+    {
+      "n": 5,
+      "title": "Trafikrapportens fyra format",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/04-trafikrapportens-fyra-format.md",
+      "location": "",
+      "words": 401
+    },
+    {
+      "n": 6,
+      "title": "Sista Turnén",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/05-sista-turnen.md",
+      "location": "",
+      "words": 395
+    },
+    {
+      "n": 7,
+      "title": "Kat Persson och 7.0-målvakten",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/06-kat-persson-och-7-0-malvakten.md",
+      "location": "",
+      "words": 215
+    },
+    {
+      "n": 8,
+      "title": "Lillfrugan och pipelinen",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/07-lillfrugan-och-pipelinen.md",
+      "location": "",
+      "words": 102
+    },
+    {
+      "n": 9,
+      "title": "Del I:s cliffhanger",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/08-del-i-cliffhanger.md",
+      "location": "",
+      "words": 119
+    },
+    {
+      "n": 10,
+      "title": "Succession genom grammatik",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/09-succession-genom-grammatik.md",
+      "location": "",
+      "words": 267
+    },
+    {
+      "n": 11,
+      "title": "ÖDESMOTOR byggs",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/10-odesmotor-byggs.md",
+      "location": "",
+      "words": 228
+    },
+    {
+      "n": 12,
+      "title": "Artikelmotorn",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/11-artikelmotorn.md",
+      "location": "",
+      "words": 233
+    },
+    {
+      "n": 13,
+      "title": "Del II:s cliffhanger",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/12-del-ii-cliffhanger.md",
+      "location": "",
+      "words": 108
+    },
+    {
+      "n": 14,
+      "title": "Banketten",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/13-banketten.md",
+      "location": "",
+      "words": 336
+    },
+    {
+      "n": 15,
+      "title": "Ghost Era",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/14-ghost-era.md",
+      "location": "",
+      "words": 286
+    },
+    {
+      "n": 16,
+      "title": "Jaktsonden",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/15-jaktsonden.md",
+      "location": "",
+      "words": 212
+    },
+    {
+      "n": 17,
+      "title": "BANKETT 013",
+      "part": "boken",
+      "file": "static-pages/knackt-av-sprack/16-bankett-013.md",
+      "location": "",
+      "words": 468
+    }
+  ],
+  "press": {
+    "boken": [
+      "rattegang-falls-nota",
+      "rattegang-falls-media"
+    ]
+  }
+}
