@@ -3975,12 +3975,13 @@ body.house:not(.night) .article-body blockquote {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   gap: 2rem;
-  background: var(--night);
-  color: var(--fg);
+  background: #0d0d0d;
+  color: #e2ddd6;
   padding: 3rem 48px 4rem;
 }
-.descent p { color: var(--fg-mute); font-family: var(--read); max-width: 36rem; }
-.descent .meta { color: var(--fg-mute); }
+.descent p { color: #d4cdc3; font-family: var(--read); max-width: 36rem; }
+.descent .meta { color: #d4cdc3; }
+.descent a { color: #e2ddd6; }
 .room-list { list-style: none; margin-top: 1.5rem; }
 .room-list li {
   display: flex;
@@ -3998,7 +3999,7 @@ body.house:not(.night) .article-body blockquote {
   text-transform: uppercase;
   border: 1px solid currentColor;
   padding: 2px 6px;
-  color: var(--fg-mute);
+  color: #d4cdc3;
 }
 .descent img { width: 100%; height: 100%; object-fit: cover; max-height: 34rem; }
 
@@ -4042,8 +4043,11 @@ body.is-reader .site-nav { display: none; }
 }
 .reader-drawer ol { list-style: none; columns: 2; }
 .reader-drawer a { font-family: var(--read); }
-.reader-threshold { display: grid; grid-template-columns: 1.2fr 0.8fr; min-height: 70vh; background: var(--night); color: var(--fg); }
-.reader-threshold img { width: 100%; height: 70vh; object-fit: cover; }
+.reader-threshold { display: grid; grid-template-columns: 1.2fr 0.8fr; min-height: 70vh; background: #0d0d0d; color: #e2ddd6; }
+.reader-threshold img { width: 100%; height: 70vh; object-fit: cover; display: block; background: #1a1a1a; }
+.reader-threshold .meta,
+.reader-threshold h2,
+.reader-threshold p { color: #e2ddd6; }
 .threshold-copy { padding: 3rem; align-self: center; }
 .reader-threshold button {
   margin-top: 1.2rem;
@@ -4051,13 +4055,14 @@ body.is-reader .site-nav { display: none; }
   font-size: 12px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  background: var(--fg);
-  color: var(--night);
+  background: #e2ddd6;
+  color: #0d0d0d;
   border: 0;
   padding: 0.75rem 1rem;
+  min-height: 44px;
   cursor: pointer;
 }
-.threshold-copy h2 { font-family: var(--display); font-weight: 400; font-size: 3rem; }
+.threshold-copy h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 4vw, 3.4rem); color: #e2ddd6; }
 .reader-frame { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 40rem) minmax(12rem, 18rem); gap: 1.5rem; align-items: start; }
 .reader-frame .article { padding-top: 1.5rem; }
 .reader-margin { padding-top: 5rem; }

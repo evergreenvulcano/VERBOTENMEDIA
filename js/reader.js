@@ -103,7 +103,7 @@
       fig.className = 'reader-plate';
       var src = chapter.inline_image;
       var small = src.replace(/\.webp$/, '-800.webp');
-      fig.innerHTML = '<img src="' + esc(src) + '" srcset="' + esc(small) + ' 800w, ' + esc(src) + ' 1536w" alt="' + esc(chapter.title || '') + '" width="1536" height="1024" decoding="async">';
+      fig.innerHTML = '<img src="' + esc(src) + '" srcset="' + esc(small) + ' 800w, ' + esc(src) + ' 1536w" alt="' + esc(chapter.title || '') + '" width="1536" height="1024" loading="eager" fetchpriority="high" decoding="async">';
       var title = document.getElementById('article-title');
       if (title && title.parentNode) title.parentNode.insertBefore(fig, title);
     }
@@ -120,12 +120,14 @@
     if (sessionStorage.getItem(key)) return;
     var img = part.threshold_image;
     var small = img.replace(/\.webp$/, '-800.webp');
+    var heading = part.title || chapter.title || '';
     slot.hidden = false;
     slot.innerHTML =
-      '<figure><img src="' + esc(img) + '" srcset="' + esc(small) + ' 800w, ' + esc(img) + ' 1536w" alt="" decoding="async"></figure>' +
+      '<figure><img src="' + esc(img) + '" srcset="' + esc(small) + ' 800w, ' + esc(img) + ' 1536w" alt="' + esc(heading || part.label || '') + '" width="1536" height="1024" loading="eager" fetchpriority="high" decoding="async"></figure>' +
       '<div class="threshold-copy"><p class="meta">' + esc(part.label || '') + '</p>' +
-      (part.title ? '<h2>' + esc(part.title) + '</h2>' : '') +
+      (heading ? '<h2>' + esc(heading) + '</h2>' : '') +
       (part.kicker ? '<p>' + esc(part.kicker) + '</p>' : '') +
+      (part.title && chapter.title ? '<p>' + esc(chapter.title) + '</p>' : '') +
       '<button type="button" class="btn" id="threshold-continue">Läs kapitlet</button></div>';
     document.getElementById('threshold-continue').addEventListener('click', function () {
       sessionStorage.setItem(key, '1');
@@ -143,7 +145,7 @@
     plates.forEach(function (name) {
       var src = 'assets/sprack/' + name + '.webp';
       var small = 'assets/sprack/' + name + '-800.webp';
-      html += '<li><a href="tidningen.html#' + esc(name) + '"><img src="' + src + '" srcset="' + small + ' 800w, ' + src + ' 1536w" alt="Ur pressarkivet" width="1536" height="1024" loading="lazy" decoding="async"><span>Öppnas i Tidningen</span></a></li>';
+      html += '<li><a href="tidningen.html#' + esc(name) + '"><img src="' + src + '" srcset="' + small + ' 800w, ' + src + ' 1536w" alt="Ur pressarkivet" width="1536" height="1024" loading="eager" decoding="async"><span>Öppnas i Tidningen</span></a></li>';
     });
     html += '</ul>';
     margin.innerHTML = html;
