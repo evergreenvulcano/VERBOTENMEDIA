@@ -3659,13 +3659,15 @@ body.house {
 body.house.night {
   --bg: var(--night);
   --bg-alt: var(--night-2);
-  --tx: var(--fg);
-  --tx-mute: var(--fg-mute);
-  --tx-dim: #5c564f;
+  --fg: #e2ddd6;
+  --fg-muted: #b7b1a8;
+  --tx: #e2ddd6;
+  --tx-mute: #b7b1a8;
+  --tx-dim: #8a847b;
   --border: #2a2a2a;
   --border-mid: #3a3530;
   background: var(--night);
-  color: var(--fg);
+  color: #e2ddd6;
 }
 
 body.house.news {
@@ -3862,7 +3864,7 @@ body.house img {
 
 /* Paper pages inherit light-on-dark leftovers from the old surface.
    Keep those colors on night pages. On paper, use ink. */
-body.house {
+body.house:not(.night) {
   --fg: var(--tx);
   --fg-muted: var(--tx-mute);
   --fg-dim: var(--tx-dim);
