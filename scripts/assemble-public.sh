@@ -17,6 +17,17 @@ EXCLUDED_HTML=(
   article.html
   associated-projects.html
   lectures-workshops.html
+  praktikanten.html
+  writings.html
+  verboten-media.html
+  underhallningsmode.html
+  statusgeologi.html
+  experimental-sandbox.html
+  capsules.html
+  kretslexikon.html
+  about.html
+  contact.html
+  martin.html
 )
 
 rm -rf "$DEST"
