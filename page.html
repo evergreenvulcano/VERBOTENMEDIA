@@ -26,7 +26,21 @@
     </ul>
   </nav>
 
-  <div class="page-body">
+  <header class="reader-bar" id="reader-bar" hidden>
+    <a class="brand" href="index.html"><img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt=""><span data-reader="book">Verboten Media</span></a>
+    <p class="reader-place" data-reader="place"></p>
+    <p class="reader-time meta" id="reader-time"></p>
+    <button type="button" id="reader-contents" aria-expanded="false">Innehåll</button>
+    <button type="button" id="reader-type" aria-label="Textstorlek">Aa</button>
+    <a class="reader-back" href="index.html" aria-label="Tillbaka till hyllan">←</a>
+  </header>
+  <div class="reader-drawer" id="reader-drawer" hidden>
+    <ol></ol>
+  </div>
+  <div class="reader-threshold" id="reader-threshold" hidden></div>
+
+  <div class="page-body reader-frame">
+    <aside class="reader-margin" id="reader-margin"></aside>
     <main class="article">
       <header class="article-header">
         <div class="article-header-inner">
@@ -43,6 +57,7 @@
       </article>
     </main>
 
+    <nav class="reader-turn" id="reader-turn" hidden aria-label="Kapitel"></nav>
     <footer class="site-footer">
     <a class="brand" href="index.html">
       <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
@@ -61,6 +76,7 @@
   </div>
 
   <script src="js/main.js"></script>
+  <script src="js/reader.js"></script>
   <script>
     (function () {
       'use strict';
@@ -250,6 +266,7 @@
         var paragraph = [];
         var inUl = false;
         var inOl = false;
+        var quoteBuf = [];
 
         if (normalizedTitle) {
           for (var i = 0; i < lines.length; i += 1) {
@@ -272,6 +289,19 @@
           paragraph = [];
         }
 
+        function flushQuote() {
+          if (!quoteBuf.length) return;
+          var first = quoteBuf[0].trim();
+          var letters = first.replace(/[^A-Za-zÅÄÖåäö]/g, '');
+          var isDoc = letters.length > 3 && first === first.toUpperCase();
+          var inner = quoteBuf.map(function (line, i) {
+            if (isDoc && i === 0) return '<p class="doc-head">' + parseInline(line) + '</p>';
+            return '<p>' + parseInline(line) + '</p>';
+          }).join('');
+          html.push('<blockquote' + (isDoc ? ' class="inserted-doc"' : '') + '>' + inner + '</blockquote>');
+          quoteBuf = [];
+        }
+
         function closeLists() {
           if (inUl) {
             html.push('</ul>');
@@ -288,13 +318,23 @@
 
           if (!trimmed) {
             flushParagraph();
+            flushQuote();
             closeLists();
+            return;
+          }
+
+          if (trimmed === '· · ·' || trimmed === '···') {
+            flushParagraph();
+            flushQuote();
+            closeLists();
+            html.push('<p class="scene-break">· · ·</p>');
             return;
           }
 
           var heading = trimmed.match(/^(#{1,6})\s+(.+)$/);
           if (heading) {
             flushParagraph();
+            flushQuote();
             closeLists();
             var level = heading[1].length;
             html.push('<h' + level + '>' + parseInline(heading[2]) + '</h' + level + '>');
@@ -304,6 +344,7 @@
           var unordered = trimmed.match(/^[-*]\s+(.+)$/);
           if (unordered) {
             flushParagraph();
+            flushQuote();
             if (inOl) {
               html.push('</ol>');
               inOl = false;
@@ -319,6 +360,7 @@
           var ordered = trimmed.match(/^\d+\.\s+(.+)$/);
           if (ordered) {
             flushParagraph();
+            flushQuote();
             if (inUl) {
               html.push('</ul>');
               inUl = false;
@@ -331,18 +373,20 @@
             return;
           }
 
-          var quote = trimmed.match(/^>\s?(.+)$/);
-          if (quote) {
+          var quoteLine = trimmed.match(/^>\s?(.*)$/);
+          if (quoteLine) {
             flushParagraph();
             closeLists();
-            html.push('<blockquote>' + parseInline(quote[1]) + '</blockquote>');
+            quoteBuf.push(quoteLine[1]);
             return;
           }
 
+          flushQuote();
           paragraph.push(trimmed);
         });
 
         flushParagraph();
+        flushQuote();
         closeLists();
 
         return html.join('\n');
@@ -384,6 +428,10 @@
           var metaLine = [author, articleMeta].filter(Boolean).join(' - ');
           metaEl.textContent = metaLine || mdPath;
           bodyEl.innerHTML = renderMarkdown(parsed.body || '', title);
+          var wordCount = String(parsed.body || '').trim().split(/\s+/).filter(Boolean).length;
+          document.dispatchEvent(new CustomEvent('vm:chapter', {
+            detail: { path: mdPath, meta: parsed.meta, words: wordCount }
+          }));
 
           if (mode === 'shortstory') {
             var articleEl = document.querySelector('.article');
