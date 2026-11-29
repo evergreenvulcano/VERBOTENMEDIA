@@ -18,7 +18,7 @@ bevaras i sin tidigare form eftersom arbetshistorien, råheten och skiktningen
 - [Förlagsdeckaren - Praktikanten (intro)](../writings/forlagsdeckaren-praktikanten-intro.md)
 - [Förlagsdeckaren - Praktikanten (outro)](../writings/forlagsdeckaren-praktikanten-outro.md)
 - [HackerStory research specimens](../../research-specimens/hackerstory/index.html)
-- [Writings - läsvägar](../writings/INDEX.md)
+- [Praktikanten - boken](../../praktikanten-boken.html)
 
 ## Inte tillåtet som default
 

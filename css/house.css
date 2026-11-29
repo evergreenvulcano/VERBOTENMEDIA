@@ -1751,6 +1751,19 @@ em     { font-style: italic; }
   transition: border-color var(--transition), color var(--transition), background-color var(--transition);
 }
 
+.entrance-strip a {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.entrance-note {
+  color: var(--tx-mute);
+  font-family: var(--font-sans);
+  font-size: var(--size-xs);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
 .entrance-strip a:hover,
 .surface-link-list a:hover {
   background-color: rgba(185, 154, 142, 0.08);
