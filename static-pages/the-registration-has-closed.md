@@ -24,7 +24,7 @@ Future standalone parts will be added here in order.
 2. [Förlagsdeckaren - Del 1](writings/forlagsdeckaren-del-1.md)
 3. [Förlagsdeckaren - Del 2](writings/forlagsdeckaren-del-2.md)
 4. [Förlagsdeckaren - Del 3](writings/forlagsdeckaren-del-3.md)
-5. [Förlagsdeckaren - Del 4](writings/forlagsdeckaren-del-4.md)
+5. Förlagsdeckaren - Del 4
 6. [Förlagsdeckaren: Registreringen har stängt](writings/forlagsdeckaren-del-6-registreringen-har-stangt.md)
 7. [En stigande tidvåg lyfter alla båtar](writings/shortstory-vm-4.md)
 8. [Tystnad som publiceringsform](writings/shortstory-vm-5.md)
@@ -36,8 +36,8 @@ Future standalone parts will be added here in order.
 14. [Verboten Media Workshop Dispatches – dag 1-3](writings/forlagsdeckaren-lectures-and-workshops.md)
 15. [Tystnad som publiceringsform](writings/tystnad-som-publiceringsform.md)
 16. [Membransch gränssnitt](writings/membransch-granssnitt.md)
-17. [Lex: funkonaturalism](writings/lex-funkonaturalism.md)
-18. [Klangbotten Snippets](writings/klangbotten-snippets.md)
+17. Lex: funkonaturalism
+18. Klangbotten Snippets
 19. [Förlagsdeckaren - Praktikanten (Outro)](writings/forlagsdeckaren-praktikanten-outro.md)
 
 ## Opening field note

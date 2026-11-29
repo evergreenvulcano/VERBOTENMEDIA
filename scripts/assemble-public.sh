@@ -59,7 +59,29 @@ copy_tree() {
   if [[ -d "$src" ]]; then
     mkdir -p "$DEST/$name"
     # archive/ inside static-pages is historical residue, not a public room.
-    rsync -a --exclude 'archive' --exclude 'archive/**' "$src"/ "$DEST/$name"/
+    # Keep source, editorial, and repository documentation out of visitor paths.
+    rsync -a \
+      --exclude 'archive' --exclude 'archive/**' \
+      --exclude 'README.md' \
+      --exclude 'templates/***' \
+      --exclude 'writings/INDEX.md' \
+      --exclude 'writings/PARKED.md' \
+      --exclude 'xprmnt-zn/SLUICE_REGISTER_TEMPLATE.md' \
+      --exclude 'writings/forlagsdeckaren-del-4.md' \
+      --exclude 'writings/klangbotten-snippets.md' \
+      --exclude 'writings/lex-funkonaturalism.md' \
+      --exclude 'writings/shortstory-vm-1.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-associated-projects-lank-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-associated-projects-norrotiv-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-collaborative-creativity-in-technical-environments-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-cultural-memory-and-the-digital-archive-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-independent-cultural-infrastructure-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-living-in-the-feed-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-reading-the-interface-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-technology-culture-and-youth-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-the-aesthetics-of-now-capsule.md' \
+      --exclude 'experimental-sandbox/forlagsdeckaren-lectures-workshops-writing-against-the-template-capsule.md' \
+      "$src"/ "$DEST/$name"/
   fi
 }
 
@@ -68,8 +90,6 @@ copy_tree "$ROOT/js" js
 copy_tree "$ROOT/assets" assets
 copy_tree "$ROOT/static-pages" static-pages
 copy_tree "$ROOT/research-specimens" research-specimens
-copy_tree "$ROOT/content" content
-
 if [[ -f "$ROOT/CNAME" ]]; then
   cp "$ROOT/CNAME" "$DEST/CNAME"
 fi
