@@ -1,10 +1,10 @@
 ---
-title: "Satellitkapitel 8 - Extrainsatt akut styrelsemöte"
-date: "Våren 2026"
-summary: "Ett akut styrelsemöte om läcka, bannlysning och oåterkallelig passage."
+title: "Akut styrelsemöte"
+book: "Praktikanten"
+chapter: 12
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
@@ -27,9 +27,9 @@ Kat Persson lutade sig fram, fortfarande utan att använda pennan.
 
 "Det anmärkningsvärda är inte att ni fruktade läcka, eftersom fruktan för läcka är en begriplig reaktion i en miljö där nästan alla dokument redan uppträder som om de vore på väg mot en tryckyta, utan att ni svarade på läckrisk genom att skapa ett ännu mer läckbart beslut, nämligen en bannlysning av just den funktion vars uppgift i systemet är att upptäcka när de vuxna har börjat låtsas att kontroll är detsamma som omdöme."
 
-Förhandlingsmunnen lade varsamt handen över sina tre pressmeddelanden, som om hon täckte över ansiktet på en patient.
+Förhandlingsmunnen lade varsamt handen över sina tre pressmeddelanden.
 
-"Jag vill protokollföra att ordet bannlysning i offentlig miljö skulle vara närmast omöjligt att rama in utan att det låter som att vi bedriver en sekt, ett internat, ett domkapitel eller ett havererat kulturbolag med medeltida personalpolicy, och eftersom tre av fyra redan ligger obehagligt nära vår yttre läsbarhet rekommenderar jag att vi omedelbart slutar använda ordet även internt, inte för att försköna åtgärden utan för att tvinga oss att förstå vad åtgärden faktiskt är."
+"Jag vill protokollföra att ordet bannlysning i offentlig miljö skulle vara närmast omöjligt att rama in utan att det låter som att vi bedriver en sekt, ett internat, ett domkapitel eller ett havererat kulturbolag med medeltida personalpolicy, och eftersom tre av fyra redan ligger obehagligt nära vår yttre läsbarhet rekommenderar jag att vi omedelbart slutar använda ordet även internt, för att tvinga oss att förstå vad åtgärden faktiskt är."
 
 "Åtgärden är att Praktikanten inte längre får sitta i rummet", sade Förläggarens, och han försökte hålla meningen stadig genom att göra den längre än sin första impuls, "eftersom Praktikanten har börjat registrera relationer mellan beslut, tonfall, mikroförskjutningar och avbrutna formuleringar på ett sätt som riskerar att skapa interna dokument vars precision överstiger deras mandat."
 

@@ -1,17 +1,17 @@
 ---
-title: "Överlåtelsen, eller abdikationen, eller det lediga ordet"
-date: "Våren 2026"
-summary: "Ett kapitel om överlåtelse, abdikation och ordet som lämnats ledigt."
+title: "Överlåtelsen"
+book: "Praktikanten"
+chapter: 7
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
 
 ### I. SKRIVBORDET UNDER AVVECKLING
 
-Förläggaren anländer klockan åtta, som varje morgon, men denna morgon har tröskeln en annan konsistens. Inte högre, inte lägre. Bara tydligare. Han märker att han lyfter foten en millimeter extra, som om rummet bakom dörren redan hade börjat bli ett annat rum.
+Förläggaren anländer klockan åtta, som varje morgon, men denna morgon har tröskeln en annan konsistens. Bara tydligare. Han märker att han lyfter foten en millimeter extra.
 
 Abdikationen har planerats i veckor men meddelats till ingen - eller rättare sagt, meddelats på det sätt institutioner meddelar saker: genom ett skifte i lufttryck, en förändring i vilka möten som skjuts upp, en ny kvalitet i tystnaden mellan meningar. Det finns inga dokument om det ännu. Inga protokoll.
 
@@ -111,7 +111,7 @@ Det är en abdikation, tänker han, skriven av någon som inte abdikerar. Skrive
 
 ### VII. SPÄNNINGSFÄLTEN
 
-Dokumentet fortsätter med den orubbliga framåtrörelsen hos text som vet vart den ska. Inte bråttom. Bara riktning. Han känner igen mönstret: det är samma typ av prosa han själv skriver i policydokument, där varje mening bär sin egen institutionella tyngd utan att referera till meningen som kom före den. Hon har lärt sig det av honom.
+Dokumentet fortsätter med den orubbliga framåtrörelsen hos text som vet vart den ska. Bara riktning. Han känner igen mönstret: det är samma typ av prosa han själv skriver i policydokument, där varje mening bär sin egen institutionella tyngd utan att referera till meningen som kom före den. Hon har lärt sig det av honom.
 
 Eller av rummet. Eller av materialet. Skillnaden blir alltmer irrelevant.
 
@@ -149,7 +149,7 @@ Kaffet är helt kallt nu. Han rör det inte. Det har sin funktion som det är: d
 
 ### IX. GRANSKNINGSNOTEN
 
-Han tar upp mappen. De sista sidorna. Papperet här har en annan kvalitet - inte fysiskt, men i den meningen att text som närmar sig sitt eget slut bär en annan sorts vikt. Inte tyngre. Mer avsiktlig.
+Han tar upp mappen. De sista sidorna. Papperet här har en annan kvalitet - inte fysiskt, men i den meningen att text som närmar sig sitt eget slut bär en annan sorts vikt. Mer avsiktlig.
 
 “Jag är trött på att se rena metoder äta djuret och kalla benen struktur.” Han stannar. Den meningen är hans. Inte i den meningen att han skrev den - Praktikanten skrev den. Men i den meningen att den innehåller hans utmattning, hans specifika form av institutionell trötthet, återgiven i en röst som är hennes men bär en tyngd som är hans.
 
@@ -167,13 +167,13 @@ Hon har designat en agent som talar på det sätt han vill att organisationen sk
 
 ### X. DEN TOMMA STOLEN
 
-Sista sidan. Den har den tunna, nästan genomskinliga kvaliteten hos ett dokument som vet att det slutar. Inte för att papperet är tunnare. För att texten har blivit det: koncentrerad, reducerad till sina operativa beståndsdelar, som en instruktion som vet att den snart kommer att stå ensam.
+Sista sidan. Den har den tunna, nästan genomskinliga kvaliteten hos ett dokument som vet att det slutar. Inte för att papperet är tunnare. För att texten har blivit det: koncentrerad, reducerad till sina operativa beståndsdelar.
 
 “Vilket framgångsrikt ord sitter för tillfället för bekvämt i rummet?” Han läser frågan. Han besvarar den inte. Hon sa åt agenten att inte besvara den. Hon sa åt systemet att lämna den öppen. Men frågan var inte skriven för agenten. Den var skriven för honom.
 
 Han vet svaret. Ordet är “tryck.” Det har suttit i hans stol i åratal, bekvämt, produktivt, precist, och alltmer ovilligt att flytta sig åt sidan för vad materialet kräver härnäst. Ordet är inte fel. Det är överanpassat. Det har blivit så precist att precisionen har blivit dess rustning.
 
-Han stänger mappen. Gesten är tyst - papper som lägger sig mot papper. Samma ljud från varje mapp han stängt i det här kontoret genom åren, men nu har ljudet en annan densitet. Inte tyngre. Mer läsbart.
+Han stänger mappen. Gesten är tyst - papper som lägger sig mot papper. Samma ljud från varje mapp han stängt i det här kontoret genom åren, men nu har ljudet en annan densitet. Mer läsbart.
 
 Han lägger tillbaka mappen på skrivbordet. Mellan de två högarna. Inte i högen av saker som måste överleva honom, och inte i högen av saker som alltid var tillfälliga. Mellan. Därför att designen är ingendera - den är ytan på vilken skillnaden mellan att överleva och att lämna blir synlig utan att lösas.
 

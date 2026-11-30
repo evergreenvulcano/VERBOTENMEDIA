@@ -3,38 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Banketter - ceremonial time markers and static render logic for public-ready work.">
+  <meta name="description" content="Banketter från Verboten Media.">
   <title>Banketter - VERBOTEN MEDIA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/house.css">
 </head>
-<body>
+<body class="house" data-section="banketter">
 
   <!-- Navigation -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-wordmark">
-      <a href="index.html">VERBOTEN MEDIA</a>
-    </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+  <nav class="site-nav" aria-label="Huvudnavigation">
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Meny" aria-expanded="false">
+      <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links" role="list">
-      <li><a href="index.html">Start</a></li>
-      <li><a href="verboten-media.html">Verboten Media</a></li>
-      <li><a href="xprmnt-zn.html">XPRMNT-ZN</a></li>
-      <li><a href="underhallningsmode.html">Underhållningsmode</a></li>
-      <li><a href="banketter.html">Banketter</a></li>
-      <li class="nav-meta-group">
-        <a class="nav-group-label" href="about.html">About</a>
-        <ul class="nav-meta-links" role="list">
-          <li><a href="martin.html">Martin</a></li>
-          <li><a href="contact.html">Contact / Contribute</a></li>
-        </ul>
-      </li>
+    <ul class="nav-links">
+      <li><a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a></li>
+      <li><a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a></li>
+      <li><a data-nav="banketter" href="banketter.html">Banketter</a></li>
+      <li><a data-nav="kolofon" href="kolofon.html">Kolofon</a></li>
     </ul>
   </nav>
 
@@ -42,74 +30,27 @@
     <main id="main-content">
       <div class="container">
         <header class="page-header">
-          <span class="label">Banketter</span>
-          <h1>Ceremonial time, not updates</h1>
-          <p>Static ceremonies for work periods that have matured enough to hold public time. A bankett is not a blog post, release note, changelog, or progress report.</p>
+          <h1>Banketter</h1>
         </header>
-
-        <div class="about-body public-surface-body">
-          <section class="about-section">
-            <h2>Publicerade banketter</h2>
-            <div class="prose prose-wide">
-              <p>Banketter är statiska ceremonier för arbetsperioder som har mognat nog att få offentlig tid. De markerar vad som har hänt, vad som nu kan sägas och vad som fortfarande inte ska forceras.</p>
-              <p>Den första publicerade ceremonin är <em>Bankett för en radiostjärna utan zodiak</em>. Den markerar ett tidigt XPRMNT-ZN-läge där radio och astrologi upphör att vara motiv och börjar fungera som prövningskrafter: överföring, avstånd, mönster, aspekt, falsk sol, skyddad placering och ansvar inför relationer som ännu inte får kallas relationer.</p>
-              <p>Banketten bör läsas som tidsmarkör, inte som programförklaring. Den säger inte att XPRMNT-ZN är färdigt. Den säger att ett arbetsläge har börjat kunna bära statisk form.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="page.html?path=static-pages%2Fbanketter%2Fbankett-main-som-offentlig-kropp_2026-06-25.md">Läs: Bankett för main som offentlig kropp →</a>
-                <a class="project-link" href="page.html?path=static-pages%2Fbanketter%2Fbankett-radiostjarna-utan-zodiak_2026-06-10.md">Läs: Bankett för en radiostjärna utan zodiak →</a>
-                <a class="project-link" href="xprmnt-zn.html">Relaterad yta: XPRMNT-ZN →</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>Varför banketten är tidsmotor</h2>
-            <div class="prose prose-wide">
-              <p>En bankett gör tiden synlig utan att förvandla processen till content. En bloggpost kräver ofta tempo. En changelog kräver ändringar. En bankett kräver något annat: att en arbetsperiod kan få bokslut och öppning utan att bli plan, pitch eller rapport.</p>
-              <p>Därför visar banketten inte vad som är nytt. Den visar vad som nu är möjligt att bevittna.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="static-pages/xprmnt-zn/banketter.md">Agent-readable bankett status →</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>Provenance och revidering</h2>
-            <div class="prose prose-wide">
-              <p>En bankett behöver en faktisk textkropp och begriplig provenance. Publicering utesluter inte senare revidering; ceremonin får fortsätta bära sin härkomst utan att beskrivas som ett väntande ärende.</p>
-              <p><em>Radiostjärna utan zodiak</em> bygger på ett bankett-/ceremonipaket från 2026-06-10. Den publika versionen är en reviderbar statisk ceremoni.</p>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>Timeline</h2>
-            <div class="prose prose-wide">
-              <p><span class="mono">2026-06-25</span><br><em>Bankett för main som offentlig kropp</em><br>Status: publicerad ceremoni / reviderbar tidsmarkör</p>
-              <p><span class="mono">2026-06-10</span><br><em>Bankett för en radiostjärna utan zodiak</em><br>XPRMNT-ZN / radio / astrologi utan zodiak / mönsternotis<br>Status: publicerad ceremoni / reviderbar tidsmarkör</p>
-              <p>Nästa bankett har inget datum. Det är poängen. Tiden här följer inte content calendar. Den följer mognad.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="page.html?path=static-pages%2Fbanketter%2Fbankett-radiostjarna-utan-zodiak_2026-06-10.md">Läs banketten →</a>
-              </div>
-            </div>
-          </section>
-        </div>
+        <ul class="room-list">
+          <li><a href="page.html?path=static-pages%2Fbanketter%2Fbankett-radiostjarna-utan-zodiak_2026-06-10.md">Bankett för en radiostjärna utan zodiak</a><span class="status">10 juni 2026</span></li>
+        </ul>
       </div>
     </main>
 
     <footer class="site-footer">
-      <span class="label">VERBOTEN MEDIA</span>
-      <nav class="footer-links" aria-label="Footer links">
-        <a href="index.html">Start</a>
-        <a href="martin.html">Martin</a>
-        <a href="writings.html">Writings</a>
-        <a href="verboten-media.html">Verboten Media</a>
-        <a href="xprmnt-zn.html">XPRMNT-ZN</a>
-        <a href="underhallningsmode.html">Underhållningsmode</a>
-        <a href="banketter.html">Banketter</a>
-        <a href="contact.html">Contact</a>
-        <a href="contribute.html">Contribute</a>
-      </nav>
-    </footer>
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <p class="kolofon-line">Ansvarig utgivare Per Martin Nygren</p>
+    <nav class="footer-links" aria-label="Sidfot">
+      <a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a>
+      <a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a>
+      <a data-nav="banketter" href="banketter.html">Banketter</a>
+      <a data-nav="kolofon" href="kolofon.html">Kolofon</a>
+    </nav>
+  </footer>
   </div>
 
   <script src="js/main.js"></script>

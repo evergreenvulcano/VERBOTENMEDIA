@@ -9,13 +9,13 @@ mode: shortstory
 layout: article
 ---
 
-![A Nordic‑nocturnal tableau of metamorphosis and invention in a mist‑lit forest laboratory.](../../assets/deckaren1-hero2.png)
+![A Nordic‑nocturnal tableau of metamorphosis and invention in a mist‑lit forest laboratory.](../../assets/deckaren1-hero2.webp)
 
-![This image expands the book’s atmosphere into a spatial metaphor: the architecture itself becomes a battlefield of ideologies, the air thick with tension and unresolved boundaries. It’s not filler scenery but a continuation of the narrative pulse - the exterior mirroring the inner fragmentation.](../../assets/deckaren1-slotb.png)
+![This image expands the book’s atmosphere into a spatial metaphor: the architecture itself becomes a battlefield of ideologies, the air thick with tension and unresolved boundaries. It’s not filler scenery but a continuation of the narrative pulse - the exterior mirroring the inner fragmentation.](../../assets/deckaren1-slotb.webp)
 
-![The climb tightens - a spiral staircase in a basement that feels alive with noise and residue. Posters overlap like scales, torn edges curling toward the dim red light above. A hand grips the railing, veins tense, the metal cold and sticky from years of sweat and tape glue. Every step compresses the air, the smell of beer and ink thickening. This image sharpens intimacy and danger - the pressure of ascent, the claustrophobic texture of walls that remember every concert scream.](../../assets/deckaren1-slotc.png)
+![The climb tightens - a spiral staircase in a basement that feels alive with noise and residue. Posters overlap like scales, torn edges curling toward the dim red light above. A hand grips the railing, veins tense, the metal cold and sticky from years of sweat and tape glue. Every step compresses the air, the smell of beer and ink thickening. This image sharpens intimacy and danger - the pressure of ascent, the claustrophobic texture of walls that remember every concert scream.](../../assets/deckaren1-slotc.webp)
 
-![Ett kallt ljus faller från ett högt fönster över ett skrivbord där kablar, anteckningar och korrekturark ligger som sediment av arbete. Den gamla skrivmaskinen står bredvid den moderna terminalen, båda kopplade till samma nervsystem av sladdar. På väggen sitter utskrivna sidor och post‑it‑lappar med deadlines och påminnelser, som om själva tornet försöker minnas.](../../assets/deckaren1-slotd.png)
+![Ett kallt ljus faller från ett högt fönster över ett skrivbord där kablar, anteckningar och korrekturark ligger som sediment av arbete. Den gamla skrivmaskinen står bredvid den moderna terminalen, båda kopplade till samma nervsystem av sladdar. På väggen sitter utskrivna sidor och post‑it‑lappar med deadlines och påminnelser, som om själva tornet försöker minnas.](../../assets/deckaren1-slotd.webp)
 
 ## Atmosphere line
 
@@ -39,8 +39,8 @@ Förläggaren hade nyst så det dånade i hela lokalen, vridit VR-glasögonen ru
 - 2022
 - Publicerad som PDF den 20 juni 2022.
 
-![The inventor becomes part of his own creation as green spectral light overtakes the forest laboratory.](../../assets/deckaren1-hero3.png)
-![Now less mystic and more mercurial, he appears in old-world elegance while moss and bark thread through the costume.](../../assets/deckaren1-hero4.png)
-![A neutral-workspace variant where the transformation becomes both comic and occult.](../../assets/deckaren1-hero5.png)
-![Additional hero variation.](../../assets/deckaren1-hero6.png)
-![Additional hero variation.](../../assets/deckaren1-hero7.png)
+![The inventor becomes part of his own creation as green spectral light overtakes the forest laboratory.](../../assets/deckaren1-hero3.webp)
+![Now less mystic and more mercurial, he appears in old-world elegance while moss and bark thread through the costume.](../../assets/deckaren1-hero4.webp)
+![A neutral-workspace variant where the transformation becomes both comic and occult.](../../assets/deckaren1-hero5.webp)
+![Additional hero variation.](../../assets/deckaren1-hero6.webp)
+![Additional hero variation.](../../assets/deckaren1-hero7.webp)

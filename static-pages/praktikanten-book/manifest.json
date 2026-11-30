@@ -1,0 +1,129 @@
+{
+  "book": "Praktikanten",
+  "parts": [
+    {
+      "id": "boken",
+      "label": "Boken",
+      "title": null,
+      "kicker": null,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "threshold_image": "assets/praktikanten/a15-praktikanten-underpassagen.webp"
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Störelsemöte",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/02-storelsemote-vma-l3-2024.md",
+      "words": 3811
+    },
+    {
+      "n": 2,
+      "title": "Styrelserummet",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/03-styrelserummet.md",
+      "words": 3013
+    },
+    {
+      "n": 3,
+      "title": "Extra insatt styrelsemöte",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/05-extra-insatt-styrelsemote-inneslutningsarkitekturen.md",
+      "words": 4954
+    },
+    {
+      "n": 4,
+      "title": "Den portabla promptytan",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/06-den-portabla-promptytan.md",
+      "words": 11893
+    },
+    {
+      "n": 5,
+      "title": "Fristående satellit",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/07-fristaende-satellit-logistikcentralen-antikvariat.md",
+      "words": 3832
+    },
+    {
+      "n": 6,
+      "title": "Inlagan",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/09-inlagan-eller-febern-eller-handsken.md",
+      "words": 2903
+    },
+    {
+      "n": 7,
+      "title": "Överlåtelsen",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/10-overlatelsen-eller-abdikationen-eller-det-lediga-ordet.md",
+      "words": 2714
+    },
+    {
+      "n": 8,
+      "title": "Derivatet",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/11-derivatet-eller-den-sjuttonde-signalen-eller-den-nya-kollegan.md",
+      "words": 3668
+    },
+    {
+      "n": 9,
+      "title": "Cirkuläret",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/12-cirkularet-eller-de-fyra-filerna-ingen-bad-om.md",
+      "words": 4431
+    },
+    {
+      "n": 10,
+      "title": "Discoveryn",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/13-discoveryn-eller-begreppet-som-fortjanade-sin-egen-artikel.md",
+      "words": 2421
+    },
+    {
+      "n": 11,
+      "title": "Inramningen",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/14-inramningen-eller-de-tre-fragorna-eller-den-tomma-stolen.md",
+      "words": 3674
+    },
+    {
+      "n": 12,
+      "title": "Akut styrelsemöte",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/16-satellitkapitel-8-extrainsatt-akut-styrelsemote.md",
+      "words": 3312
+    },
+    {
+      "n": 13,
+      "title": "När pappret kommer tillbaka som väder",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/17-fortsattning-nar-pappret-kommer-tillbaka-som-vader.md",
+      "words": 3081
+    },
+    {
+      "n": 14,
+      "title": "Bufferten",
+      "part": "boken",
+      "file": "static-pages/praktikanten-book/18-satellitkapitel-9-bufferten-webblanken-nara-framtiden.md",
+      "words": 3111
+    }
+  ],
+  "press": {}
+}

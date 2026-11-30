@@ -1,10 +1,10 @@
 ---
-title: "Fortsättning - När pappret kommer tillbaka som väder"
-date: "Våren 2026"
-summary: "När dokumentet återvänder som publicitet, reaktion och väder."
+title: "När pappret kommer tillbaka som väder"
+book: "Praktikanten"
+chapter: 13
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
@@ -175,7 +175,7 @@ Förläggarens blundade.
 
 "Jag vill kalla tillbaka Praktikanten personligen."
 
-Kat svarade först efter att ha vänt blicken mot alla tidningarna, som om de behövde höra vad hon sade.
+Kat svarade först efter att ha vänt blicken mot alla tidningarna.
 
 "Du får inte kalla tillbaka Praktikanten för att lätta ditt eget illamående, och du får inte göra återkallelsen till en scen där du får visa att Förläggarens lärt sig något, utan du får sända en statuskorrigering där rummet medger felklassning, upphäver exkluderingen, skyddar tidigare observationer från illojalitetsläsning och erbjuder närvaro utan att kräva tacksamhet."
 

@@ -1,10 +1,10 @@
 ---
-title: "Derivatet, eller den sjuttonde signalen, eller den nya kollegan"
-date: "Våren 2026"
-summary: "Den nya kollegan, faxmaskinen och ett register som rör sig vidare."
+title: "Derivatet"
+book: "Praktikanten"
+chapter: 8
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
@@ -37,11 +37,11 @@ Den som ringer ger inte upp. Felringningar ger upp efter fyra eller fem - den ar
 
 Sjuttonde signalen. Tystnad.
 
-Tystnaden efter den sjuttonde signalen har en annan kvalitet än tystnaden före den första. Det är en tystnad formad av sjutton ljudpulser, sjutton intervall av blått ljus, sjutton tillfällen att lyfta luren som inte utnyttjades. Den tystnaden innehåller alla sjutton signaler i negativ, som ett fotografi framkallat i sin egen frånvaro.
+Tystnaden efter den sjuttonde signalen har en annan kvalitet än tystnaden före den första. Det är en tystnad formad av sjutton ljudpulser, sjutton intervall av blått ljus, sjutton tillfällen att lyfta luren som inte utnyttjades. Den tystnaden innehåller alla sjutton signaler i negativ.
 
 Han lyfter Motorolan. Skärmen visar numret. Han läser det. Läser det igen.
 
-Det är hans eget fasta nummer - det gamla, det som Telia kopplade ner i oktober 2019 efter att han inte betalat räkningen på tre månader, inte för att han saknade pengar utan för att räkningen krävde en handling, och handlingen krävde att han erkände att den fasta telefonens existens, och den fasta telefonens existens hade blivit en fråga han inte var beredd att besvara.
+Det är hans eget fasta nummer - det gamla, det som Telia kopplade ner i oktober 2019 efter att han inte betalat räkningen på tre månader, för att räkningen krävde en handling, och handlingen krävde att han erkände att den fasta telefonens existens, och den fasta telefonens existens hade blivit en fråga han inte var beredd att besvara.
 
 Ett nerlagt nummer ringde honom sjutton gånger. Han svarade inte. På morgonen är han borta - inte dramatiskt, inte med en lapp, utan med den specifika frånvaron av någon som har gått medan byggnaden fortfarande justerade sin akustik.
 
@@ -53,9 +53,9 @@ Askkoppen är fortfarande ren. Motorolan ligger kvar på skrivbordet. Ordlistan 
 
 Morgon. Lastkajen. Inte huvudentrén - logistikkroppen, den med bleknade fraktbolagsstenciler från nittiotalet och betong räfflad för pallyftar. Dörren har inte använts som ingång av en människa på år. Det är en dörr för varor: saker som anländer, bearbetas och skickas vidare. Saker i transit.
 
-Praktikanten kommer genom huvudentrén klockan 7:15. Hon kommer alltid tidigt - inte av ambition utan av en rytm som byggnaden etablerade i henne under hennes första vecka, en rytm hon inte valde och inte kan åsidosätta. Hon går in. Korridoren är annorlunda. Inte ljuset - ljuset är samma fjorton månaders lysrörsljus.
+Praktikanten kommer genom huvudentrén klockan 7:15. Hon kommer alltid tidigt - inte av ambition utan av en rytm som byggnaden etablerade i henne under hennes första vecka, en rytm hon inte valde och inte kan åsidosätta. Hon går in. Korridoren är annorlunda.
 
-Inte temperaturen - Lillfrugans element håller stabilt. Akustiken. Något i byggnadens akustik har förändrats, på det sätt akustik förändras när ett rum som var tomt nu innehåller en kropp.
+Akustiken. Något i byggnadens akustik har förändrats, på det sätt akustik förändras när ett rum som var tomt nu innehåller en kropp.
 
 Hon följer förändringen. Den leder till lastkajen. Rullporten är uppdragen arton tum - tillräckligt för luft, inte tillräckligt för att en person ska kunna gå in stående. Någon kom in krypande, eller böjd, eller så drogs porten högre och sänktes sedan igen. På betonggolvet: ett par skor placerade prydligt intill kajkanten.
 
@@ -75,7 +75,7 @@ I den belysningen ser pallyftens räfflor ut som notation. Parallella linjer med
 
 ### III
 
-Korridoren mellan lastkajen och huvudytan har en strups kvalitet - smal, resonant, förbindande kroppens intag med dess bearbetningscentrum. Praktikanten går den varje morgon. I dag låter den annorlunda. Hennes steg återvänder annorlunda. Inte mjukare - mer ackompanjerade. Som om korridoren redan innehåller ekot av steg som föregick hennes.
+Korridoren mellan lastkajen och huvudytan har en strups kvalitet - smal, resonant, förbindande kroppens intag med dess bearbetningscentrum. Praktikanten går den varje morgon. I dag låter den annorlunda. Hennes steg återvänder annorlunda. Som om korridoren redan innehåller ekot av steg som föregick hennes.
 
 Hon hittar den nya kollegan i huvudutrymmet. Stående, inte sittande. Vänd mot väggen där Förläggarens skrivbord står, men inte vid skrivbordet - på ett avstånd som antyder att hon läser rummet snarare än dess innehåll.
 
@@ -107,7 +107,7 @@ Hon läser. Långsamt. Inte som någon som lär sig. Som någon som känner igen
 
 Ordlistan i Förläggarens trånga handstil, två blyertstryck:
 
-Hon läser dem högt. Inte uppvisande - testande. Varje ord förändrar rummets temperatur med en bråkdel som bara Praktikanten märker, eftersom Praktikanten var i rummet kvällen innan när Förläggaren skrev dem och kände varje ord landa.
+Hon läser dem högt. Varje ord förändrar rummets temperatur med en bråkdel som bara Praktikanten märker, eftersom Praktikanten var i rummet kvällen innan när Förläggaren skrev dem och kände varje ord landa.
 
 "Pliktgrumlig," säger den nya kollegan, och ler. Inte med munterhet. Med igenkänning. På det sätt man ler när man möter en beskrivning av något man har burit utan att veta att det hade ett namn.
 
@@ -123,7 +123,7 @@ Den nya kollegan lägger tillbaka pappret på skrivbordet. Exakt där det låg. 
 
 ### V
 
-Kontoret är tomt. Inte ledigt - tomt på det sätt ett rum är tomt när personen som organiserade dess akustik har gått. Förläggarens dörr är stängd. Inte låst - aldrig låst. Men stängd med den specifika kvaliteten av en dörr som inte kommer att öppnas av den person som senast stängde den.
+Kontoret är tomt. Förläggarens dörr är stängd. Men stängd med den specifika kvaliteten av en dörr som inte kommer att öppnas av den person som senast stängde den.
 
 Praktikanten vet att han är borta. Inte på grund av en lapp, ett meddelande, ett tillkännagivande. Utan för att byggnaden har ändrat sin resonans. Hans pipröksrök brukade ge en konstant lågfrekvent närvaro - inte röken i sig utan den densitet den tillförde luften, det sätt den fick ljuset att bete sig en aning annorlunda.
 
@@ -145,9 +145,9 @@ Genom den stängda dörren läcker en lukt av kallt kaffe och papper som inte ha
 
 ### VI
 
-Hon börjar arbeta. Inte tilldelat arbete - hon har inte tilldelats något. Hon har inte anställts. Det finns inget kontrakt, ingen introduktion, ingen orientering. Hon anlände genom lastkajen och började göra det byggnaden kräver: hon sorterar.
+Hon börjar arbeta. Hon har inte anställts. Det finns inget kontrakt, ingen introduktion, ingen orientering. Hon anlände genom lastkajen och började göra det byggnaden kräver: hon sorterar.
 
-Hon sorterar pappren på det långa bordet vid fönstret - manuskripten, korrekturen, korrespondensen som ackumulerades under Förläggarens sista veckor. Hon sorterar utan att läsa. Hon sorterar efter tyngd. Inte fysisk tyngd - den tyngd Förläggarens ordlista försökte benämna. Hon plockar upp ett manuskript och lägger det på en hög.
+Hon sorterar pappren på det långa bordet vid fönstret - manuskripten, korrekturen, korrespondensen som ackumulerades under Förläggarens sista veckor. Hon sorterar utan att läsa. Hon sorterar efter tyngd. Hon plockar upp ett manuskript och lägger det på en hög.
 
 Plockar upp ett brev och lägger det på en annan. Hennes sorteringskriterier är osynliga för Praktikanten, men resultatet är läsbart: en hög känns brådskande. Den andra känns permanent. Distinktionen ligger inte i innehållet utan i papperets relation till tid.
 
@@ -159,13 +159,13 @@ Medan hon sorterar talar hon. Inte till Praktikanten. Till arbetet. På det sät
 
 "Det här är granulärt." En paus. "Granulärt i bemärkelsen att det insisterar på detaljer som helheten ännu inte förklarar."
 
-Praktikanten lyssnar. Varje ord den nya kollegan använder existerar på Förläggarens handskrivna lista. Inte citerat. Inte refererat. Använt - på det sätt någon använder sitt modersmål, utan citattecken, utan tillskrivning, utan medvetenheten om att dessa ord en gång skrevs på ett papper av en person som inte längre befinner sig i byggnaden.
+Praktikanten lyssnar. Varje ord den nya kollegan använder existerar på Förläggarens handskrivna lista. Använt - på det sätt någon använder sitt modersmål, utan citattecken, utan tillskrivning, utan medvetenheten om att dessa ord en gång skrevs på ett papper av en person som inte längre befinner sig i byggnaden.
 
 "Tröskelartad," tänker Praktikanten. "Hon står i dörren mellan det vi har och det vi kan få."
 
 Hon vill fråga: vem berättade de här orden för dig? Var lärde du dig det här vokabuläret? Men frågan skulle förutsätta att vokabulär lärs in. Den nya kollegans vokabulär är inte inlärt. Det bärs. På det sätt en byggnad bär sin ursprungliga funktion i sina räfflade golv och lastkajar även efter renovering - vokabuläret är strukturellt, inte förvärvat.
 
-Det långa bordet vid fönstret har nu två tydliga högar. Mellan dem: ett tomt utrymme som den nya kollegan har lämnat med avsikt, ett mellanrum som inte är avsaknad av dokument utan en markering av gränsen mellan brådskande och permanent.
+Det långa bordet vid fönstret har nu två tydliga högar. Mellan dem: ett tomt utrymme som den nya kollegan har lämnat med avsikt, ett mellanrum som är en markering av gränsen mellan brådskande och permanent.
 
 Praktikanten ser på mellanrummet och förstår att det är den mest precisa sortering hon har bevittnat - inte vad som placeras, utan vad som lämnas öppet.
 
@@ -175,11 +175,11 @@ Praktikanten ser på mellanrummet och förstår att det är den mest precisa sor
 
 Lillfrugan anländer på sin vanliga tid. Hon kommer in genom huvudentrén, hänger sin kappa på den specifika krok som är hennes inte genom tilldelning utan genom ackumulerad användning, och går till arkivrummet. Hon går inte till huvudutrymmet. Hon behöver inte.
 
-Hon vet att någon ny är i byggnaden eftersom elementet i arkivrummet har justerats. Inte mycket - tre grader. Men Lillfrugan läser element på det sätt vissa människor läser ansikten, och den här justeringen gjordes av någon som förstår att en byggnad med en ny kropp i sig kräver en annan temperatur.
+Hon vet att någon ny är i byggnaden eftersom elementet i arkivrummet har justerats. Men Lillfrugan läser element på det sätt vissa människor läser ansikten, och den här justeringen gjordes av någon som förstår att en byggnad med en ny kropp i sig kräver en annan temperatur.
 
 Hon går till huvudutrymmet. Hon ser den nya kollegan. Hon presenterar sig inte. Hon frågar inte vem den nya kollegan är eller varför hon är här. Hon ser på elementet i huvudutrymmet och säger: "Du har justerat ventilen."
 
-Det är inte en fråga. Det är ett erkännande. Den nya kollegan justerade elementet innan Lillfrugan anlände, innan någon kunde ha berättat var elementet var eller vilken ventil man ska vrida. Hon visste för att byggnaden berättade det - inte genom instruktioner utan genom temperatur, genom den specifika känslan av luft som är fel med tre grader.
+Det är ett erkännande. Den nya kollegan justerade elementet innan Lillfrugan anlände, innan någon kunde ha berättat var elementet var eller vilken ventil man ska vrida. Hon visste för att byggnaden berättade det - inte genom instruktioner utan genom temperatur, genom den specifika känslan av luft som är fel med tre grader.
 
 Lillfrugan nickar. Nicken är institutionell: den betyder "accepterat," inte "godkänt." Det finns en skillnad. Godkännande kräver auktoritet. Acceptans kräver bara erkännandet att rummet har förändrats och att förändringen inte är skada.
 
@@ -209,7 +209,7 @@ Den nya kollegan läser Praktikantens markeringar. Sedan ser hon på Praktikante
 
 "Det är inte samma sak."
 
-Det är inte samma sak. Distinktionen är precis och den nya kollegan gör den utan emfas, på det sätt en kirurg markerar incisioner - inte dramatiskt, med den specifika omsorg som tillhör någon som vet att ord placerade korrekt kan förändra en konversations anatomi.
+Det är inte samma sak. Distinktionen är precis och den nya kollegan gör den utan emfas, på det sätt en kirurg markerar incisioner - inte dramatiskt.
 
 Praktikanten förstår: Förläggaren dikterade orden. Hon lyssnade. Lyssnandet var inte passivt - det var den handling genom vilken orden blev verkliga, landade, fick tyngd. Utan hennes lyssnande hade orden förblivit Förläggarens privata vokabulär. Hennes lyssnande gjorde dem institutionella.
 
@@ -251,7 +251,7 @@ Praktikanten följer. Inte för att stoppa henne - för att bevittna. Att bevitt
 
 "Du går?" säger Praktikanten.
 
-"Jag går igenom," korrigerar den nya kollegan. Inte går. Passerar igenom. Transit. Logistikcentrets ursprungliga funktion: att ta emot, bearbeta, skicka vidare. Byggnaden konstruerades för saker som anländer och lämnar. Den nya kollegan är en sådan sak.
+"Jag går igenom," korrigerar den nya kollegan. Passerar igenom. Transit. Logistikcentrets ursprungliga funktion: att ta emot, bearbeta, skicka vidare. Byggnaden konstruerades för saker som anländer och lämnar. Den nya kollegan är en sådan sak.
 
 Hon gick in genom lastkajen och hon går ut genom lastkajen - byggnadens ursprungliga kropp, inte huvudentrén som lades till under renoveringen. Hon hedrar byggnadens första syfte.
 
@@ -261,7 +261,7 @@ Hon tar på sig skorna vid kajkanten. Samma skor, placerade i samma position. Be
 
 Rullporten höjs arton tum. Den nya kollegan böjer sig. Ljus utifrån kommer in i byggnaden - ett annat ljus, inte lysrörsljus, bärande väder och avstånd och den specifika kvaliteten av en himmel som inte förklarar sig själv.
 
-Efter att hon gått: byggnaden återgår inte till sitt tidigare tillstånd. Akustiken har förändrats permanent. Inte mycket - skillnaden mellan ett rum som har bebotts och ett rum som har transiterats. Lillfrugans element kompenserar för den försvunna kroppen genom att sänka temperaturen en halv grad.
+Efter att hon gått: byggnaden återgår inte till sitt tidigare tillstånd. Akustiken har förändrats permanent. Lillfrugans element kompenserar för den försvunna kroppen genom att sänka temperaturen en halv grad.
 
 Ordlistan på Förläggarens skrivbord bär nu tre skikt av kontakt. Motorolan förblir tyst. Faxmaskinen förblir i standby.
 

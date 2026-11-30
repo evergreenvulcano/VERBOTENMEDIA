@@ -5,88 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="VERBOTEN MEDIA - a cultural imprint working across literature, media, and contemporary digital life.">
   <title>VERBOTEN MEDIA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/house.css">
 </head>
-<body>
+<body class="house">
 
-  <!-- Navigation -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-wordmark">
-      <a href="index.html">VERBOTEN MEDIA</a>
-    </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+  <nav class="site-nav" aria-label="Huvudnavigation">
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Meny" aria-expanded="false">
+      <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links" role="list">
-      <li><a href="index.html">Start</a></li>
-      <li><a href="verboten-media.html">Verboten Media</a></li>
-      <li><a href="xprmnt-zn.html">XPRMNT-ZN</a></li>
-      <li><a href="underhallningsmode.html">Underhållningsmode</a></li>
-      <li><a href="banketter.html">Banketter</a></li>
-      <li class="nav-meta-group">
-        <a class="nav-group-label" href="about.html">About</a>
-        <ul class="nav-meta-links" role="list">
-          <li><a href="martin.html">Martin</a></li>
-          <li><a href="contact.html">Contact / Contribute</a></li>
-        </ul>
-      </li>
+    <ul class="nav-links">
+      <li><a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a></li>
+      <li><a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a></li>
+      <li><a data-nav="banketter" href="banketter.html">Banketter</a></li>
+      <li><a data-nav="kolofon" href="kolofon.html">Kolofon</a></li>
     </ul>
   </nav>
 
-  <!-- Landing -->
-  <main class="landing" id="main-content">
-    <div class="landing-center container">
-      <h1 class="landing-wordmark" aria-label="VERBOTEN MEDIA">
-        <span class="wm-verboten">VERBOTEN</span>
-        <span class="wm-media">MEDIA</span>
-      </h1>
-
-      <p class="landing-descriptor">
-        Literature, publishing machinery, public experiments, and serious entertainment<br>
-        without turning the work into content, startup theatre, or a second brain.
-      </p>
-
-      <div class="rotating-line-wrap" aria-live="polite" aria-atomic="true">
-        <p class="rotating-line"></p>
+  <main id="main-content">
+    <section class="landing">
+      <div class="landing-center container">
+        <h1 class="landing-wordmark" aria-label="VERBOTEN MEDIA">
+          <span class="wm-verboten">VERBOTEN</span>
+          <span class="wm-media">MEDIA</span>
+        </h1>
+        <p class="landing-descriptor">
+          Books, essays, experiments, and serious entertainment.
+        </p>
+        <div class="rotating-line-wrap" aria-live="polite" aria-atomic="true">
+          <p class="rotating-line"></p>
+        </div>
+        <div class="surface-link-list" aria-label="Primary reading route">
+          <a class="project-link" href="utgivningen.html">Explore the books →</a>
+        </div>
+        <div class="entrance-strip" aria-label="Primary entrances">
+          <a href="praktikanten-boken.html">Praktikanten<span class="entrance-note">A novel in 14 chapters</span></a>
+          <a href="knackt-av-sprack.html">Knäckt av Spräck<span class="entrance-note">50 chapters</span></a>
+          <a href="xprmnt-zn.html">XPRMNT-ZN<span class="entrance-note">Dossiers and experiments</span></a>
+        </div>
+        <div class="surface-link-list" aria-label="Quick routes">
+          <a class="project-link" href="research-specimens/hackerstory/index.html">Read HackerStory →</a>
+          <a class="project-link" href="contribute.html">Contact Verboten Media →</a>
+          <a class="project-link" href="banketter.html">Read Banketter →</a>
+        </div>
       </div>
-
-      <div class="surface-link-list" aria-label="Primary reading route">
-        <a class="project-link" href="writings.html">Read public writing →</a>
+      <div class="landing-footer-bar" role="contentinfo">
+        <span class="label">Independent cultural platform</span>
+        <nav aria-label="Footer navigation">
+          <a href="utgivningen.html">Utgivningen</a>
+          <span aria-hidden="true" style="margin:0 0.75rem">·</span>
+          <a href="contribute.html">Contact</a>
+        </nav>
       </div>
-
-      <a class="landing-manifesto-link" href="underhallningsmode.html">
-        ENTER UNDERHÅLLNINGSMODE
-      </a>
-
-      <div class="entrance-strip" aria-label="Primary entrances">
-        <a href="verboten-media.html">Verboten Media</a>
-        <a href="praktikanten.html">Praktikanten</a>
-        <a href="knackt-av-sprack.html">Knäckt av Spräck</a>
-        <a href="xprmnt-zn.html">XPRMNT-ZN</a>
-      </div>
-
-      <div class="surface-link-list" aria-label="Quick routes">
-        <a class="project-link" href="research-specimens/hackerstory/index.html">Enter a research specimen →</a>
-        <a class="project-link" href="contribute.html">Route a proposal →</a>
-        <a class="project-link" href="banketter.html">Check bankett status →</a>
-      </div>
-    </div>
-
-    <div class="landing-footer-bar" role="contentinfo">
-      <span class="label">Independent cultural platform</span>
-      <nav aria-label="Footer navigation">
-        <a href="verboten-media.html">Verboten Media</a>
-        <span aria-hidden="true" style="margin:0 0.75rem;color:var(--fg-dim)">·</span>
-        <a href="writings.html">Writings</a>
-        <span aria-hidden="true" style="margin:0 0.75rem;color:var(--fg-dim)">·</span>
-        <a href="contact.html">Contact / Contribute</a>
-      </nav>
-    </div>
+    </section>
   </main>
 
   <script src="js/main.js"></script>

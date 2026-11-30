@@ -38,7 +38,7 @@ The novel's own three-thread structure - Mary, Dawkin, Arthur - provides a struc
 1. [Förlagsdeckaren - Del 1](forlagsdeckaren-del-1.md)
 2. [Förlagsdeckaren - Del 2](forlagsdeckaren-del-2.md)
 3. [Förlagsdeckaren - Del 3](forlagsdeckaren-del-3.md)
-4. [Förlagsdeckaren - Del 4](forlagsdeckaren-del-4.md)
+4. Förlagsdeckaren - Del 4
 5. [Förlagsdeckaren: Registreringen har stängt](forlagsdeckaren-del-6-registreringen-har-stangt.md)
 6. [En stigande tidvåg lyfter alla båtar](shortstory-vm-4.md)
 7. [Tystnad som publiceringsform](shortstory-vm-5.md)
@@ -54,11 +54,10 @@ The novel's own three-thread structure - Mary, Dawkin, Arthur - provides a struc
 
 #### Analys, lexikon och infrastrukturella fragment
 
-1. [Lex: funkonaturalism](lex-funkonaturalism.md)
+1. Lex: funkonaturalism
 2. [The Wound, the Attractor, and the Controlled Abandonment](the-wound-the-attractor-and-the-controlled-abandonment.md)
-3. [Declaration of Intent](declaration-of-intent.md)
-4. [Klangbotten Snippets](klangbotten-snippets.md)
+3. Klangbotten Snippets
 
 #### Publik testyta
 
-1. [Shortstory VM 1](shortstory-vm-1.md)
+1. Shortstory VM 1
