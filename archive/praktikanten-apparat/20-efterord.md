@@ -43,7 +43,18 @@ Om den extensiva täta menyn som modell:
 
 En tolvrättersmeny med varje rätt perfekt tillagad men utan pauser är inte en upplevelse - det är ett prov på uthållighet. Smakupplevelsens fulländning kräver att kocken förstår när läsaren - gästen - behöver ett glas vatten, ett sorbetglas, ett ögonblick av ingenting.
 
+Praktikanten har tre sådana ögonblick: Fristående satellit (den explicita pausen), Buffert-scenen i Satellitkapitel 9 (den komiska pausen, katten som epistemologiskt instrument), och - om man läser noga - de korta stycken i V-serien där Praktikanten slutar skriva och bara sitter med händerna i knät och lyssnar på elementet.
+
+Det är tre pauser i ett verk av 230 sidor. Det är för få. Men de tre som finns är rätt placerade, och den som är rätt placerad gör mer arbete än tio som är fel placerade.
+
 Inte för att maten är för tung, utan för att tyngden ska kunna upplevas som tyngd och inte som utmattning.
 
+IV.
 
+En sista observation, utan agenda:
 
+Verket är skrivet i ett register som förutsätter en läsare med tålamod för institutionellt språk och förmåga att läsa tryck innan innehåll. Det är inte ett tillgänglighetsproblem - det är en genrespecifikation. Men det innebär att verket riskerar att läsas av fel läsare som ett misslyckande, när det i själva verket är ett precisionsinstrument som kräver rätt kalibrering.
+
+Den rätta läsaren finns. Den läsaren håller redan det här efterordet i handen.
+
+- Auditören

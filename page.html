@@ -4,70 +4,75 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page - VERBOTEN MEDIA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/house.css">
 </head>
-<body class="page-markdown">
+<body class="house page-markdown" data-section="utgivningen">
 
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-wordmark">
-      <a href="index.html">VERBOTEN MEDIA</a>
-    </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+  <nav class="site-nav" aria-label="Huvudnavigation">
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Meny" aria-expanded="false">
+      <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links" role="list">
-      <li><a href="index.html">Start</a></li>
-      <li><a href="verboten-media.html">Verboten Media</a></li>
-      <li><a href="xprmnt-zn.html">XPRMNT-ZN</a></li>
-      <li><a href="underhallningsmode.html">Underhållningsmode</a></li>
-      <li><a href="banketter.html">Banketter</a></li>
-      <li class="nav-meta-group">
-        <a class="nav-group-label" href="about.html">About</a>
-        <ul class="nav-meta-links" role="list">
-          <li><a href="martin.html">Martin</a></li>
-          <li><a href="contact.html">Contact / Contribute</a></li>
-        </ul>
-      </li>
+    <ul class="nav-links">
+      <li><a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a></li>
+      <li><a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a></li>
+      <li><a data-nav="banketter" href="banketter.html">Banketter</a></li>
+      <li><a data-nav="kolofon" href="kolofon.html">Kolofon</a></li>
     </ul>
   </nav>
 
-  <div class="page-body">
+  <header class="reader-bar" id="reader-bar" hidden>
+    <a class="brand" href="index.html"><img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt=""><span data-reader="book">Verboten Media</span></a>
+    <p class="reader-place" data-reader="place"></p>
+    <p class="reader-time meta" id="reader-time"></p>
+    <button type="button" id="reader-contents" aria-expanded="false">Innehåll</button>
+    <button type="button" id="reader-type" aria-label="Textstorlek">Aa</button>
+    <a class="reader-back" href="index.html" aria-label="Tillbaka">←</a>
+  </header>
+  <div class="reader-drawer" id="reader-drawer" hidden>
+    <ol></ol>
+  </div>
+  <div class="reader-threshold" id="reader-threshold" hidden></div>
+
+  <div class="page-body reader-frame">
+    <aside class="reader-margin" id="reader-margin"></aside>
     <main class="article">
       <header class="article-header">
         <div class="article-header-inner">
           <div class="article-header-text">
             <div class="article-meta" id="article-meta"></div>
-            <h1 class="article-title" id="article-title">Loading…</h1>
+            <h1 class="article-title" id="article-title"></h1>
             <p class="article-summary" id="article-summary"></p>
           </div>
           <figure class="article-header-image" id="article-header-image"></figure>
         </div>
       </header>
       <article class="article-body" id="article-body">
-        <p class="text-muted">Loading markdown page…</p>
+        <p class="text-muted">Laddar…</p>
       </article>
     </main>
 
+    <nav class="reader-turn" id="reader-turn" hidden aria-label="Kapitel"></nav>
     <footer class="site-footer">
-      <span class="label">VERBOTEN MEDIA</span>
-      <nav class="footer-links" aria-label="Footer links">
-        <a href="index.html">Start</a>
-        <a href="martin.html">Martin</a>
-        <a href="verboten-media.html">Verboten Media</a>
-        <a href="xprmnt-zn.html">XPRMNT-ZN</a>
-        <a href="underhallningsmode.html">Underhållningsmode</a>
-        <a href="banketter.html">Banketter</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </footer>
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <p class="kolofon-line">Ansvarig utgivare Per Martin Nygren</p>
+    <nav class="footer-links" aria-label="Sidfot">
+      <a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a>
+      <a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a>
+      <a data-nav="banketter" href="banketter.html">Banketter</a>
+      <a data-nav="kolofon" href="kolofon.html">Kolofon</a>
+    </nav>
+  </footer>
   </div>
 
   <script src="js/main.js"></script>
+  <script src="js/reader.js"></script>
   <script>
     (function () {
       'use strict';
@@ -218,7 +223,12 @@
             var textAlt = decodeEscapedText(alt);
             var safeUrl = resolveMarkdownUrl(decodeEscapedText(rawUrl));
             if (!safeUrl) return '![' + escapeHtml(textAlt) + '](' + escapeHtml(rawUrl) + ')';
-            return '<img src="' + escapeHtml(safeUrl) + '" alt="' + escapeHtml(textAlt) + '" loading="lazy">';
+            var extra = ' decoding="async" loading="lazy"';
+            if (/\.webp(?:$|[?#])/.test(safeUrl) && !/-800\.webp/.test(safeUrl)) {
+              var small = safeUrl.replace(/\.webp(?=$|[?#])/, '-800.webp');
+              extra += ' srcset="' + escapeHtml(small) + ' 800w, ' + escapeHtml(safeUrl) + ' 1536w"';
+            }
+            return '<img src="' + escapeHtml(safeUrl) + '" alt="' + escapeHtml(textAlt) + '"' + extra + '>';
           })
           .replace(/\[([^\]]*)\]\(((?:\\.|[^)])+)\)/g, function (_, label, rawUrl) {
             var safeUrl = resolveMarkdownUrl(decodeEscapedText(rawUrl));
@@ -252,6 +262,7 @@
         var paragraph = [];
         var inUl = false;
         var inOl = false;
+        var quoteBuf = [];
 
         if (normalizedTitle) {
           for (var i = 0; i < lines.length; i += 1) {
@@ -274,6 +285,19 @@
           paragraph = [];
         }
 
+        function flushQuote() {
+          if (!quoteBuf.length) return;
+          var first = quoteBuf[0].trim();
+          var letters = first.replace(/[^A-Za-zÅÄÖåäö]/g, '');
+          var isDoc = letters.length > 3 && first === first.toUpperCase();
+          var inner = quoteBuf.map(function (line, i) {
+            if (isDoc && i === 0) return '<p class="doc-head">' + parseInline(line) + '</p>';
+            return '<p>' + parseInline(line) + '</p>';
+          }).join('');
+          html.push('<blockquote' + (isDoc ? ' class="inserted-doc"' : '') + '>' + inner + '</blockquote>');
+          quoteBuf = [];
+        }
+
         function closeLists() {
           if (inUl) {
             html.push('</ul>');
@@ -290,13 +314,23 @@
 
           if (!trimmed) {
             flushParagraph();
+            flushQuote();
             closeLists();
+            return;
+          }
+
+          if (trimmed === '· · ·' || trimmed === '···') {
+            flushParagraph();
+            flushQuote();
+            closeLists();
+            html.push('<p class="scene-break">· · ·</p>');
             return;
           }
 
           var heading = trimmed.match(/^(#{1,6})\s+(.+)$/);
           if (heading) {
             flushParagraph();
+            flushQuote();
             closeLists();
             var level = heading[1].length;
             html.push('<h' + level + '>' + parseInline(heading[2]) + '</h' + level + '>');
@@ -306,6 +340,7 @@
           var unordered = trimmed.match(/^[-*]\s+(.+)$/);
           if (unordered) {
             flushParagraph();
+            flushQuote();
             if (inOl) {
               html.push('</ol>');
               inOl = false;
@@ -321,6 +356,7 @@
           var ordered = trimmed.match(/^\d+\.\s+(.+)$/);
           if (ordered) {
             flushParagraph();
+            flushQuote();
             if (inUl) {
               html.push('</ul>');
               inUl = false;
@@ -333,18 +369,20 @@
             return;
           }
 
-          var quote = trimmed.match(/^>\s?(.+)$/);
-          if (quote) {
+          var quoteLine = trimmed.match(/^>\s?(.*)$/);
+          if (quoteLine) {
             flushParagraph();
             closeLists();
-            html.push('<blockquote>' + parseInline(quote[1]) + '</blockquote>');
+            quoteBuf.push(quoteLine[1]);
             return;
           }
 
+          flushQuote();
           paragraph.push(trimmed);
         });
 
         flushParagraph();
+        flushQuote();
         closeLists();
 
         return html.join('\n');
@@ -384,8 +422,12 @@
           titleEl.textContent = title;
           summaryEl.textContent = summary;
           var metaLine = [author, articleMeta].filter(Boolean).join(' - ');
-          metaEl.textContent = metaLine || mdPath;
+          metaEl.textContent = metaLine;
           bodyEl.innerHTML = renderMarkdown(parsed.body || '', title);
+          var wordCount = String(parsed.body || '').trim().split(/\s+/).filter(Boolean).length;
+          document.dispatchEvent(new CustomEvent('vm:chapter', {
+            detail: { path: mdPath, meta: parsed.meta, words: wordCount }
+          }));
 
           if (mode === 'shortstory') {
             var articleEl = document.querySelector('.article');
@@ -397,7 +439,7 @@
                   articleEl.classList.add('article--split');
                   var headerImgEl = document.getElementById('article-header-image');
                   if (headerImgEl) {
-                    headerImgEl.innerHTML = '<img src="' + escapeHtml(safeImgUrl) + '" alt="' + escapeHtml(openingAlt) + '" loading="lazy">';
+                    headerImgEl.innerHTML = '<img src="' + escapeHtml(safeImgUrl) + '" alt="' + escapeHtml(openingAlt) + '" decoding="async">';
                   }
                 }
               } else if (layout === 'interrupted') {

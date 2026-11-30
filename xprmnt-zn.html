@@ -3,38 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="XPRMNT-ZN - public membrane and representational layer for the experimental apparatus.">
+  <meta name="description" content="Experiment från Verboten Media: HackerStory, EHM Levels Virusprosa, PRF-SRG, Runtext.">
   <title>XPRMNT-ZN - VERBOTEN MEDIA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/house.css">
 </head>
-<body>
+<body class="house night" data-section="maskinrummet">
 
   <!-- Navigation -->
-  <nav class="site-nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-wordmark">
-      <a href="index.html">VERBOTEN MEDIA</a>
-    </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+  <nav class="site-nav" aria-label="Huvudnavigation">
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Meny" aria-expanded="false">
+      <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links" role="list">
-      <li><a href="index.html">Start</a></li>
-      <li><a href="verboten-media.html">Verboten Media</a></li>
-      <li><a href="xprmnt-zn.html">XPRMNT-ZN</a></li>
-      <li><a href="underhallningsmode.html">Underhållningsmode</a></li>
-      <li><a href="banketter.html">Banketter</a></li>
-      <li class="nav-meta-group">
-        <a class="nav-group-label" href="about.html">About</a>
-        <ul class="nav-meta-links" role="list">
-          <li><a href="martin.html">Martin</a></li>
-          <li><a href="contact.html">Contact / Contribute</a></li>
-        </ul>
-      </li>
+    <ul class="nav-links">
+      <li><a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a></li>
+      <li><a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a></li>
+      <li><a data-nav="banketter" href="banketter.html">Banketter</a></li>
+      <li><a data-nav="kolofon" href="kolofon.html">Kolofon</a></li>
     </ul>
   </nav>
 
@@ -43,140 +31,32 @@
       <div class="container">
         <header class="page-header">
           <span class="label">XPRMNT-ZN</span>
-          <h1>A public experimental passage</h1>
-          <p>A membrane that lets selected bodies pass: research specimens, method figures, ceremonies, and playable utilities. What is happening here may be a form of funkonaturalistisk folkbildning.</p>
+          <h1>Experiment</h1>
         </header>
-
-        <div class="about-body public-surface-body">
-          <section class="about-section">
-            <h2>Start with status, not import</h2>
-            <div class="prose prose-wide">
-              <p>If something belongs here, first name its source boundary, allowed use, forbidden use, and next human decision. This page points to the method before it points to material.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="static-pages/xprmnt-zn/SLUICE_REGISTER_TEMPLATE.md">Use the sluice template →</a>
-                <a class="project-link" href="static-pages/xprmnt-zn/README.md">Read the status note →</a>
-                <a class="project-link" href="contribute.html">Propose a bounded change →</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>Status</h2>
-            <div class="prose prose-wide">
-              <p>XPRMNT-ZN is represented here as a public membrane and an experimental passage. This page is not the Drive zone or an originals mirror, but it can carry selected public bodies whose form depends on mutation, friction, or incomplete status.</p>
-              <p>The repo can show method, public figures, ceremonies, playable utilities, and research specimens without bulk-importing every source body behind them.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="static-pages/xprmnt-zn/README.md">Agent-readable XPRMNT-ZN note →</a>
-                <a class="project-link" href="static-pages/xprmnt-zn/SLUICE_REGISTER_TEMPLATE.md">Sluice register template →</a>
-                <a class="project-link" href="docs/doctrine/xprmnt-zn-membrane.md">Doctrine: XPRMNT-ZN as membrane →</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>What can pass</h2>
-            <div class="prose prose-wide">
-              <p>Readers can read the public surface. Critics can test the method. External collaborators can send bounded proposals through the contribution route. What passes through the membrane is changed by the apparatus; it does not become a feature request, support claim, or ownership claim.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="contribute.html">Contribution route →</a>
-                <a class="project-link" href="verboten-media.html">Verboten Media →</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>Readable material entrances</h2>
-            <div class="prose prose-wide">
-              <p>These are public entrances into material that has passed through the membrane. They do not form a complete catalogue, and they do not need to.</p>
-            </div>
-            <div class="service-grid" style="margin-top: var(--space-md);">
-              <div class="service-item">
-                <h4>Praktikanten</h4>
-                <p>Status: publicerad arbetskropp / offentlig passagefigur. Praktikanten arbetade först och blev litteratur efteråt: figur, runtime, bok och beviskedja utan att bli guide, bot eller tjänst.</p>
-                <a class="project-link" href="praktikanten.html">Enter Praktikanten →</a>
-              </div>
-              <div class="service-item">
-                <h4>EHM Levels Virusprosa</h4>
-                <p>Status: 03_publicbound / fullständigt prosadossier. Sextioåtta källkroppar - levels, brev, krönikor, sidokroppar och apparater - i en sammanhängande offentlig läsyta.</p>
-                <a class="project-link" href="static-pages/xprmnt-zn/ehm-levels-virusprosa/index.html">Läs hela prosadossiern →</a>
-              </div>
-              <div class="service-item">
-                <h4>PRF-SRG</h4>
-                <p>Status: 03_publicbound / fullständig prosasvit. Ett frö och tio signaltexter om uppmärksamhet, monstermaskiner, homeostas, hastighet och den svarta lådan.</p>
-                <a class="project-link" href="static-pages/xprmnt-zn/prf-srg/index.html">Läs hela PRF-SRG →</a>
-              </div>
-              <div class="service-item">
-                <h4>HackerStory</h4>
-                <p>Status: publicerade forskningsspecimen. Tre AI-medierade dossierkroppar där fragment, källspår, mutationer och motsägelser förblir synliga.</p>
-                <a class="project-link" href="research-specimens/hackerstory/index.html">Enter specimen field →</a>
-              </div>
-              <div class="service-item">
-                <h4>Wise Consultant</h4>
-                <p>Status: offentlig metodfigur / icke-interaktiv. En konsultativ läsfigur som formaliserar röst, material och organisatoriskt tryck utan att bli bot, assistent eller konsulttjänst.</p>
-                <a class="project-link" href="static-pages/xprmnt-zn/wise-consultant.md">Open method figure →</a>
-              </div>
-              <div class="service-item">
-                <h4>Banketter</h4>
-                <p>Status: publicerad ceremoni / reviderbar tidsmarkör. Banketter gör arbetsperioder offentliga utan att bli changelog, bloggpost eller progressrapport.</p>
-                <a class="project-link" href="banketter.html">Enter Banketter →</a>
-              </div>
-              <div class="service-item">
-                <h4>Playable utilities</h4>
-                <p>Status: publicerade metodobjekt / experimentella utilities / icke-default. Små spelbara former för låsta dörrar, framgångsskada och figurbevarande.</p>
-                <a class="project-link" href="utility_prompts/xprmnt_zn/README.md">Open utilities →</a>
-              </div>
-              <div class="service-item">
-                <h4>XPRMNT-ZN Sluice</h4>
-                <p>Status: public-readable / operational template / not populated catalogue. A way to name source boundary, allowed use, forbidden use, and next decision without bulk import.</p>
-                <a class="project-link" href="static-pages/xprmnt-zn/SLUICE_REGISTER_TEMPLATE.md">Open template →</a>
-              </div>
-              <div class="service-item">
-                <h4>XPRMNT-ZN Membrane</h4>
-                <p>Status: public-readable / doctrine pointer. The clearest repo-side explanation of XPRMNT-ZN as filter and status layer rather than product, service, or content dump.</p>
-                <a class="project-link" href="docs/doctrine/xprmnt-zn-membrane.md">Open note →</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>What does not pass</h2>
-            <div class="prose prose-wide">
-              <p>Drive originals, credentials, privata uppgifter, oklara rättigheter, dashboards, community loops och chatbot-liknande tjänstefigurer hör inte hemma på denna yta. Avgränsning innebär inte att publika kroppar måste beskrivas som väntande eller omogna.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="praktikanten.html">Praktikanten →</a>
-                <a class="project-link" href="static-pages/xprmnt-zn/wise-consultant.md">Wise Consultant →</a>
-              </div>
-            </div>
-          </section>
-
-          <section class="about-section">
-            <h2>Time and banketter</h2>
-            <div class="prose prose-wide">
-              <p>Banketter are the ceremonial time logic for material that can carry public time. They are not updates, progress bars, or launch notes. The first published ceremony is <em>Bankett för en radiostjärna utan zodiak</em>.</p>
-              <div class="surface-link-list">
-                <a class="project-link" href="banketter.html">Banketter →</a>
-                <a class="project-link" href="static-pages/xprmnt-zn/banketter.md">Agent-readable bankett status →</a>
-              </div>
-            </div>
-          </section>
-        </div>
+        <ul class="room-list">
+          <li><a href="research-specimens/hackerstory/index.html">HackerStory</a><span class="status">Tre dossierer</span></li>
+          <li><a href="static-pages/xprmnt-zn/ehm-levels-virusprosa/index.html">EHM Levels Virusprosa</a><span class="status">68 texter: levels, brev, krönikor</span></li>
+          <li><a href="static-pages/xprmnt-zn/prf-srg/index.html">PRF-SRG</a><span class="status">Ett frö och tio signaltexter</span></li>
+          <li><a href="runtext.html">Runtext</a><span class="status">Textrotor</span></li>
+          <li><a href="skalle.html">Skalle</a><span class="status">Animation</span></li>
+          <li><a href="banketter.html">Banketter</a></li>
+        </ul>
       </div>
     </main>
 
     <footer class="site-footer">
-      <span class="label">VERBOTEN MEDIA</span>
-      <nav class="footer-links" aria-label="Footer links">
-        <a href="index.html">Start</a>
-        <a href="martin.html">Martin</a>
-        <a href="writings.html">Writings</a>
-        <a href="verboten-media.html">Verboten Media</a>
-        <a href="xprmnt-zn.html">XPRMNT-ZN</a>
-        <a href="underhallningsmode.html">Underhållningsmode</a>
-        <a href="banketter.html">Banketter</a>
-        <a href="contact.html">Contact</a>
-        <a href="contribute.html">Contribute</a>
-      </nav>
-    </footer>
+    <a class="brand" href="index.html">
+      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
+      <span>Verboten Media</span>
+    </a>
+    <p class="kolofon-line">Ansvarig utgivare Per Martin Nygren</p>
+    <nav class="footer-links" aria-label="Sidfot">
+      <a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a>
+      <a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a>
+      <a data-nav="banketter" href="banketter.html">Banketter</a>
+      <a data-nav="kolofon" href="kolofon.html">Kolofon</a>
+    </nav>
+  </footer>
   </div>
 
   <script src="js/main.js"></script>

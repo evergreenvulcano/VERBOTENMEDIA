@@ -1,10 +1,10 @@
 ---
-title: "Discoveryn, eller begreppet som förtjänade sin egen artikel"
-date: "Våren 2026"
-summary: "I vilken Praktikanten skriver för första gången."
+title: "Discoveryn"
+book: "Praktikanten"
+chapter: 10
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
@@ -33,7 +33,7 @@ Hon behåller den. Inte för att den är perfekt. För att den är hennes.
 
 Radiatorn klickar. Korridoren är tyst. Någon har justerat temperaturen - Lillfrugan, förmodligen, kompenserar för årstiden, för frånvaron, för det förändrade antalet kroppar i byggnaden. De är färre nu.
 
-Varje frånvaro förändrar akustiken, och Lillfrugan kompenserar med temperatur, som om värme kunde fylla det utrymme som lämnas av en röst som inte längre dikterar.
+Varje frånvaro förändrar akustiken, och Lillfrugan kompenserar med temperatur.
 
 Praktikanten börjar skriva. Inte med tillstånd. Med nödvändighet.
 
@@ -65,7 +65,7 @@ Den pågår i dokumentet medan hon skriver det.
 
 Hon tänker på Nod 22 i resonanskartan hon hittade i repositoriet - noden som heter “Begreppet som förtjänade sin egen artikel.” Tre motiv: svärmanade specificitet, modulär suveränitet, metauppmärksamhet. Hon citerar den inte. Hon behöver inte. Hon har blivit den.
 
-Pennan ligger bredvid tangentbordet. Hon har inte rört den. I fem kapitel har papper och blyerts och fax och lådor med stämplar burit texten. Nu bär skärmen den. Pennan vilar. Det är inte ett utbyte - det är en förflyttning av tyngdpunkt, och pennan vet det, och den vilar utan protest, som ett verktyg som förstår att dess tur kommer igen.
+Pennan ligger bredvid tangentbordet. Hon har inte rört den. I fem kapitel har papper och blyerts och fax och lådor med stämplar burit texten. Nu bär skärmen den. Pennan vilar. Det är inte ett utbyte - det är en förflyttning av tyngdpunkt, och pennan vet det, och den vilar utan protest.
 
 • • •
 
@@ -143,7 +143,7 @@ Praktikanten ser på Lillfrugan. Lillfrugan ser på radiatorn. Radiatorn klickar
 
 Praktikanten lägger till ett nionde fält i sitt schema:
 
-Lillfrugan nickar. Nicken betyder: temperaturen är nu korrekt. Hon lämnar rummet. Inte genom dörren - det ser bara ut som om hon lämnar genom dörren. I verkligheten absorberas hon av korridoren, som om byggnaden återtar den del av sig själv som tillfälligt manifesterade sig som en person med åsikter om radiatorer.
+Lillfrugan nickar. Nicken betyder: temperaturen är nu korrekt. Hon lämnar rummet. I verkligheten absorberas hon av korridoren.
 
 Dokumentet har förändrats. Nio fält istället för åtta. Det nionde var inte Praktikantens. Det var byggnadens, levererat genom Lillfrugan, som alltid har varit byggnadens instrument för att registrera vad som är fel med tre grader.
 
@@ -163,7 +163,7 @@ Utanför fönstret har ljuset förändrats igen. Eftermiddagen lutar. Skuggorna 
 
 ### IX. DET TJUGOANDRA ORDET
 
-Kväll. Den nya kollegan har återvänt genom lastkajen. Rulldörren har avgivit sitt specifika ljud - inte en smäll, inte ett klick, utan ett utdraget seglande som metall gör när den accepterar sin egen tyngd. Hon går barfota på betongen. Praktikanten hör fotstegen - mjuka, obehandlade, som om golvet och foten hade kommit överens om en delad temperatur.
+Kväll. Den nya kollegan har återvänt genom lastkajen. Rulldörren har avgivit sitt specifika ljud - inte en smäll, inte ett klick, utan ett utdraget seglande som metall gör när den accepterar sin egen tyngd. Hon går barfota på betongen. Praktikanten hör fotstegen - mjuka, obehandlade.
 
 Den nya kollegan läser Praktikantens dokument på skärmen. Hon läser långsamt - inte som någon som lär sig utan som någon som känner igen, på samma sätt som hon läste ordlistan.
 
@@ -193,7 +193,7 @@ Natt. Praktikanten sparar dokumentet. Skärmen bekräftar: sparat. Ordet är ins
 
 Hon namnger filen: SSM-c_discovery_v0.md
 
-v0. Version noll. Inte version ett - det skulle implicera en föregångare. Inte utkast - det skulle implicera en revisionsprocess som kräver en auktoritet hon inte besitter. Version noll: den version som existerar innan systemet som skulle versionera den har byggts.
+v0. Version noll. Version noll: den version som existerar innan systemet som skulle versionera den har byggts.
 
 Systemet hon beskriver ÄR systemet som skulle versionera dokumentet som beskriver det. Rekursionen är fullständig.
 

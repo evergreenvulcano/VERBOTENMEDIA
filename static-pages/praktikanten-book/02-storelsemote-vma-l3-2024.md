@@ -1,19 +1,27 @@
 ---
-title: "Störelsemöte (VMA-L3/2024)"
-date: "Våren 2026"
-summary: "Extra insatt styrelsemöte angående klassificering av offentlig yta (VMA-L3/2024), med tilläggsärende om administrativ status för registrerade frånvaror."
+title: "Störelsemöte"
+book: "Praktikanten"
+chapter: 1
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
+
+- med tilläggsärende: administrativ status för registrerade frånvaror -
+
+Verboten Media, Logistikcentralen, onsdag, kl. 21:17
+
+Protokoll version 0.9b - ej distribuerat, ej godkänt, ej signerat
+
+Aktiva frånvaror: se Bilaga F (bifogad, tom)
 
 ### § I. ANKOMST OCH RUMMETS ONTOLOGISKA STATUS
 
 Lysröret flimrade med elva sekunders intervall. Det hade gått från tolv till elva sedan förra mötet, en förändring ingen hade dokumenterat men alla upplevde som ett tryck.
 
-Packbordet som tjänstgjorde som konferensbord hade ett ärrliknande märke i plasten vid ena änden, mörkbrunt, av okänt ursprung. Ingen satt nära det. Det var inte en regel. Det var ett arrangemang som uppstått ur en serie beslut ingen mindes ha fattat, och som nu var lika stabilt som ett protokoll.
+Packbordet som tjänstgjorde som konferensbord hade ett ärrliknande märke i plasten vid ena änden, mörkbrunt, av okänt ursprung. Ingen satt nära det. Det var ett arrangemang som uppstått ur en serie beslut ingen mindes ha fattat, och som nu var lika stabilt som ett protokoll.
 
 Sju koppar. Tre med kaffe, en med te, tre tomma. En av de tomma hade en liten spricka i karanten som inte var en spricka utan en fördjupning, men som ändå övertog rummets uppmärksamhet på ett regelbundet, sekundsvis sätt varje gång lysröret flimrade.
 
@@ -69,7 +77,7 @@ Förläggaren tittade på sektion D en lång stund. Sektionen var aktivt tom på
 
 "Ja."
 
-"Det är i sig en Layer 0-händelse," sa Erik Häggström från sin stol vid kortändan. Han hade kommit tjugo minuter för sent och satt ner utan att ta av sig jackan, som om han förberedde sig för att lämna mötet vid varje givet tillfälle. "Att sätta ett nummer på det som inte hade ett nummer. Det förändrar det."
+"Det är i sig en Layer 0-händelse," sa Erik Häggström från sin stol vid kortändan. Han hade kommit tjugo minuter för sent och satt ner utan att ta av sig jackan. "Att sätta ett nummer på det som inte hade ett nummer. Det förändrar det."
 
 "Allt förändras av nummer," sa Jens Spräck och öppnade sin portfölj.
 
@@ -87,7 +95,7 @@ Bilaga F var ett A4-ark. Det var tomt, men det var inte oskrivet. Längst upp st
 
 Hon lade pennan på bordet.
 
-"Objekt ett: hemsidans länk till arkivet. Länken är trasig sedan februari. Inte borttagen. Trasig. Den existerar som adress men returnerar ett 404-svar. Den är fortfarande en del av navigationsstrukturen. Den är fortfarande citerad i tre interna dokument. Den producerar fel utan att ha upphört att vara länk."
+"Objekt ett: hemsidans länk till arkivet. Länken är trasig sedan februari. Trasig. Den existerar som adress men returnerar ett 404-svar. Den är fortfarande en del av navigationsstrukturen. Den är fortfarande citerad i tre interna dokument. Den producerar fel utan att ha upphört att vara länk."
 
 Praktikanten antecknade.
 
@@ -95,7 +103,7 @@ Praktikanten antecknade.
 
 "Som infrastruktur," sa Kat.
 
-"Objekt två," fortsatte hon. "Workshop-dokumentet från november. Titel: 'Metodologi för Layer 1 till Layer 3-övergång - utkast'. Åtkomst: begränsad. Innehåll: tomt. Inte raderat. Inte ofärdigt. Tomt som i: dokumentet existerar, har en titel, har skapandedatum, har behörighetsstruktur och är listat i arkivförteckningen under 'Pågående'.
+"Objekt två," fortsatte hon. "Workshop-dokumentet från november. Titel: 'Metodologi för Layer 1 till Layer 3-övergång - utkast'. Åtkomst: begränsad. Innehåll: tomt. Tomt som i: dokumentet existerar, har en titel, har skapandedatum, har behörighetsstruktur och är listat i arkivförteckningen under 'Pågående'.
 
 Men det har inget innehåll."
 
@@ -135,7 +143,7 @@ Det var tyst.
 
 "Om vi ska besluta att det är icke-tillämpligt behöver vi veta vad det är vi beslutar är icke-tillämpligt," sa han. "Annars signerar vi ett dokument med ett odefinierat undantag."
 
-"Det är trycket innan det blivit berättelse," sa Erik Häggström. "Det är det som styr utan att ha fått namn ännu. Det är inte en produkt. Det är inte en metod. Det är inte ens en idé i egentlig mening. Det är det som gör att en idé uppkommer."
+"Det är trycket innan det blivit berättelse," sa Erik Häggström. "Det är det som styr utan att ha fått namn ännu. Det är inte en produkt. Det är inte en metod. Det är det som gör att en idé uppkommer."
 
 "Det låter som en definition," sa Spräck.
 
@@ -219,7 +227,7 @@ Det var en mening som inte förklarade sig. Den behövde inte göra det. Den lad
 
 "Vad skulle man göra med klassificeringskategorin?" frågade Förläggaren.
 
-"Man skulle kunna sälja den," sa Spräck. "Metodiken för att identifiera, namnge och lösa upp latent Layer 3 i litterärt-operativa system. Det är inte en kurs. Det är inte en konsulttjänst i vanlig mening. Det är ett klassificeringsinstrument."
+"Man skulle kunna sälja den," sa Spräck. "Metodiken för att identifiera, namnge och lösa upp latent Layer 3 i litterärt-operativa system. Det är inte en kurs. Det är ett klassificeringsinstrument."
 
 "Det är Layer 2," sa Erik.
 
@@ -243,13 +251,13 @@ Håkan Bacon hade inte sagt något på längre tid än normalt. Han hade kommit 
 
 "Värden är fortfarande en ägare i juridisk mening," sa Spräck.
 
-"Värdskapet distribuerar ansvaret på ett sätt som produktägande inte gör," sa Håkan. "En produkt ägs av en person eller ett bolag. En vistelseform ägs av förhållandet mellan plats och besökare. Det är inte ett juridiskt hål. Det är ett annat kontraktsformet."
+"Värdskapet distribuerar ansvaret på ett sätt som produktägande inte gör," sa Håkan. "En produkt ägs av en person eller ett bolag. En vistelseform ägs av förhållandet mellan plats och besökare. Det är ett annat kontraktsformet."
 
 "Det kontraktsformet finns inte i Verbotens publiceringsavtal," sa Spräck.
 
 "Ännu," sa Håkan.
 
-Flempo Guyenjaure, på skärmen, hade lyssnat med en sorts stillhet som inte var passiv utan geometrisk. Hans kamera var på nu. Whiteboarden bakom honom hade fler linjer men fortfarande inga punkter.
+Flempo Guyenjaure, på skärmen, hade lyssnat med en sorts stillhet som var geometrisk. Hans kamera var på nu. Whiteboarden bakom honom hade fler linjer men fortfarande inga punkter.
 
 "Problemet," sa Flempo, "är att ni försöker äga hemsidan från Layer 1:s position. Det är fel riktning. Layer 1 bor i berättelsen. Layer 3 måste byggas mot Layer 1, inte av det. Vistelseformen kräver en separat konstruktion."
 
@@ -259,7 +267,7 @@ Flempo Guyenjaure, på skärmen, hade lyssnat med en sorts stillhet som inte var
 
 Tystnad.
 
-"Det är det trasiga," sa Erik Häggström. Inte högt. Inte mot någon specifik. "Layer 1 försökte bära Layer 3:s kropp. Berättelsen försökte bli hemsida utan att hemsidan visste att den var Layer 3.
+"Det är det trasiga," sa Erik Häggström. Inte mot någon specifik. "Layer 1 försökte bära Layer 3:s kropp. Berättelsen försökte bli hemsida utan att hemsidan visste att den var Layer 3.
 
 Och nu sitter vi här och försöker signera ett dokument som bekräftar att hemsidan är Layer 3, men det verkliga problemet är att ingen byggde den som Layer 3. Den uppstod som flykt."
 
@@ -281,7 +289,7 @@ Laptop-skärmen hade ett nytt dokument uppe. Förläggaren hade öppnat det. Det
 
 "Det är ett tomt dokument," sa Förläggaren.
 
-"Strukturen är metodologin," sa Erik. "Det som krävs av Layer 1 för att producera Layer 3 är så svårt att formulera att metodologidokumentet stannade vid strukturen. Det är inte ett misslyckande. Det är ett korrekt svar på en omöjlig fråga."
+"Strukturen är metodologin," sa Erik. "Det som krävs av Layer 1 för att producera Layer 3 är så svårt att formulera att metodologidokumentet stannade vid strukturen. Det är ett korrekt svar på en omöjlig fråga."
 
 "Dokumentet har inga instruktioner," sa Förläggaren.
 
@@ -317,7 +325,7 @@ Bordets yta var full: formuläret i tre exemplar, dossiern, lappen, Bilaga F, H�
 
 Alla tittade på märket.
 
-Det hade formen av ett obestämt objekt. Det var inte ett brännsår. Det var inte ett tryckesår. Det var platsen där någon satt en varm kopp tillräckligt länge för att plast och värme och tid producerat ett spår.
+Det hade formen av ett obestämt objekt. Det var inte ett brännsår. Det var platsen där någon satt en varm kopp tillräckligt länge för att plast och värme och tid producerat ett spår.
 
 "Bordet bär märket av att Layer 1 signerades på det," sa Lillfrugan.
 
@@ -337,7 +345,7 @@ Kat antecknade objekt åtta: Packbordets märke i plasten, september. Bär rumme
 
 "Det slår mig," sa Spräck, "att mötet uppfyller §4.3."
 
-Han sa det på samma sätt som han sa de flesta saker: utan inledning, utan att titta upp, som en löpande revision av ett internt resonemang som av misstag blivit hörbart.
+Han sa det på samma sätt som han sa de flesta saker: utan inledning, utan att titta upp.
 
 "Mötet har publik adresserbarhet," fortsatte han. "Protokollet ska arkiveras. Arkivet är adresserbart. Mötet har redaktionell intention: vi försöker klassificera en publiceringsyta. Mötet uppfyller alltså definitionen av Layer 3."
 
@@ -349,7 +357,7 @@ Han sa det på samma sätt som han sa de flesta saker: utan inledning, utan att 
 
 "Jag säger att mötet redan är det vi försöker klassificera."
 
-Erik Häggström skrattade till. Inte hårt, inte länge, men genuint. Det var det skratt som uppstår när ett tillräckligt exakt påstående landar i ett sammanhang som inte är redo för det.
+Erik Häggström skrattade till. Det var det skratt som uppstår när ett tillräckligt exakt påstående landar i ett sammanhang som inte är redo för det.
 
 "Det förklarar varför det tar fjorton månader," sa han. "Varje gång vi håller ett möte för att klassificera Layer 3 producerar vi en ny Layer 3-instans som kräver klassificering."
 

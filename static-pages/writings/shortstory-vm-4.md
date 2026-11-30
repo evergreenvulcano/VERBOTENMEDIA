@@ -4,7 +4,7 @@ type: literary
 status: published
 mode: shortstory
 layout: split
-opening_image: ../../assets/deckaren1-hero3.png
+opening_image: ../../assets/deckaren1-hero3.webp
 opening_alt: "The inventor at the threshold of metamorphosis - bark threading through the costume in spectral green light."
 date: "2022"
 author: "Martin Nygren"

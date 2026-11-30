@@ -141,5 +141,27 @@ Absorberar: Ingenting. Han är ogenomtränglig för institutionell logik.
 
 Tryck: Horisontellt. Han lägger sig tvärs över tangentbordet.
 
+Om borttagen: Samtalet i Satellitkapitel 9 förlorar sin enda icke-mänskliga vittne. Allt som sägs kan protokollföras. Ingenting kan inte protokollföras.
+
+Relation till rummet: Han är rummets förmåga att inte ta sig själv på allvar.
+
+Signalord: epistemologiskt instrument / kroppslighet / långsam blinkning / mellanslagstangenten
+
+Dawkin Danielson
+
+Funktion: Protokollföraren. Den som är tillräckligt verklig för att skriva men inte tillräckligt verklig för att läcka.
+
+Producerar: Protokoll. Meningar som ingen sagt men alla förtjänat.
+
+Absorberar: Allt som sägs. Ingenting som inte sägs - men han noterar tystnaden.
+
+Tryck: Arkiverande. Han omvandlar det flyktiga till det permanenta.
+
+Om borttagen: Ingenting av det som sägs i styrelserummet existerar. Mötet har aldrig ägt rum. Besluten är obevisade.
+
+Relation till rummet: Han är rummets minne. Inte byggnadens - rummets.
+
+Signalord: protokollföra / pennan nästan myndighet / tillräckligt verklig / avslutade med en rad ingen sagt
+
 
 

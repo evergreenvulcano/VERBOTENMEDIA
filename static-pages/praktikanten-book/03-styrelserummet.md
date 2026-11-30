@@ -1,10 +1,10 @@
 ---
 title: "Styrelserummet"
-date: "Våren 2026"
-summary: "Satellitkapitel om protokollets scen och den förlorade förklaringsmodellen."
+book: "Praktikanten"
+chapter: 2
 type: "literary"
 status: "published"
-author: "Svensk funkonaturalism"
+author: "Per Martin Nygren"
 mode: "shortstory"
 layout: "article"
 ---
@@ -113,7 +113,7 @@ Författaren: Ja.
 
 Förläggaren: Du sa "ja" för snabbt. Det oroar mig. När en författare svarar "ja" utan tvekan på frågan om kontroll, har de antingen total kontroll eller ingen alls.
 
-Författaren: Drömbågen var designad som textuell självbiografi från början. Inte min självbiografi - textens. Texten minns sig själv genom drömbågen. Den minns sina tidigare versioner, sina strukna passager, sina alternativa utgångar. Det är inte okontrollerad tillväxt. Det är minne.
+Författaren: Drömbågen var designad som textuell självbiografi från början. Texten minns sig själv genom drömbågen. Den minns sina tidigare versioner, sina strukna passager, sina alternativa utgångar. Det är minne.
 
 Förläggaren: En text som minns sig själv är en text som växer utan tillstånd. Jag har sett det förut. Det börjar med drömbågar och slutar med sjuhundra sidor som ingen kan redigera för att varje strykning känns som ett övergrepp mot textens - vad kallade du det? - minne.
 
@@ -219,7 +219,7 @@ Förläggaren: Jag vill fråga rakt: vad är det vi undviker? Kan någon säga d
 
 Ingen sa det. Eller: alla sa det samtidigt, i den inre röst som inte registreras i protokoll men som varje närvarande person kände som en vibration i den frekvens där sanning och skam delar våglängd.
 
-Konsulten tystnade. Rummet - och det måste sägas nu, även om protokollet inte stöder det, även om det strider mot varje regel för styrelsearbete och narratologisk konvention - rummet andades. Inte metaforiskt. Bokstavligen. Väggarna rörde sig en halv millimeter utåt och en halv millimeter inåt, och alla kände det men ingen nämnde det.
+Konsulten tystnade. Rummet - och det måste sägas nu, även om protokollet inte stöder det, även om det strider mot varje regel för styrelsearbete och narratologisk konvention - rummet andades. Bokstavligen. Väggarna rörde sig en halv millimeter utåt och en halv millimeter inåt, och alla kände det men ingen nämnde det.
 
 Ordföranden: (med en röst som hade tunnats av det som just hade sagts) Jag - jag föreslår att vi avslutar mötet. Finns det övriga frågor?
 
