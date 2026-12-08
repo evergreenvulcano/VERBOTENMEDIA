@@ -3998,7 +3998,7 @@ body.house:not(.night) .article-body blockquote {
 .room-list { list-style: none; margin-top: 1.5rem; }
 body.night .room-list li { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; border-top: 1px solid #2a2a2a; padding: 0.7rem 0; }
 body.night .status, .status { font-family: var(--meta); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid currentColor; padding: 2px 6px; display: inline-block; }
-.deck-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; padding: 0 48px 3rem; }
+.deck-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; padding: 0 48px 3rem; }
 body.house .deck-row img { width: 100%; height: 280px; object-fit: cover; object-position: top; }
 .krets-occurs { margin: 2rem 0; }
 .krets-occurs ul { list-style: none; }
@@ -4170,6 +4170,7 @@ body.house .series-card img {
 }
 .sprack-hero > img, .baksidan > img, .part-col, .series-card { min-width: 0; }
 .part-grid, .sprack-press-row, .series-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.part-col--bookend { grid-column: 1 / -1; }
 .part-col h3 { font-family: var(--display); font-weight: 400; font-size: 1.45rem; margin: 0.3rem 0; }
 .part-col .kicker, .part-col ol { font-family: var(--read); font-size: 0.92rem; }
 .part-col ol { list-style: none; margin-top: 0.6rem; }
