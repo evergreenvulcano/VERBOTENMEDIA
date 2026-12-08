@@ -7,6 +7,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DEST="${1:-$ROOT/public}"
 
 EXCLUDED_HTML=(
+  tidningen.html
   events.html
   shortstory-vm-1.html
   shortstory-vm-2.html

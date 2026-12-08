@@ -1,9 +1,8 @@
-/* Book reader: running head, threshold, contents, prev/next, resume, press margin. */
+/* Book reader: running head, threshold, contents, prev/next, resume. */
 (function () {
   'use strict';
 
   var bar = document.getElementById('reader-bar');
-  var margin = document.getElementById('reader-margin');
   var turn = document.getElementById('reader-turn');
   var drawer = document.getElementById('reader-drawer');
   if (!bar) return;
@@ -77,7 +76,6 @@
 
     shapeProse(bodyEl, chapter);
     maybeThreshold(part, chapter);
-    fillMargin(manifest, part);
     fillTurn(chapters, index);
     fillDrawer(manifest, chapters, path);
     resume(path);
@@ -133,22 +131,6 @@
       sessionStorage.setItem(key, '1');
       slot.hidden = true;
     });
-  }
-
-  function fillMargin(manifest, part) {
-    if (!margin) return;
-    margin.innerHTML = '';
-    if (!manifest || !part || !manifest.press) return;
-    var plates = manifest.press[part.id] || [];
-    if (!plates.length) return;
-    var html = '<p class="meta">Samma natt i pressen</p><ul>';
-    plates.forEach(function (name) {
-      var src = 'assets/sprack/' + name + '.webp';
-      var small = 'assets/sprack/' + name + '-800.webp';
-      html += '<li><a href="tidningen.html#' + esc(name) + '"><img src="' + src + '" srcset="' + small + ' 800w, ' + src + ' 1536w" alt="Tidningsuppslag" width="1536" height="1024" loading="eager" decoding="async"><span>Tidningen</span></a></li>';
-    });
-    html += '</ul>';
-    margin.innerHTML = html;
   }
 
   function fillTurn(chapters, index) {
