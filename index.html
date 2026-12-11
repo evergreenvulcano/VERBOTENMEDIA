@@ -1,68 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="sv">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="VERBOTEN MEDIA - a cultural imprint working across literature, media, and contemporary digital life.">
-  <title>VERBOTEN MEDIA</title>
-  <link rel="stylesheet" href="css/house.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Verboten Media presenterar den tryckta romanen Verboten och ett urval av förlagets tidigare webbpublicering."><title>Verboten Media</title>
+<style>
+:root{color-scheme:light;--paper:#f0ede5;--ink:#1c211e;--muted:#575c55;--line:#b8b8ac;--accent:#8d332b}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,serif}main,header,footer{max-width:1080px;margin:auto;padding-inline:clamp(20px,5vw,68px)}header{display:flex;justify-content:space-between;align-items:center;padding-top:30px;padding-bottom:24px;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}.wordmark{font:800 21px/1 Arial,sans-serif;letter-spacing:-.06em}.small,.eyebrow,.meta,.draft,nav{font:12px/1.5 Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase}.draft{color:var(--accent);border:1px solid currentColor;padding:5px 10px}.intro{padding:clamp(42px,8vw,95px) 0 42px}.intro h1{font-size:clamp(50px,9vw,106px);line-height:.91;letter-spacing:-.065em;font-weight:400;margin:12px 0 22px}.intro > p:not(.eyebrow){max-width:620px;font-size:clamp(19px,2.4vw,25px);line-height:1.45;margin:0}section{border-top:1px solid var(--line);padding:35px 0 46px}.eyebrow{font-weight:bold;color:var(--muted);margin:0 0 20px}.feature{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:clamp(24px,6vw,72px);align-items:center}.typepanel{background:#202622;color:#f0ede5;min-height:290px;aspect-ratio:4/4.5;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,4vw,42px);border-left:8px solid #9a4033}.typepanel strong{font-size:clamp(29px,5vw,59px);letter-spacing:-.05em;line-height:1;font-weight:400}.typepanel .small{color:#d8d1c4}.caption{font:12px/1.45 Arial,sans-serif;color:var(--muted);margin:9px 0 0}h2{font-size:clamp(33px,4.8vw,55px);line-height:1.08;letter-spacing:-.04em;font-weight:400;margin:0 0 16px}.subtitle{font-size:21px;margin:0 0 22px}.meta{color:var(--muted);letter-spacing:.045em}.details{margin-top:24px;border-top:1px solid var(--line);padding-top:12px}.web-heading{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:12px}.web-heading h2{margin:0;font-size:32px}.proposal{font:12px Arial,sans-serif;color:var(--accent);border-bottom:1px solid currentColor;padding-bottom:2px}.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}.works article{border-top:3px solid var(--ink);padding:15px 0 0}.works h3{font-size:27px;font-weight:400;line-height:1.12;letter-spacing:-.035em;margin:9px 0 10px}.works p{margin:0}.contact h2{font-size:32px}.contact p{margin:0}.note{font:13px/1.55 Arial,sans-serif;color:var(--muted)}footer{border-top:1px solid var(--line);padding-top:17px;padding-bottom:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}@media(max-width:650px){.feature,.works{grid-template-columns:1fr}.typepanel{aspect-ratio:4/3;min-height:220px}.intro{padding-top:45px}.works{gap:26px}}
+.cover-figure{width:100%;max-width:380px;margin:0 auto;text-align:center}.book-cover{display:block;width:100%;height:auto;border:1px solid var(--line);box-shadow:0 2px 3px rgba(28,33,30,.12),0 6px 12px rgba(28,33,30,.07)}</style>
 </head>
-<body class="house">
+<body>
 
-  <nav class="site-nav" aria-label="Huvudnavigation">
-    <a class="brand" href="index.html">
-      <img src="assets/brand/vm-primar-v.svg" width="82" height="74" alt="">
-      <span>Verboten Media</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-label="Meny" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links">
-      <li><a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a></li>
-      <li><a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a></li>
-      <li><a data-nav="banketter" href="banketter.html">Banketter</a></li>
-      <li><a data-nav="kolofon" href="kolofon.html">Kolofon</a></li>
-    </ul>
-  </nav>
-
-  <main id="main-content">
-    <section class="landing">
-      <div class="landing-center container">
-        <h1 class="landing-wordmark" aria-label="VERBOTEN MEDIA">
-          <span class="wm-verboten">VERBOTEN</span>
-          <span class="wm-media">MEDIA</span>
-        </h1>
-        <p class="landing-descriptor">
-          Books, essays, experiments, and serious entertainment.
-        </p>
-        <div class="rotating-line-wrap" aria-live="polite" aria-atomic="true">
-          <p class="rotating-line"></p>
-        </div>
-        <div class="surface-link-list" aria-label="Primary reading route">
-          <a class="project-link" href="utgivningen.html">Explore the books →</a>
-        </div>
-        <div class="entrance-strip" aria-label="Primary entrances">
-          <a href="praktikanten-boken.html">Praktikanten<span class="entrance-note">A novel in 14 chapters</span></a>
-          <a href="knackt-av-sprack.html">Knäckt av Spräck<span class="entrance-note">50 chapters</span></a>
-          <a href="xprmnt-zn.html">XPRMNT-ZN<span class="entrance-note">Dossiers and experiments</span></a>
-        </div>
-        <div class="surface-link-list" aria-label="Quick routes">
-          <a class="project-link" href="research-specimens/hackerstory/index.html">Read HackerStory →</a>
-          <a class="project-link" href="contribute.html">Contact Verboten Media →</a>
-          <a class="project-link" href="banketter.html">Read Banketter →</a>
-        </div>
-      </div>
-      <div class="landing-footer-bar" role="contentinfo">
-        <span class="label">Independent cultural platform</span>
-        <nav aria-label="Footer navigation">
-          <a href="utgivningen.html">Utgivningen</a>
-          <span aria-hidden="true" style="margin:0 0.75rem">·</span>
-          <a href="contribute.html">Contact</a>
-        </nav>
-      </div>
-    </section>
-  </main>
-
-  <script src="js/main.js"></script>
-</body>
-</html>
+<main>
+<div class="intro"><h1>Verboten<br>Media</h1><p>Här presenterar vi den tryckta romanen <em>Verboten</em> och ett urval av det vi tidigare har gett ut på nätet.</p></div>
+<section aria-labelledby="print"><p class="eyebrow" id="print">Tryckt utgåva</p><div class="feature"><figure class="cover-figure"><img class="book-cover" src="assets/verboten-front.png" width="840" height="1246" alt="Omslaget till Verboten: ett silverfärgat V på svart botten"><figcaption class="caption">Omslag: Adam Strandberg, Väder AB.</figcaption></figure><div><h2>Verboten</h2><p class="subtitle">En teknosocial roman</p><p>När Marys mamma gråter och ber henne att börja äta kött igen, drar Mary fingret längs bokryggarna i pappas bokhylla och läser upp författarnamnen i färgordning. Det är kulturen som är sjuk, säger hon. I <em>Verboten</em> försvarar sig människorna just så: med idéer, teori och egna system, medan kroppen och skammen står kvar i rummet.</p><div class="details"><p class="meta">Häggström / Nygren<br>Kultupplagan · 2022 · 100 exemplar<br>ISBN 978-91-527-3202-1</p></div></div></div></section>
+<section aria-labelledby="web"><div class="web-heading"><h2 id="web">Webbpublicerade verk</h2></div><div class="works"><article><span class="meta">Novellserie</span><h3>Förlagsdeckaren</h3><p>En novellserie där förlagsverksamheten själv blir föremål för en litterär undersökning.</p></article><article><span class="meta">Bok</span><h3>Praktikanten</h3><p>En litterär berättelse om praktikanten och arbetet på ett förlag.</p></article><article><span class="meta">Bok</span><h3>Knäckt av Spräck</h3><p>En berättelse om Spräck Industries, dess datahall och den egendomliga värld som växer fram kring verksamheten.</p></article></div></section>
+</main><footer><span class="small">Verboten Media Förlag</span></footer>
+</body></html>
