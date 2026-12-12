@@ -70,7 +70,6 @@ copy_tree() {
       --exclude 'xprmnt-zn/SLUICE_REGISTER_TEMPLATE.md' \
       --exclude '/xprmnt-zn/ehm-levels-virusprosa/***' \
       --exclude '/xprmnt-zn/prf-srg/***' \
-      --exclude 'writings/forlagsdeckaren-del-4.md' \
       --exclude 'writings/klangbotten-snippets.md' \
       --exclude 'writings/lex-funkonaturalism.md' \
       --exclude 'writings/shortstory-vm-1.md' \
