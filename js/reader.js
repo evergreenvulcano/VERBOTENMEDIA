@@ -51,6 +51,15 @@
     var chapter = index > -1 ? chapters[index] : null;
     var book = (manifest && manifest.book) || meta.book || '';
     if (!book && !chapter) {
+      // The four original stories share a directory with unrelated texts.
+      var originals = [
+        ['Förlagsdeckaren', 'static-pages/writings/forlagsdeckaren-del-1.md'],
+        ['En midsommarnattsdröm', 'static-pages/writings/forlagsdeckaren-del-2.md'],
+        ['Att lära någon läsa surrealism', 'static-pages/writings/forlagsdeckaren-del-3.md'],
+        ['Uppför berget', 'static-pages/writings/forlagsdeckaren-del-4.md']
+      ].map(function (item) { return { title: item[0], file: item[1] }; });
+      var originalIndex = originals.findIndex(function (item) { return item.file === path; });
+      fillTurn(originals, originalIndex);
       bar.hidden = true;
       return;
     }
