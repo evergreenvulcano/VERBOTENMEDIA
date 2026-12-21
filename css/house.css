@@ -4103,6 +4103,7 @@ body.house .reader-threshold img { width: 100%; height: 70vh; max-width: none; o
   padding: 1.5rem 0 2rem;
   border-top: 1px solid var(--rule);
 }
+.reader-turn[hidden] { display: none; }
 .reader-turn a { color: inherit; max-width: 46%; }
 .reader-turn .turn-next { text-align: right; margin-left: auto; }
 .reader-turn strong { display: block; font-family: var(--display); font-weight: 400; font-size: 1.4rem; }
