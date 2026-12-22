@@ -26,9 +26,22 @@
     return m + ' min';
   }
 
+  // Keep the four original stories distinct from unrelated texts in writings/.
+  var originals = [
+    ['Förlagsdeckaren', 'static-pages/writings/forlagsdeckaren-del-1.md'],
+    ['En midsommarnattsdröm', 'static-pages/writings/forlagsdeckaren-del-2.md'],
+    ['Att lära någon läsa surrealism', 'static-pages/writings/forlagsdeckaren-del-3.md'],
+    ['Uppför berget', 'static-pages/writings/forlagsdeckaren-del-4.md']
+  ].map(function (item) { return { title: item[0], file: item[1] }; });
+
   document.addEventListener('vm:chapter', function (event) {
     var detail = event.detail || {};
     var path = detail.path || '';
+    var originalIndex = originals.findIndex(function (item) { return item.file === path; });
+    if (originalIndex > -1) {
+      mountOriginal(originalIndex);
+      return;
+    }
     var meta = detail.meta || {};
     var dir = path.indexOf('/') === -1 ? '' : path.slice(0, path.lastIndexOf('/') + 1);
     fetch(dir + 'manifest.json', { cache: 'no-store' })
@@ -38,6 +51,22 @@
         mount(detail, manifest);
       });
   });
+
+  function mountOriginal(index) {
+    document.documentElement.lang = 'sv';
+    var metaLine = document.getElementById('article-meta');
+    if (metaLine && !metaLine.querySelector('a[data-reader-series]')) {
+      var link = document.createElement('a');
+      link.href = 'forlagsdeckaren.html';
+      link.textContent = 'Alla originaldelar';
+      link.setAttribute('data-reader-series', '');
+      if (metaLine.textContent.trim()) metaLine.appendChild(document.createTextNode(' · '));
+      metaLine.appendChild(link);
+    }
+    if (turn) turn.setAttribute('aria-label', 'Förlagsdeckarens originaldelar');
+    fillTurn(originals, index, 'forlagsdeckaren.html');
+    bar.hidden = true;
+  }
 
   function mount(detail, manifest) {
     var path = detail.path;
@@ -51,6 +80,7 @@
     var chapter = index > -1 ? chapters[index] : null;
     var book = (manifest && manifest.book) || meta.book || '';
     if (!book && !chapter) {
+      fillTurn(chapters, index);
       bar.hidden = true;
       return;
     }
@@ -133,7 +163,7 @@
     });
   }
 
-  function fillTurn(chapters, index) {
+  function fillTurn(chapters, index, seriesHref) {
     if (!turn) return;
     if (index < 0) {
       turn.hidden = true;
@@ -144,7 +174,8 @@
     var next = chapters[index + 1];
     turn.innerHTML =
       (prev ? '<a class="turn-prev" href="' + chapterHref(prev.file) + '"><span class="meta">Föregående</span><strong>' + esc(prev.title) + '</strong></a>' : '<span></span>') +
-      (next ? '<a class="turn-next" href="' + chapterHref(next.file) + '"><span class="meta">Nästa</span><strong>' + esc(next.title) + '</strong></a>' : '<span></span>');
+      (next ? '<a class="turn-next" href="' + chapterHref(next.file) + '"><span class="meta">Nästa</span><strong>' + esc(next.title) + '</strong></a>' :
+        (seriesHref ? '<a class="turn-next" href="' + esc(seriesHref) + '"><span class="meta">Till seriesidan</span><strong>Förlagsdeckaren</strong></a>' : '<span></span>'));
   }
 
   function fillDrawer(manifest, chapters, path) {
