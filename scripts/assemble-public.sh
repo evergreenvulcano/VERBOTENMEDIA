@@ -8,6 +8,7 @@ DEST="${1:-$ROOT/public}"
 
 EXCLUDED_HTML=(
   tidningen.html
+  banketter.html
   events.html
   shortstory-vm-1.html
   shortstory-vm-2.html
@@ -67,6 +68,8 @@ copy_tree() {
       --exclude 'templates/***' \
       --exclude 'writings/INDEX.md' \
       --exclude 'writings/PARKED.md' \
+      --exclude '/banketter/***' \
+      --exclude '/xprmnt-zn/banketter.md' \
       --exclude 'xprmnt-zn/SLUICE_REGISTER_TEMPLATE.md' \
       --exclude '/xprmnt-zn/ehm-levels-virusprosa/***' \
       --exclude '/xprmnt-zn/prf-srg/***' \
