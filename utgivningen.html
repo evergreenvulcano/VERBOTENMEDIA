@@ -3,9 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Verboten Media, förlag sedan 2021. Praktikanten, Knäckt av Spräck, Marknadsnoir och Förlagsdeckaren.">
-  <title>Utgivningen - VERBOTEN MEDIA</title>
+  <meta name="description" content="Tidigare webbpubliceringar hos Verboten Media: Förlagsdeckaren, Praktikanten, Knäckt av Spräck och Marknadsnoir.">
+  <title>Tidigare webbpubliceringar - VERBOTEN MEDIA</title>
   <link rel="stylesheet" href="css/house.css">
+  <style>
+    @media (max-width: 340px) {
+      .shelf-head > img[aria-hidden="true"] { display: none; }
+    }
+  </style>
 </head>
 <body class="house" data-section="utgivningen">
 
@@ -18,10 +23,7 @@
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links">
-      <li><a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a></li>
-      <li><a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a></li>
-      <li><a data-nav="banketter" href="banketter.html">Banketter</a></li>
-      <li><a data-nav="kolofon" href="kolofon.html">Kolofon</a></li>
+      <li><a href="index.html">Utgivning</a></li>
     </ul>
   </nav>
 
@@ -32,22 +34,16 @@
     </header>
     <section class="shelf" aria-labelledby="shelf-title">
       <div class="shelf-head">
-        <h2 id="shelf-title">Böcker</h2>
+        <h2 id="shelf-title">Tidigare webbpubliceringar</h2>
         <img src="assets/skalle.png" width="50" height="56" alt="" aria-hidden="true" style="width:50px;height:auto;background:#111;padding:6px;box-sizing:border-box;">
       </div>
       <ol class="shelf-grid">
-        <li class="shelf-card">
-          <img src="assets/verboten-front.png" width="840" height="1246" alt="Framsidan till romanen Verboten" decoding="async">
-          <p class="meta">2021</p>
-          <h3>Verboten</h3>
-          <p>Roman.</p>
-        </li>
         <li class="shelf-card">
           <a href="forlagsdeckaren.html">
             <img src="assets/forlagsdeckaren/novellmagasin-1-cover.webp" width="701" height="1100" alt="Omslaget till Förlagsdeckaren" decoding="async">
             <p class="meta">Noveller</p>
             <h3>Förlagsdeckaren</h3>
-            <p>Tre novellhäften.</p>
+            <p>Fyra originaldelar.</p>
           </a>
         </li>
         <li class="shelf-card">
@@ -85,10 +81,7 @@
     </a>
     <p class="kolofon-line">Ansvarig utgivare Per Martin Nygren</p>
     <nav class="footer-links" aria-label="Sidfot">
-      <a data-nav="utgivningen" href="utgivningen.html">Utgivningen</a>
-      <a data-nav="maskinrummet" href="xprmnt-zn.html">Experiment</a>
-      <a data-nav="banketter" href="banketter.html">Banketter</a>
-      <a data-nav="kolofon" href="kolofon.html">Kolofon</a>
+      <a href="index.html">Utgivning</a>
     </nav>
   </footer>
 
