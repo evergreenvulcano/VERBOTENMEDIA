@@ -15,10 +15,27 @@
     .wordmark{font:800 21px/1 Arial,sans-serif;letter-spacing:-.06em;text-decoration:none}
     .meta,nav,footer{font:12px/1.5 Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase}
     .meta{color:var(--muted)}
-    main{padding-block:clamp(55px,9vw,110px);min-height:44vh}
-    h1{max-width:15ch;font-size:clamp(44px,7vw,78px);line-height:1.04;letter-spacing:-.04em;font-weight:400;margin:12px 0 16px}
-    .author{font-size:clamp(21px,3vw,30px);margin:0}
-    .availability{margin-top:42px;padding-top:15px;border-top:1px solid var(--line);max-width:35rem;color:var(--muted)}
+    main{padding-block:clamp(34px,6vw,78px);min-height:44vh}
+    .book{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);grid-template-areas:"cover title" "cover details";gap:0 clamp(28px,6vw,76px);align-items:start;grid-template-rows:auto 1fr}
+    .book-title{grid-area:title;padding-top:clamp(4px,2vw,24px)}
+    .book-title .meta{margin:0}
+    h1{max-width:15ch;font-size:clamp(38px,5.3vw,66px);line-height:1.04;letter-spacing:-.04em;font-weight:400;margin:12px 0 16px}
+    .author{font-size:clamp(21px,2.5vw,29px);margin:0}
+    .cover{grid-area:cover;margin:0}
+    .cover img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 10px 24px #191a191c;border:1px solid #1c211e22}
+    figcaption{font:12px/1.5 Arial,sans-serif;color:var(--muted);margin-top:11px}
+    .book-details{grid-area:details;max-width:33rem}
+    .read-action{margin:30px 0 0;padding-top:19px;border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+    .read-action a{display:inline-block;background:var(--ink);color:var(--paper);font:600 16px/1.3 Arial,sans-serif;padding:14px 19px;text-decoration:none}
+    .read-action a:hover{text-decoration:underline;text-underline-offset:3px}
+    .read-action span{font:13px/1.5 Arial,sans-serif;color:var(--muted)}
+    @media(max-width:680px){
+      .book{grid-template-columns:1fr;grid-template-areas:"title" "cover" "details";grid-template-rows:auto;gap:23px}
+      .cover{max-width:500px;margin-inline:auto;width:100%}
+      .book-title{padding-top:0}
+      .book-details p:first-child{margin-top:0}
+      .read-action{margin-top:22px}
+    }
     footer{border-top:1px solid var(--line);padding-block:17px 28px}
     a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
   </style>
@@ -29,12 +46,25 @@
     <nav aria-label="Huvudnavigation"><a href="index.html">Utgivning</a></nav>
   </header>
   <main>
-    <p class="meta">Grafisk novell · 2025</p>
-    <h1>Vi har aldrig haft Paris</h1>
-    <p class="author">Nils Chigot Eriksson</p>
-    <p>Hösten 2023 bodde Nils Chigot Eriksson i Paris för att rita en serie om staden. En autofiktiv grafisk novell om ett möte med Paris.</p>
-    <p class="meta">Kultupplagan · Omslag: Isak Heldt</p>
-    <p class="availability"><span role="link" aria-disabled="true">Till verket</span> · Länk finns ännu inte.</p>
+    <article class="book">
+      <div class="book-title">
+        <p class="meta">Grafisk novell · 2025</p>
+        <h1>Vi har aldrig haft Paris</h1>
+        <p class="author">Nils Chigot Eriksson</p>
+      </div>
+      <figure class="cover">
+        <img src="assets/utgivning/paris-cover.webp" width="1123" height="1550" alt="Det illustrerade omslaget till Vi har aldrig haft Paris">
+        <figcaption>Omslag: Isak Heldt</figcaption>
+      </figure>
+      <div class="book-details">
+        <p>Hösten 2023 bodde Nils Chigot Eriksson i Paris för att rita en serie om staden. En autofiktiv grafisk novell om ett möte med Paris.</p>
+        <p class="meta">Kultupplagan</p>
+        <div class="read-action">
+          <a href="assets/utgivning/vi-har-aldrig-haft-paris.pdf">Läs hela serieboken (PDF)</a>
+          <span>20 sidor · Originalutgåvan</span>
+        </div>
+      </div>
+    </article>
   </main>
   <footer>Verboten Media Förlag</footer>
 </body>
