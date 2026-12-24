@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pingvinen. En epilogroman i Joe Rover-universumets utkanter.">
+  <title>Pingvinen - Verboten Media</title>
+  <style>
+    :root{color-scheme:light;--paper:#f0ede5;--ink:#1c211e;--muted:#575c55;--line:#b8b8ac}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Georgia,serif}
+    header,main,footer{max-width:1080px;margin:auto;padding-inline:clamp(20px,5vw,68px)}
+    header{padding-block:30px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    a{color:inherit}
+    .wordmark{font:800 21px/1 Arial,sans-serif;letter-spacing:-.06em;text-decoration:none}
+    .meta,nav,footer{font:12px/1.5 Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase}
+    .meta{color:var(--muted)}
+    main{padding-block:clamp(34px,6vw,78px);min-height:44vh}
+    .book{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);grid-template-areas:"cover title" "cover details";gap:0 clamp(28px,6vw,76px);align-items:start;grid-template-rows:auto 1fr}
+    .book-title{grid-area:title;padding-top:clamp(4px,2vw,24px)}
+    .book-title .meta{margin:0}
+    h1{max-width:15ch;font-size:clamp(38px,5.3vw,66px);line-height:1.04;letter-spacing:-.04em;font-weight:400;margin:12px 0 16px}
+    .author{font-size:clamp(21px,2.5vw,29px);margin:0}
+    .cover{grid-area:cover;margin:0}
+    .cover img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 10px 24px #191a191c;border:1px solid #1c211e22}
+    figcaption{font:12px/1.5 Arial,sans-serif;color:var(--muted);margin-top:11px}
+    .book-details{grid-area:details;max-width:33rem}
+    .read-action{margin:30px 0 0;padding-top:19px;border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+    .read-action a{display:inline-block;background:var(--ink);color:var(--paper);font:600 16px/1.3 Arial,sans-serif;padding:14px 19px;text-decoration:none}
+    .read-action a:hover{text-decoration:underline;text-underline-offset:3px}
+    .read-action span{font:13px/1.5 Arial,sans-serif;color:var(--muted)}
+    @media(max-width:680px){
+      .book{grid-template-columns:1fr;grid-template-areas:"title" "cover" "details";grid-template-rows:auto;gap:23px}
+      .cover{max-width:500px;margin-inline:auto;width:100%}
+      .book-title{padding-top:0}
+      .book-details p:first-child{margin-top:0}
+      .read-action{margin-top:22px}
+    }
+    footer{border-top:1px solid var(--line);padding-block:17px 28px}
+    a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="index.html">Verboten Media</a>
+    <nav aria-label="Huvudnavigation"><a href="index.html">Utgivning</a></nav>
+  </header>
+  <main>
+    <article class="book">
+      <div class="book-title">
+        <h1>Pingvinen</h1>
+        <p class="author">En epilogroman av CH Broström</p>
+      </div>
+      <figure class="cover">
+        <img src="assets/utgivning/pingvinen-first-page.webp" width="1198" height="1550" alt="Pingvinens omslag med porträttillustration av Love Wojnakowski">
+        <figcaption>Omslagsillustration: Love Wojnakowski</figcaption>
+      </figure>
+      <div class="book-details">
+        <p>En vinternatt vid Gullmarsplan har snöfallet lamslagit busstrafiken. Molly får skjuts av en enarmad taxichaufför. Så börjar berättelsen om Pingvinen, i Joe Rover-universumets utkanter.</p>
+        <div class="read-action">
+          <a href="assets/utgivning/pingvinen.pdf">Läs hela romanen (PDF)</a>
+          <span>30 sidor · Tryckutgåvan</span>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer>Verboten Media Förlag</footer>
+</body>
+</html>
